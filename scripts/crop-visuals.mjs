@@ -8,173 +8,122 @@ const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
 const outDir = path.join(rootDir, 'assets', 'question-images');
 
-if (!fs.existsSync(outDir)) {
-  fs.mkdirSync(outDir, { recursive: true });
-}
-
-// 1. Precise detector for illustration region
-export function findIllustrationCrop(id) {
+export function extractVisual(id, questionText) {
   const file = path.join(rootDir, 'assets', 'source-questions', `q${String(id).padStart(3, '0')}.webp`);
   if (!fs.existsSync(file)) return null;
 
-  const info = execSync(`magick identify "${file}"`).toString().trim();
-  const m = info.match(/(\d+)x(\d+)/);
-  const width = parseInt(m[1], 10);
-  const height = parseInt(m[2], 10);
+  const info = execSync(`magick identify "${file}"`).toString().trim().match(/(\d+)x(\d+)/);
+  const width = parseInt(info[1], 10);
+  const height = parseInt(info[2], 10);
+  const buf = execSync(`magick "${file}" -depth 8 rgba:-`, { maxBuffer: 25 * 1024 * 1024 });
 
-  const buf = execSync(`magick "${file}" -depth 8 rgba:-`, { maxBuffer: 30 * 1024 * 1024 });
+  // 1. Detect Option Start (first radio button)
+  let optionStart = height - 10;
+  for (let y = Math.floor(height * 0.25); y < height - 15; y++) {
+    let leftDark = 0;
+    for (let x = 55; x <= 95; x++) {
+      const idx = (y * width + x) * 4;
+      if (buf[idx] < 190 || buf[idx + 1] < 190 || buf[idx + 2] < 190) leftDark++;
+    }
+    if (leftDark >= 2) {
+      let consecutive = 0;
+      for (let dy = 1; dy <= 12 && (y + dy) < height; dy++) {
+        let cnt = 0;
+        for (let x = 55; x <= 95; x++) {
+          const idx = ((y + dy) * width + x) * 4;
+          if (buf[idx] < 190 || buf[idx + 1] < 190 || buf[idx + 2] < 190) cnt++;
+        }
+        if (cnt >= 2) consecutive++;
+      }
+      if (consecutive >= 8) {
+        let textDark = 0;
+        for (let dy = 0; dy <= 12; dy++) {
+          for (let x = 110; x <= 450; x++) {
+            const idx = ((y + dy) * width + x) * 4;
+            if (buf[idx] < 180 || buf[idx + 1] < 180 || buf[idx + 2] < 180) textDark++;
+          }
+        }
+        if (textDark > 20) {
+          optionStart = y;
+          break;
+        }
+      }
+    }
+  }
 
-  // 1. Analyze row by row
-  const rows = [];
-  for (let y = 0; y < height; y++) {
-    let nonWhite = 0;
-    let radioRegion = 0; // x in [55, 95]
-    let centerDark = 0;   // x in [180, 700]
-    let colored = 0;
+  // 2. Detect Question Text End
+  const qLen = (questionText || '').length;
+  const estimatedLines = Math.max(1, Math.ceil(qLen / 85));
+  const estTextBottom = 16 + estimatedLines * 18;
 
+  // Search for the white gap right after the question text
+  let illTopGap = estTextBottom;
+  // Look in window [estTextBottom - 6, estTextBottom + 20]
+  let minRowDark = 999999;
+  let bestGapY = estTextBottom;
+  for (let y = Math.max(15, estTextBottom - 8); y <= Math.min(optionStart - 30, estTextBottom + 22); y++) {
+    let rowDark = 0;
     for (let x = 0; x < width; x++) {
       const idx = (y * width + x) * 4;
-      const r = buf[idx];
-      const g = buf[idx + 1];
-      const b = buf[idx + 2];
-
-      const isWhite = (r > 240 && g > 240 && b > 240);
-      if (!isWhite) {
-        nonWhite++;
-        if (x >= 55 && x <= 95) radioRegion++;
-        if (x >= 180 && x <= 700) centerDark++;
-        const maxC = Math.max(r, g, b);
-        const minC = Math.min(r, g, b);
-        if (maxC - minC > 30) colored++;
-      }
+      if (buf[idx] < 220 || buf[idx + 1] < 220 || buf[idx + 2] < 220) rowDark++;
     }
-    rows.push({ y, nonWhite, radioRegion, centerDark, colored });
-  }
-
-  // Find where the first radio button of options begins (searching from y=50 downwards)
-  let optionStartY = height;
-  for (let y = 50; y < height - 15; y++) {
-    // A radio button is a circle with diameter ~14-18px
-    // It has radioRegion pixels in [55, 95] for ~12-16 consecutive rows
-    if (rows[y].radioRegion >= 2) {
-      let circleRows = 0;
-      for (let dy = 0; dy < 16 && (y + dy) < height; dy++) {
-        if (rows[y + dy].radioRegion >= 2) circleRows++;
-      }
-      if (circleRows >= 9) {
-        // Look up to find the white gap right above this radio button
-        let gapY = y;
-        while (gapY > 40 && rows[gapY].nonWhite > 0 && rows[gapY].radioRegion > 0) {
-          gapY--;
-        }
-        optionStartY = gapY;
-        break;
-      }
+    if (rowDark < minRowDark) {
+      minRowDark = rowDark;
+      bestGapY = y;
     }
-  }
-
-  // Find where question text ends:
-  // Question text is located in top section (y=10 to y=optionStartY - 40).
-  // Signs or illustrations usually have high centerDark or colored pixels,
-  // whereas question text starts around x=10..30 and extends across.
-  // Look for a transition or white gap between question text and illustration.
-  let illStartY = 0;
-
-  // Search downwards from y=10 to find where question text ends and illustration begins
-  // Most question text ends before y=70
-  let lastTextRow = 25;
-  for (let y = 12; y < Math.min(85, optionStartY - 30); y++) {
-    // If centerDark > 40 or colored > 10, this is already the illustration!
-    if (rows[y].centerDark > 50 || rows[y].colored > 15) {
-      illStartY = y;
+    if (rowDark === 0) {
+      bestGapY = y;
       break;
     }
-    if (rows[y].nonWhite > 10) {
-      lastTextRow = y;
-    }
   }
+  illTopGap = bestGapY + 1;
 
-  if (illStartY === 0) {
-    // Look for white gap after lastTextRow
-    let gapFound = false;
-    for (let y = lastTextRow + 1; y < optionStartY - 20; y++) {
-      if (rows[y].nonWhite <= 2) {
-        gapFound = true;
-      }
-      if (gapFound && (rows[y].nonWhite > 5 || rows[y].centerDark > 10 || rows[y].colored > 5)) {
-        illStartY = y;
-        break;
-      }
-    }
-  }
+  // 3. Find the bounding box of the illustration in [illTopGap, optionStart - 4]
+  let minX = width;
+  let maxX = 0;
+  let minY = -1;
+  let maxY = -1;
 
-  if (illStartY === 0) {
-    illStartY = lastTextRow + 6;
-  }
-
-  // Find the exact illustration boundaries in [illStartY, optionStartY]
-  // We want to avoid any option radio button or option text at the bottom,
-  // and any question text at the top.
-  let top = -1;
-  let bottom = -1;
-  let left = width;
-  let right = 0;
-
-  for (let y = illStartY; y < optionStartY; y++) {
-    // Check if this row is part of options (e.g. if radio button bled in)
-    if (rows[y].radioRegion > 8 && y > optionStartY - 10) continue;
-
+  const searchBottom = Math.max(illTopGap + 15, optionStart - 4);
+  for (let y = illTopGap; y < searchBottom; y++) {
     for (let x = 0; x < width; x++) {
       const idx = (y * width + x) * 4;
       const r = buf[idx];
       const g = buf[idx + 1];
       const b = buf[idx + 2];
-      if (r < 242 || g < 242 || b < 242) {
-        if (top === -1) top = y;
-        bottom = y;
-        if (x < left) left = x;
-        if (x > right) right = x;
+      // Check non-white
+      if (r < 235 || g < 235 || b < 235) {
+        if (minY === -1) minY = y;
+        maxY = y;
+        if (x < minX) minX = x;
+        if (x > maxX) maxX = x;
       }
     }
   }
 
-  if (top === -1 || bottom <= top || (bottom - top) < 20) {
+  if (minY === -1 || (maxY - minY) < 15) {
     return null;
   }
 
-  // Bounding box with clean margin
+  // Margin padding
   const padX = 8;
   const padY = 6;
-  const cropX = Math.max(0, left - padX);
-  const cropY = Math.max(0, top - padY);
-  const cropW = Math.min(width - cropX, (right - left) + padX * 2);
-  const cropH = Math.min(height - cropY, (bottom - top) + padY * 2);
+  const cropX = Math.max(0, minX - padX);
+  const cropY = Math.max(0, minY - padY);
+  const cropW = Math.min(width - cropX, (maxX - minX) + padX * 2);
+  const cropH = Math.min(height - cropY, (maxY - minY) + padY * 2);
 
-  return {
-    id,
-    srcFile: file,
-    crop: { x: cropX, y: cropY, w: cropW, h: cropH }
-  };
-}
-
-// 2. Crop and save visual image
-export function generateVisualImage(id) {
-  const res = findIllustrationCrop(id);
-  if (!res) return null;
-
-  const destFile = path.join(outDir, `q${String(id).padStart(3, '0')}.webp`);
-  const { x, y, w, h } = res.crop;
-  const cmd = `magick "${res.srcFile}" -crop ${w}x${h}+${x}+${y} +repage "${destFile}"`;
+  const destRelPath = `assets/question-images/q${String(id).padStart(3, '0')}.webp`;
+  const destFile = path.join(rootDir, destRelPath);
+  const cmd = `magick "${file}" -crop ${cropW}x${cropH}+${cropX}+${cropY} +repage "${destFile}"`;
   execSync(cmd);
-  return `assets/question-images/q${String(id).padStart(3, '0')}.webp`;
+
+  return destRelPath;
 }
 
-// Test run if called directly
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  console.log('Testing crop generator on sample missing visual questions:');
-  const testIds = [305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 480, 505, 520, 189, 239, 304];
-  for (const id of testIds) {
-    const p = generateVisualImage(id);
-    console.log(`Q${id} -> ${p}`);
-  }
+  const qs = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'questions.json'), 'utf8'));
+  const q305 = qs.find(x => x.id === 305);
+  const out = extractVisual(305, q305.question);
+  console.log('Q305 visual created at:', out);
 }

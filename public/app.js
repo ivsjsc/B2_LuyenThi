@@ -586,9 +586,9 @@ function renderPracticeView() {
         </div>
       </div>
 
-      ${visualHtml}
-
       <div class="q-text">${escapeHtml(q.question)}</div>
+
+      ${visualHtml}
 
       <div class="options-list">
         ${optionButtonsHtml}
@@ -785,8 +785,8 @@ function renderExamView() {
     </div>
 
     <div class="q-card">
-      ${visualHtml}
       <div class="q-text">${escapeHtml(q.question)}</div>
+      ${visualHtml}
       <div class="options-list">
         ${optionButtonsHtml}
       </div>

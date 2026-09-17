@@ -1,19 +1,25 @@
 # Báo Cáo Kiểm Tra Chất Lượng Dữ Liệu (Data Validation Report)
 
-- **Thời điểm kiểm tra:** 2026-09-17T15:30:20.731Z
+- **Thời điểm kiểm tra:** 2026-09-17T15:49:14.355Z
 - **Tổng số câu hỏi trong dataset:** 600 / 600
 - **Trạng thái:** ✅ ĐẠT YÊU CẦU (PASS)
 
 ## Thống Kê Tổng Quan
-| Phân loại | Số lượng | Mô tả |
+| Chỉ số kiểm tra | Kết quả | Trạng thái |
 | :--- | :--- | :--- |
-| **ERROR (P0)** | 0 | Lỗi bắt buộc phải sửa trước khi deploy |
-| **WARNING** | 0 | Cảnh báo định dạng cần lưu ý |
-| **REVIEW** | 0 | Các câu hỏi đang được gắn cờ xem xét |
+| **Tổng số câu hỏi** | 600 | Chuẩn 600 câu |
+| **Yêu cầu hình ảnh (requiresVisual)** | 321 | Đã phân loại |
+| **Hình ảnh hợp lệ có sẵn (visual)** | 321 | Đạt 100% |
+| **Thiếu hình ảnh (Missing visual)** | 0 | ✅ 0 |
+| **Ảnh bị gãy liên kết (Broken visual)** | 0 | ✅ 0 |
+| **Dùng ảnh nguyên PDF làm visual** | 0 | ✅ 0 |
+| **Lỗi nghiêm trọng (ERROR P0)** | 0 | ✅ 0 |
+| **Cảnh báo (WARNING)** | 0 | ✅ 0 |
+| **Cần rà soát (REVIEW)** | 0 | ✅ 0 |
 
 ## Lỗi Nghiêm Trọng
 
-Không có lỗi nào. Dữ liệu đạt chuẩn P0.
+Không có lỗi nào. Dữ liệu và hình ảnh đạt chuẩn P0.
 
 
 

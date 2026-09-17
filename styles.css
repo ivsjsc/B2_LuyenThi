@@ -320,12 +320,14 @@ button, input, select {
 
 /* Question Visual Image */
 .visual-container {
-  margin: 14px 0;
+  margin: 16px auto;
+  max-width: 680px;
   text-align: center;
-  background: #f8fafb;
+  background: #ffffff;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  padding: 12px;
+  padding: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 }
 
 .visual-img {
@@ -336,6 +338,7 @@ button, input, select {
   cursor: pointer;
   transition: transform 0.2s ease;
   object-fit: contain;
+  display: inline-block;
 }
 
 .visual-img:hover {

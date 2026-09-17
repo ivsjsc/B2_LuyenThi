@@ -1,4 +1,4 @@
-name: Validate & Test B2 LuyenThi
+name: CI Quality Gate - B2 LuyenThi
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 jobs:
-  validate-and-test:
+  quality-gate:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,14 +19,14 @@ jobs:
         with:
           node-version: 22
 
-      - name: Run 600 Questions Data Validator
+      - name: 1. Validate 600 Questions Dataset & Visual Requirements
         run: npm run validate
 
-      - name: Run Core Logic & Integrity Tests
+      - name: 2. Run Comprehensive Logic & Integrity Test Suite
         run: npm test
 
-      - name: Build & Sync to public/
+      - name: 3. Build & Sync Deterministic Production Tree (public/)
         run: npm run build
 
-      - name: Verify Single Source of Truth Invariant (No git diff in public/)
+      - name: 4. Verify Single Source of Truth Invariant (No git diff in public/)
         run: git diff --exit-code public/

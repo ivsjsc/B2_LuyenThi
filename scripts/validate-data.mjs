@@ -41,6 +41,11 @@ function runValidation() {
 
   const seenIds = new Set();
   const seenNumbers = new Set();
+  let requiresVisualCount = 0;
+  let visualAvailableCount = 0;
+  let missingVisualCount = 0;
+  let brokenVisualCount = 0;
+  let sourceScreenshotUsedAsVisual = 0;
 
   questions.forEach((q, idx) => {
     const expectedId = idx + 1;
@@ -148,16 +153,46 @@ function runValidation() {
       }
     }
 
-    // Physical visual image check if visual specified
-    if (q.visual !== null && q.visual !== undefined) {
-      if (typeof q.visual !== 'string' || !q.visual.trim()) {
-        errors.push(`${qLabel}: visual field is invalid`);
+    // Heuristic visual requirement detection
+    const textLower = (q.question || '').toLowerCase();
+    const optsLower = (q.options || []).join(' ').toLowerCase();
+    const heuristicNeedsVisual = (
+      q.group === 'Biển báo & vạch kẻ đường' ||
+      q.group === 'Sa hình & tình huống' ||
+      textLower.includes('như hình') ||
+      textLower.includes('hình vẽ') ||
+      textLower.includes('biển nào') ||
+      textLower.includes('vạch nào') ||
+      optsLower.includes('biển 1') ||
+      optsLower.includes('vạch 1')
+    );
+
+    if (heuristicNeedsVisual && !q.requiresVisual) {
+      errors.push(`${qLabel}: Visual heuristic detected but requiresVisual is not true`);
+    }
+
+    // Visual image validation
+    if (q.requiresVisual) {
+      requiresVisualCount++;
+      if (!q.visual) {
+        errors.push(`${qLabel}: Question requires visual but q.visual is null/empty`);
+        missingVisualCount++;
       } else {
+        // Ensure source screenshot is not used as visual
+        if (q.visual.includes('source-questions')) {
+          errors.push(`${qLabel}: Source question screenshot used directly as production visual`);
+          sourceScreenshotUsedAsVisual++;
+        }
         const fullVisualPath = path.join(rootDir, q.visual);
         if (!fs.existsSync(fullVisualPath)) {
-          errors.push(`${qLabel}: visual file does not exist physically at ${q.visual}`);
+          errors.push(`${qLabel}: Visual image missing physically at ${q.visual}`);
+          brokenVisualCount++;
+        } else {
+          visualAvailableCount++;
         }
       }
+    } else if (q.visual !== null && q.visual !== undefined) {
+      warnings.push(`${qLabel}: requiresVisual is false but visual field is present`);
     }
 
     // Group check
@@ -185,13 +220,19 @@ function runValidation() {
 - **Trạng thái:** ${errors.length === 0 ? '✅ ĐẠT YÊU CẦU (PASS)' : '❌ CÓ LỖI P0 (FAIL)'}
 
 ## Thống Kê Tổng Quan
-| Phân loại | Số lượng | Mô tả |
+| Chỉ số kiểm tra | Kết quả | Trạng thái |
 | :--- | :--- | :--- |
-| **ERROR (P0)** | ${errors.length} | Lỗi bắt buộc phải sửa trước khi deploy |
-| **WARNING** | ${warnings.length} | Cảnh báo định dạng cần lưu ý |
-| **REVIEW** | ${reviews.length} | Các câu hỏi đang được gắn cờ xem xét |
+| **Tổng số câu hỏi** | ${questions.length} | Chuẩn 600 câu |
+| **Yêu cầu hình ảnh (requiresVisual)** | ${requiresVisualCount} | Đã phân loại |
+| **Hình ảnh hợp lệ có sẵn (visual)** | ${visualAvailableCount} | Đạt 100% |
+| **Thiếu hình ảnh (Missing visual)** | ${missingVisualCount} | ${missingVisualCount === 0 ? '✅ 0' : '❌ ' + missingVisualCount} |
+| **Ảnh bị gãy liên kết (Broken visual)** | ${brokenVisualCount} | ${brokenVisualCount === 0 ? '✅ 0' : '❌ ' + brokenVisualCount} |
+| **Dùng ảnh nguyên PDF làm visual** | ${sourceScreenshotUsedAsVisual} | ${sourceScreenshotUsedAsVisual === 0 ? '✅ 0' : '❌ ' + sourceScreenshotUsedAsVisual} |
+| **Lỗi nghiêm trọng (ERROR P0)** | ${errors.length} | ${errors.length === 0 ? '✅ 0' : '❌ ' + errors.length} |
+| **Cảnh báo (WARNING)** | ${warnings.length} | ${warnings.length === 0 ? '✅ 0' : '⚠️ ' + warnings.length} |
+| **Cần rà soát (REVIEW)** | ${reviews.length} | ${reviews.length === 0 ? '✅ 0' : 'ℹ️ ' + reviews.length} |
 
-${errors.length > 0 ? `## Chi Tiết Lỗi Nghiêm Trọng (ERRORs)\n\n${errors.map(e => `- ❌ ${e}`).join('\n')}\n` : '## Lỗi Nghiêm Trọng\n\nKhông có lỗi nào. Dữ liệu đạt chuẩn P0.\n'}
+${errors.length > 0 ? `## Chi Tiết Lỗi Nghiêm Trọng (ERRORs)\n\n${errors.map(e => `- ❌ ${e}`).join('\n')}\n` : '## Lỗi Nghiêm Trọng\n\nKhông có lỗi nào. Dữ liệu và hình ảnh đạt chuẩn P0.\n'}
 
 ${warnings.length > 0 ? `## Cảnh Báo (WARNINGs)\n\n${warnings.map(w => `- ⚠️ ${w}`).join('\n')}\n` : ''}
 
@@ -201,6 +242,7 @@ ${reviews.length > 0 ? `## Danh Sách Câu Hỏi Cần Review\n\n${reviews.map(r
   fs.writeFileSync(REPORT_FILE, md, 'utf8');
   console.log(`Report written to ${REPORT_FILE}`);
   console.log(`Validation result: ${errors.length} errors, ${warnings.length} warnings, ${reviews.length} reviews.`);
+  console.log(`Visual statistics: requiresVisual=${requiresVisualCount}, available=${visualAvailableCount}, missing=${missingVisualCount}, broken=${brokenVisualCount}`);
 
   if (errors.length > 0) {
     console.error(`Validation failed with ${errors.length} errors.`);

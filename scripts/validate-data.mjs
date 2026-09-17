@@ -1,0 +1,213 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const rootDir = path.resolve(__dirname, '..');
+
+const DATA_FILE = path.join(rootDir, 'data', 'questions.json');
+const REPORT_FILE = path.join(rootDir, 'reports', 'data-validation.md');
+
+const ALLOWED_GROUPS = new Set([
+  'Lý thuyết',
+  'Biển báo & vạch kẻ đường',
+  'Sa hình & tình huống'
+]);
+
+function runValidation() {
+  const errors = [];
+  const warnings = [];
+  const reviews = [];
+
+  if (!fs.existsSync(DATA_FILE)) {
+    console.error(`ERROR: Data file not found at ${DATA_FILE}`);
+    process.exit(1);
+  }
+
+  let questions = [];
+  try {
+    const raw = fs.readFileSync(DATA_FILE, 'utf8');
+    questions = JSON.parse(raw);
+  } catch (err) {
+    console.error(`ERROR: Failed to parse JSON from ${DATA_FILE}: ${err.message}`);
+    process.exit(1);
+  }
+
+  // 1. Check count
+  if (questions.length !== 600) {
+    errors.push(`Expected exactly 600 questions, but found ${questions.length}`);
+  }
+
+  const seenIds = new Set();
+  const seenNumbers = new Set();
+
+  questions.forEach((q, idx) => {
+    const expectedId = idx + 1;
+    const qLabel = `Q#${q?.id ?? idx + 1}`;
+
+    // ID checks
+    if (typeof q.id !== 'number' || q.id !== expectedId) {
+      errors.push(`${qLabel}: Invalid ID ${q.id}, expected ${expectedId}`);
+    }
+    if (seenIds.has(q.id)) {
+      errors.push(`${qLabel}: Duplicate ID ${q.id}`);
+    }
+    seenIds.add(q.id);
+
+    // Number checks
+    if (typeof q.number !== 'number' || q.number !== q.id) {
+      errors.push(`${qLabel}: Number ${q.number} does not match ID ${q.id}`);
+    }
+    if (seenNumbers.has(q.number)) {
+      errors.push(`${qLabel}: Duplicate number ${q.number}`);
+    }
+    seenNumbers.add(q.number);
+
+    // Question text checks
+    if (!q.question || typeof q.question !== 'string' || !q.question.trim()) {
+      errors.push(`${qLabel}: Question text is empty`);
+    } else {
+      // Check embedded 'Câu XXX' mismatch
+      const m = q.question.match(/Câu\s+(\d+)\s*:/i);
+      if (m) {
+        const embNum = parseInt(m[1], 10);
+        if (embNum !== q.number) {
+          errors.push(`${qLabel}: Embedded question number "Câu ${embNum}" does not match ID ${q.number}`);
+        } else {
+          warnings.push(`${qLabel}: Redundant embedded prefix "Câu ${embNum}:" in question text`);
+        }
+      }
+
+      // Check suspicious OCR chars in question
+      if (/@@/.test(q.question)) {
+        errors.push(`${qLabel}: Contains suspicious "@@" in question text`);
+      }
+      if (/[Â®\uFFFD\u00A9\u00AE]/.test(q.question)) {
+        errors.push(`${qLabel}: Contains suspicious OCR symbol in question text`);
+      }
+      if (/^\s*Ô\s+/.test(q.question)) {
+        errors.push(`${qLabel}: Contains radio-button artifact "Ô " at start of question text`);
+      }
+    }
+
+    // Options checks
+    if (!Array.isArray(q.options) || q.options.length < 2) {
+      errors.push(`${qLabel}: Must have at least 2 options, found ${q.options ? q.options.length : 0}`);
+    } else if (q.options.length > 4) {
+      errors.push(`${qLabel}: Has ${q.options.length} options (standard B2 format has 2 to 4 options)`);
+    } else {
+      q.options.forEach((opt, optIdx) => {
+        if (!opt || typeof opt !== 'string' || !opt.trim()) {
+          errors.push(`${qLabel} [Option ${optIdx}]: Option is empty`);
+        } else {
+          if (/^Phương án \d+$/i.test(opt.trim())) {
+            errors.push(`${qLabel} [Option ${optIdx}]: Placeholder option detected ("${opt.trim()}")`);
+          }
+          if (/^\s*Ô\s+/.test(opt)) {
+            errors.push(`${qLabel} [Option ${optIdx}]: Leading OCR radio-button artifact "Ô "`);
+          }
+          if (/^\s*Ð\s+/.test(opt) || /^\s*Đ\s+/.test(opt)) {
+            errors.push(`${qLabel} [Option ${optIdx}]: Leading OCR artifact "Ð " or "Đ "`);
+          }
+          if (/^\s*\)\s*/.test(opt)) {
+            errors.push(`${qLabel} [Option ${optIdx}]: Leading OCR bracket artifact ")"`);
+          }
+          if (/[Â®\uFFFD\u00A9\u00AE]/.test(opt)) {
+            errors.push(`${qLabel} [Option ${optIdx}]: Suspicious OCR artifact in option text: "${opt.slice(0, 40)}"`);
+          }
+          if (/@@/.test(opt)) {
+            errors.push(`${qLabel} [Option ${optIdx}]: Contains "@@" artifact`);
+          }
+        }
+      });
+    }
+
+    // correctIndex checks
+    if (
+      typeof q.correctIndex !== 'number' ||
+      !Number.isInteger(q.correctIndex) ||
+      q.correctIndex < 0 ||
+      (Array.isArray(q.options) && q.correctIndex >= q.options.length)
+    ) {
+      errors.push(`${qLabel}: Invalid correctIndex ${q.correctIndex} for ${q.options ? q.options.length : 0} options`);
+    }
+
+    // Source verification
+    if (!q.source || typeof q.source.page !== 'number' || q.source.page < 1) {
+      errors.push(`${qLabel}: Invalid source page (${q.source?.page})`);
+    }
+
+    // Physical source image check
+    if (!q.sourceQuestionImage || typeof q.sourceQuestionImage !== 'string') {
+      errors.push(`${qLabel}: Missing sourceQuestionImage path`);
+    } else {
+      const fullPath = path.join(rootDir, q.sourceQuestionImage);
+      if (!fs.existsSync(fullPath)) {
+        errors.push(`${qLabel}: sourceQuestionImage does not exist physically at ${q.sourceQuestionImage}`);
+      }
+    }
+
+    // Physical visual image check if visual specified
+    if (q.visual !== null && q.visual !== undefined) {
+      if (typeof q.visual !== 'string' || !q.visual.trim()) {
+        errors.push(`${qLabel}: visual field is invalid`);
+      } else {
+        const fullVisualPath = path.join(rootDir, q.visual);
+        if (!fs.existsSync(fullVisualPath)) {
+          errors.push(`${qLabel}: visual file does not exist physically at ${q.visual}`);
+        }
+      }
+    }
+
+    // Group check
+    if (!ALLOWED_GROUPS.has(q.group)) {
+      errors.push(`${qLabel}: Invalid group "${q.group}". Allowed: ${Array.from(ALLOWED_GROUPS).join(', ')}`);
+    }
+
+    // Quality / review check
+    if (q.quality && q.quality.needsReview) {
+      reviews.push(`${qLabel}: Flagged with needsReview: true`);
+    }
+  });
+
+  // Generate markdown report
+  const reportDir = path.dirname(REPORT_FILE);
+  if (!fs.existsSync(reportDir)) {
+    fs.mkdirSync(reportDir, { recursive: true });
+  }
+
+  const timestamp = new Date().toISOString();
+  const md = `# Báo Cáo Kiểm Tra Chất Lượng Dữ Liệu (Data Validation Report)
+
+- **Thời điểm kiểm tra:** ${timestamp}
+- **Tổng số câu hỏi trong dataset:** ${questions.length} / 600
+- **Trạng thái:** ${errors.length === 0 ? '✅ ĐẠT YÊU CẦU (PASS)' : '❌ CÓ LỖI P0 (FAIL)'}
+
+## Thống Kê Tổng Quan
+| Phân loại | Số lượng | Mô tả |
+| :--- | :--- | :--- |
+| **ERROR (P0)** | ${errors.length} | Lỗi bắt buộc phải sửa trước khi deploy |
+| **WARNING** | ${warnings.length} | Cảnh báo định dạng cần lưu ý |
+| **REVIEW** | ${reviews.length} | Các câu hỏi đang được gắn cờ xem xét |
+
+${errors.length > 0 ? `## Chi Tiết Lỗi Nghiêm Trọng (ERRORs)\n\n${errors.map(e => `- ❌ ${e}`).join('\n')}\n` : '## Lỗi Nghiêm Trọng\n\nKhông có lỗi nào.\n'}
+
+${warnings.length > 0 ? `## Cảnh Báo (WARNINGs)\n\n${warnings.map(w => `- ⚠️ ${w}`).join('\n')}\n` : ''}
+
+${reviews.length > 0 ? `## Danh Sách Câu Hỏi Cần Review\n\n${reviews.map(r => `- ℹ️ ${r}`).join('\n')}\n` : ''}
+`;
+
+  fs.writeFileSync(REPORT_FILE, md, 'utf8');
+  console.log(`Report written to ${REPORT_FILE}`);
+  console.log(`Validation result: ${errors.length} errors, ${warnings.length} warnings, ${reviews.length} reviews.`);
+
+  if (errors.length > 0) {
+    console.error(`Validation failed with ${errors.length} errors.`);
+    return false;
+  }
+  return true;
+}
+
+const ok = runValidation();
+process.exit(ok ? 0 : 1);

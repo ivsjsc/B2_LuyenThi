@@ -1,0 +1,21 @@
+{
+  "name": "b2-luyenthi",
+  "version": "1.0.0",
+  "description": "Ứng dụng luyện thi GPLX B2 từ bộ 600 câu hỏi nguồn",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "test": "node --test tests/logic.test.mjs",
+    "build": "node scripts/build.mjs",
+    "sync": "node scripts/build.mjs",
+    "predeploy": "npm run build"
+  },
+  "keywords": [
+    "gplx",
+    "b2",
+    "luyen-thi",
+    "pwa"
+  ],
+  "author": "ivsjsc",
+  "license": "MIT"
+}

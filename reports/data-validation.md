@@ -1,6 +1,6 @@
 # Báo Cáo Kiểm Tra Chất Lượng Dữ Liệu (Data Validation Report)
 
-- **Thời điểm kiểm tra:** 2026-09-17T15:18:16.460Z
+- **Thời điểm kiểm tra:** 2026-09-17T15:30:20.731Z
 - **Tổng số câu hỏi trong dataset:** 600 / 600
 - **Trạng thái:** ✅ ĐẠT YÊU CẦU (PASS)
 

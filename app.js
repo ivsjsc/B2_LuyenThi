@@ -274,32 +274,75 @@ function nextExamQuestion(delta = 1) {
   }
 }
 
+function openConfirmModal({ title, message, confirmText = 'Xác nhận', confirmClass = 'btn-primary', onConfirm }) {
+  const container = document.getElementById('modal-container');
+  if (!container) return;
+
+  window._pendingConfirmAction = onConfirm;
+
+  container.innerHTML = `
+    <div class="modal-overlay" onclick="closeConfirmModal(event)">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <h3 style="margin-top: 0;">${escapeHtml(title)}</h3>
+        <p style="color: var(--text-muted); font-size: 14px; line-height: 1.5;">${escapeHtml(message)}</p>
+        <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px;">
+          <button class="btn btn-ghost" onclick="closeConfirmModal()">Hủy</button>
+          <button class="btn ${confirmClass}" onclick="executeConfirmAction()">${escapeHtml(confirmText)}</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function closeConfirmModal(e) {
+  if (e && e.target && !e.target.classList.contains('modal-overlay')) return;
+  window._pendingConfirmAction = null;
+  const container = document.getElementById('modal-container');
+  if (container) container.innerHTML = '';
+}
+
+function executeConfirmAction() {
+  const action = window._pendingConfirmAction;
+  closeConfirmModal();
+  if (typeof action === 'function') {
+    action();
+  }
+}
+
 function submitExam() {
   if (!P.exam) return;
   const total = P.exam.questions.length;
   const answeredCount = Object.keys(P.exam.answers).length;
   const unansweredCount = total - answeredCount;
 
+  const doSubmit = () => {
+    let correctCount = 0;
+    P.exam.questions.forEach(id => {
+      const q = getQuestionById(id);
+      const chosen = P.exam.answers[id];
+      if (q && chosen !== undefined && chosen === q.correctIndex) {
+        correctCount++;
+      }
+    });
+
+    P.exam.submitted = true;
+    P.exam.score = correctCount;
+    saveState();
+    render();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+
   if (unansweredCount > 0) {
-    const confirmSubmit = confirm(`Bạn còn ${unansweredCount} câu chưa trả lời. Bạn có chắc chắn muốn nộp bài không?`);
-    if (!confirmSubmit) return;
+    openConfirmModal({
+      title: 'Xác nhận nộp bài thi',
+      message: `Bạn còn ${unansweredCount} câu chưa trả lời. Bạn có chắc chắn muốn nộp bài thi ngay bây giờ không?`,
+      confirmText: 'Nộp bài ngay',
+      confirmClass: 'btn-danger',
+      onConfirm: doSubmit
+    });
+  } else {
+    doSubmit();
   }
-
-  // Calculate score
-  let correctCount = 0;
-  P.exam.questions.forEach(id => {
-    const q = getQuestionById(id);
-    const chosen = P.exam.answers[id];
-    if (q && chosen !== undefined && chosen === q.correctIndex) {
-      correctCount++;
-    }
-  });
-
-  P.exam.submitted = true;
-  P.exam.score = correctCount;
-  saveState();
-  render();
-  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 // ----------------------------------------------------
@@ -961,29 +1004,39 @@ function importProgress(event) {
 }
 
 function resetWrongAnswers() {
-  if (confirm('Bạn có muốn xóa toàn bộ lịch sử các câu đã trả lời sai không?')) {
-    const updatedAnswers = {};
-    for (const [id, a] of Object.entries(P.answers)) {
-      if (a.correct) {
-        updatedAnswers[id] = a;
+  openConfirmModal({
+    title: 'Đặt lại danh sách câu sai',
+    message: 'Bạn có muốn xóa toàn bộ lịch sử các câu đã trả lời sai không?',
+    confirmText: 'Xóa câu sai',
+    confirmClass: 'btn-danger',
+    onConfirm: () => {
+      const updatedAnswers = {};
+      for (const [id, a] of Object.entries(P.answers)) {
+        if (a.correct) {
+          updatedAnswers[id] = a;
+        }
       }
+      P.answers = updatedAnswers;
+      saveState();
+      closeDataModal();
+      render();
     }
-    P.answers = updatedAnswers;
-    saveState();
-    alert('Đã xóa dữ liệu câu sai.');
-    closeDataModal();
-    render();
-  }
+  });
 }
 
 function resetAllProgress() {
-  if (confirm('CẢNH BÁO: Toàn bộ tiến độ học, câu đúng/sai và đánh dấu sẽ bị xóa trắng. Bạn có chắc chắn không?')) {
-    P = { ...DEFAULT_STATE };
-    saveState();
-    alert('Đã xóa trắng toàn bộ tiến độ.');
-    closeDataModal();
-    render();
-  }
+  openConfirmModal({
+    title: 'CẢNH BÁO: Xóa toàn bộ tiến độ',
+    message: 'Toàn bộ tiến độ học, câu đúng/sai và đánh dấu sẽ bị xóa trắng hoàn toàn. Bạn có chắc chắn muốn thực hiện không?',
+    confirmText: 'Xóa tất cả',
+    confirmClass: 'btn-danger',
+    onConfirm: () => {
+      P = { ...DEFAULT_STATE };
+      saveState();
+      closeDataModal();
+      render();
+    }
+  });
 }
 
 // ----------------------------------------------------
@@ -1146,6 +1199,9 @@ window.openLightbox = openLightbox;
 window.closeLightbox = closeLightbox;
 window.openDataModal = openDataModal;
 window.closeDataModal = closeDataModal;
+window.openConfirmModal = openConfirmModal;
+window.closeConfirmModal = closeConfirmModal;
+window.executeConfirmAction = executeConfirmAction;
 window.exportProgress = exportProgress;
 window.importProgress = importProgress;
 window.resetWrongAnswers = resetWrongAnswers;

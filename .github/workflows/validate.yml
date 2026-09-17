@@ -1,0 +1,32 @@
+name: Validate & Test B2 LuyenThi
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run 600 Questions Data Validator
+        run: npm run validate
+
+      - name: Run Core Logic & Integrity Tests
+        run: npm test
+
+      - name: Build & Sync to public/
+        run: npm run build
+
+      - name: Verify Single Source of Truth Invariant (No git diff in public/)
+        run: git diff --exit-code public/

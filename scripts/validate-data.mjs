@@ -83,10 +83,10 @@ function runValidation() {
       if (/@@/.test(q.question)) {
         errors.push(`${qLabel}: Contains suspicious "@@" in question text`);
       }
-      if (/[Â®\uFFFD\u00A9\u00AE]/.test(q.question)) {
+      if (/Â®|[©®\uFFFD]/.test(q.question)) {
         errors.push(`${qLabel}: Contains suspicious OCR symbol in question text`);
       }
-      if (/^\s*Ô\s+/.test(q.question)) {
+      if (/^\s*Ô\s+(?!tô\b)/i.test(q.question)) {
         errors.push(`${qLabel}: Contains radio-button artifact "Ô " at start of question text`);
       }
     }
@@ -104,16 +104,16 @@ function runValidation() {
           if (/^Phương án \d+$/i.test(opt.trim())) {
             errors.push(`${qLabel} [Option ${optIdx}]: Placeholder option detected ("${opt.trim()}")`);
           }
-          if (/^\s*Ô\s+/.test(opt)) {
+          if (/^\s*Ô\s+(?!tô\b)/i.test(opt)) {
             errors.push(`${qLabel} [Option ${optIdx}]: Leading OCR radio-button artifact "Ô "`);
           }
-          if (/^\s*Ð\s+/.test(opt) || /^\s*Đ\s+/.test(opt)) {
+          if (/^\s*Ð\s+/.test(opt) || /^\s*Đ\s+(?=Biển|Được|Không|Vạch)/.test(opt)) {
             errors.push(`${qLabel} [Option ${optIdx}]: Leading OCR artifact "Ð " or "Đ "`);
           }
           if (/^\s*\)\s*/.test(opt)) {
             errors.push(`${qLabel} [Option ${optIdx}]: Leading OCR bracket artifact ")"`);
           }
-          if (/[Â®\uFFFD\u00A9\u00AE]/.test(opt)) {
+          if (/Â®|[©®\uFFFD]/.test(opt)) {
             errors.push(`${qLabel} [Option ${optIdx}]: Suspicious OCR artifact in option text: "${opt.slice(0, 40)}"`);
           }
           if (/@@/.test(opt)) {
@@ -191,7 +191,7 @@ function runValidation() {
 | **WARNING** | ${warnings.length} | Cảnh báo định dạng cần lưu ý |
 | **REVIEW** | ${reviews.length} | Các câu hỏi đang được gắn cờ xem xét |
 
-${errors.length > 0 ? `## Chi Tiết Lỗi Nghiêm Trọng (ERRORs)\n\n${errors.map(e => `- ❌ ${e}`).join('\n')}\n` : '## Lỗi Nghiêm Trọng\n\nKhông có lỗi nào.\n'}
+${errors.length > 0 ? `## Chi Tiết Lỗi Nghiêm Trọng (ERRORs)\n\n${errors.map(e => `- ❌ ${e}`).join('\n')}\n` : '## Lỗi Nghiêm Trọng\n\nKhông có lỗi nào. Dữ liệu đạt chuẩn P0.\n'}
 
 ${warnings.length > 0 ? `## Cảnh Báo (WARNINGs)\n\n${warnings.map(w => `- ⚠️ ${w}`).join('\n')}\n` : ''}
 

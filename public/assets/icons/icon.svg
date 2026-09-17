@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f0fdfa" />
+    </linearGradient>
+  </defs>
+  <!-- Background rounded rect -->
+  <rect width="512" height="512" rx="112" fill="url(#g)" />
+  <!-- Steering wheel outer ring -->
+  <circle cx="256" cy="236" r="140" fill="none" stroke="#ffffff" stroke-width="26" opacity="0.95" />
+  <!-- Center hub -->
+  <circle cx="256" cy="236" r="44" fill="#ffffff" />
+  <!-- Steering wheel spokes -->
+  <line x1="118" y1="236" x2="212" y2="236" stroke="#ffffff" stroke-width="22" stroke-linecap="round" />
+  <line x1="300" y1="236" x2="394" y2="236" stroke="#ffffff" stroke-width="22" stroke-linecap="round" />
+  <line x1="256" y1="280" x2="256" y2="374" stroke="#ffffff" stroke-width="22" stroke-linecap="round" />
+  <!-- Text B2 Badge -->
+  <rect x="186" y="396" width="140" height="56" rx="16" fill="#facc15" />
+  <text x="256" y="437" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-weight="900" font-size="36" fill="#134e4a">B2</text>
+</svg>

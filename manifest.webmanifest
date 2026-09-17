@@ -1,9 +1,36 @@
 {
-  "name": "Luyện thi GPLX B2",
+  "name": "Luyện thi GPLX B2 - 600 câu hỏi",
   "short_name": "B2 Luyện Thi",
+  "description": "Ứng dụng ôn luyện và thi thử lý thuyết giấy phép lái xe ô tô hạng B2 từ bộ 600 câu hỏi nguồn chuẩn xác, hỗ trợ offline đầy đủ.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f8f9",
+  "orientation": "portrait",
+  "background_color": "#f4f7f7",
   "theme_color": "#0f766e",
-  "lang": "vi"
+  "lang": "vi",
+  "categories": [
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
     "options": [
       "Phân mặt đường và lề đường.",
       "Phản đường xe chạy.",
-      "Ô Phân đường xe cơ giới."
+      "Phân đường xe cơ giới."
     ],
     "correctIndex": 1,
     "explanation": "Phần đường xe chạy là phẳn của đường bộ được sử dụng cho phương tiện giao thông qua lại.",
@@ -52,7 +52,7 @@
     "number": 3,
     "question": "Khái niệm “Khổ giới hạn đường bộ” được hiểu như thế nào là đúng?",
     "options": [
-      "Ấ Là khoảng trống có kích thước giới hạn vẻ chiễu cao, chiều rộng của đường, cầu, bến phả, hằm đường",
+      "Là khoảng trống có kích thước giới hạn vẻ chiễu cao, chiều rộng của đường, cầu, bến phả, hằm đường",
       "Là khoảng trống có kích thước giới hạn về chiều rộng của đường, cầu, bến phà, hằm trên đường bộ để.",
       "Là khoảng trống có kích thước giới hạn về chiều cao của cầu, bến phà, hằm trên đường bộ để các xe"
     ],
@@ -126,7 +126,7 @@
     "options": [
       "Là người điều khiển xe cơ giới",
       "Là người điều khiển xe thô sơ.",
-      "Ô Là người điều khiển xe có súc vật kéo."
+      "Là người điều khiển xe có súc vật kéo."
     ],
     "correctIndex": 0,
     "explanation": "Người lái xe là người điều khiển xe cơ giới.",
@@ -146,10 +146,10 @@
   {
     "id": 7,
     "number": 7,
-    "question": "Đường mà trên đó phương tiện tham gia giao thông được các phương tiện giao thông đến từ: hướng khác nhường đường khi qua nơi đường giao nhau, được cắm biển báo hiệu đường ưu tiên là loại đường gì?",
+    "question": "Đường mà trên đó phương tiện tham gia giao thông được các phương tiện giao thông đến từ: hướng khác nhường đường khi qua nơi đường giao nhau, được cấm biển báo hiệu đường ưu tiên là loại đường gì?",
     "options": [
       "Đường không ưu tiên.",
-      "Ô Đường tỉnh lộ.",
+      "Đường tỉnh lộ.",
       "Đường quốc lộ.",
       "Đường ưu tiên."
     ],
@@ -173,7 +173,7 @@
     "number": 8,
     "question": "Khái niệm “phương tiện giao thông cơ giới đường bộ” được hiểu thế nào là đúng?",
     "options": [
-      "Ô Gồm xe ô tô; máy kéo; xe mô tô hai bánh; xe mô tô ba bánh; xe gắn máy; xe cơ giới dùng cho người",
+      "Gồm xe ô tô; máy kéo; xe mô tô hai bánh; xe mô tô ba bánh; xe gắn máy; xe cơ giới dùng cho người",
       "Gồm xe ô tô; máy kéo; rơ moóc hoặc sơ mi rơ moóc được kéo bởi xe ô tô, máy kéo; xe mô tô hai bánh;"
     ],
     "correctIndex": 1,
@@ -196,7 +196,7 @@
     "number": 9,
     "question": "Khái niệm “phương tiện giao thông thô sơ đường bộ” được hiểu thế nào là đúng?",
     "options": [
-      "Ấ® Gồm xe đao kể cả xe đao máv. xe đan điên. xe xích lô. xe lăn dùng cho người khuvết tât. xe súc vật",
+      "Gồm xe đạp kể cả xe đạp máy, xe đạp điện, xe xích lô, xe lăn dùng cho người khuyết tật, xe súc vật kéo và các loại xe tương tự.",
       "Gồm xe đạp kể cả xe đạp máy, xe đạp điện, xe gắn máy, xe cơ giới dùng cho người khuyết tật và xe",
       "Gồm xe ô tô, máy kéo, rơ moóc hoặc sơ mi rơ moóc được kéo bởi xe ô tô, máy kéo."
     ],
@@ -245,7 +245,7 @@
     "question": "“Người tham gia giao thông đường bộ” gồm những đối tượng nào?",
     "options": [
       "Người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ.",
-      "Ô Người điều khiển, dẫn dắt súc vật; người đi bộ trên đường bộ.",
+      "Người điều khiển, dẫn dắt súc vật; người đi bộ trên đường bộ.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 2,
@@ -292,7 +292,7 @@
     "number": 13,
     "question": "Khái niệm “người điều khiển giao thông” được hiểu như thế nào là đúng?",
     "options": [
-      "Là người điều khiển phương tiện tham gia giao thông tại nơi thi công, nơi ùn tắc giao thông, ở bến phà,",
+      "Là người điều khiển phương tiện tham gia giao thông tại nơi thi công, nơi ùn tắc giao thông, ở bến phà.",
       "tại cầu đường bộ đi chung với đường sắt.",
       "Là cảnh sát giao thông, người được giao nhiệm vụ hướng dẫn giao thông tại nơi thi công, nơi ùn tắc",
       "Là người tham gia giao thông tại nơi thi công, nơi ùn tắc giao thông, ở bến phà, tại cầu đường bộ đi"
@@ -387,12 +387,12 @@
   {
     "id": 17,
     "number": 17,
-    "question": "Hành vi nào dưới đây bị nghiêm cắm?",
+    "question": "Hành vi nào dưới đây bị nghiêm cấm?",
     "options": [
       "Đỗ xe trên đường phố",
       "Sử dụng xe đạp đi trên các tuyến quốc lộ có tốc độ cao.",
       "( Làm hỏng cố ý coc tiêu. qương cầu. dải phân cách.",
-      "Ô Sử dụng còi và quay đầu xe trong khu dân cư."
+      "Sử dụng còi và quay đầu xe trong khu dân cư."
     ],
     "correctIndex": 2,
     "explanation": "Hành vi làm hỏng cọc tiêu bị nghiêm cắm.",
@@ -412,12 +412,12 @@
   {
     "id": 18,
     "number": 18,
-    "question": "Hành vi đưa xe cơ giới, xe máy chuyên dùng không bảo đảm tiêu chuẩn an toàn kỹ thuật và bảo vệ môi trường vào tham gia giao thông đường bộ có bị nghiêm cắm hay không?",
+    "question": "Hành vi đưa xe cơ giới, xe máy chuyên dùng không bảo đảm tiêu chuẩn an toàn kỹ thuật và bảo vệ môi trường vào tham gia giao thông đường bộ có bị nghiêm cấm hay không?",
     "options": [
-      "Không nghiêm cắm.",
-      "Bị nghiêm cắm.",
-      "Bị nghiêm cắm tùy theo các tuyến đường.",
-      "Bị nghiêm cắm tuỳ theo loại xe."
+      "Không nghiêm cấm.",
+      "Bị nghiêm cấm.",
+      "Bị nghiêm cấm tùy theo các tuyến đường.",
+      "Bị nghiêm cấm tuỳ theo loại xe."
     ],
     "correctIndex": 1,
     "explanation": "Hành vi đưa xe không đảm bảo an toàn kỹ thuật bị nghiêm cắm.",
@@ -461,11 +461,11 @@
   {
     "id": 20,
     "number": 20,
-    "question": "Người điều khiển phương tiện giao thông đường bộ mà trong cơ thể có chất ma túy có bị nghiêm cắm hay không?",
+    "question": "Người điều khiển phương tiện giao thông đường bộ mà trong cơ thể có chất ma túy có bị nghiêm cấm hay không?",
     "options": [
-      "Bị nghiêm cắm.",
-      "Không bị nghiêm cắm.",
-      "Không bị nghiêm cắm, nếu có chất ma túy ở mức nhẹ, có thể điều khiển phương tiện tham gia giao."
+      "Bị nghiêm cấm.",
+      "Không bị nghiêm cấm.",
+      "Không bị nghiêm cấm, nếu có chất ma túy ở mức nhẹ, có thể điều khiển phương tiện tham gia giao."
     ],
     "correctIndex": 0,
     "explanation": "Có ma tuý bị nghiêm cắm.",
@@ -488,7 +488,7 @@
     "question": "Việc lái xe mô tô, ô tô, máy kéo ngay sau khi uống rượu, bia có được phép hay không?",
     "options": [
       "Không được phép.",
-      "Ô Chỉ được lái ở tốc độ chậm và quãng đường ngắn.",
+      "Chỉ được lái ở tốc độ chậm và quãng đường ngắn.",
       "Chỉ được lái nếu trong cơ thể có nồng độ cồn thắp."
     ],
     "correctIndex": 0,
@@ -509,11 +509,11 @@
   {
     "id": 22,
     "number": 22,
-    "question": "Người điều khiển xe ô tô, mô tô, máy kéo trên đường mà trong máu hoặc hơi thở có nồng độ cồn có bị nghiêm cắm không?",
+    "question": "Người điều khiển xe ô tô, mô tô, máy kéo trên đường mà trong máu hoặc hơi thở có nồng độ cồn có bị nghiêm cấm không?",
     "options": [
-      "Bị nghiêm cắm.",
-      "Ô Không bị nghiêm cắm.",
-      "Không bị nghiêm cắm, nếu nồng độ cồn trong máu ở mức nhẹ, có thể điều khiển phương tiện tham gia"
+      "Bị nghiêm cấm.",
+      "Không bị nghiêm cấm.",
+      "Không bị nghiêm cấm, nếu nồng độ cồn trong máu ở mức nhẹ, có thể điều khiển phương tiện tham gia"
     ],
     "correctIndex": 0,
     "explanation": "Trong máu hoặc hơi thở có nồng độ cồn bị nghiêm cắm.",
@@ -557,7 +557,7 @@
   {
     "id": 24,
     "number": 24,
-    "question": "Theo Luật phòng chống tác hại của rượu, bia, đối tượng nào dưới đây bị cắm sử dụng rượu, bia khi tham gia giao thông?",
+    "question": "Theo Luật phòng chống tác hại của rượu, bia, đối tượng nào dưới đây bị cấm sử dụng rượu, bia khi tham gia giao thông?",
     "options": [
       "Người điều khiển: Xe ô tô, xe mô tô, xe đạp, xe gắn máy.",
       "Người ngồi phía sau người điều khiển xe cơ giới.",
@@ -587,7 +587,7 @@
       "Chỉ được thực hiện nếu đã hướng dẫn đầy đủ.",
       "Không được phép.",
       "Được phép tùy từng trường hợp.",
-      "Ô Chỉ được phép thực hiện với thành viên trong gia đình."
+      "Chỉ được phép thực hiện với thành viên trong gia đình."
     ],
     "correctIndex": 1,
     "explanation": "Không được phép giao xe cho người không đủ điều khiện tham gia giao thông.",
@@ -607,11 +607,11 @@
   {
     "id": 26,
     "number": 26,
-    "question": "Hành vi điều khiển xe cơ giới chạy quá tốc độ quy định, giành đường, vượt âu có bị nghiêm",
+    "question": "Hành vi điều khiển xe cơ giới chạy quá tốc độ quy định, giành đường, vượt ẩu có bị nghiêm cấm hay không?",
     "options": [
-      "Ô Bị nghiêm cắm tùy từng trường hợp.",
-      "Không bị nghiêm cắm.",
-      "Bị nghiêm cắm."
+      "Bị nghiêm cấm tùy từng trường hợp.",
+      "Không bị nghiêm cấm.",
+      "Bị nghiêm cấm."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -633,9 +633,9 @@
     "number": 27,
     "question": "Khi lái xe trên đường, người lái xe cẳn quan sát và bảo đảm tốc độ phương tiện như thế nào?",
     "options": [
-      "Ô Chỉ lớn hơn tốc độ tối đa cho phép khi đường vắng.",
+      "Chỉ lớn hơn tốc độ tối đa cho phép khi đường vắng.",
       "Chỉ lớn hơn tốc độ tối đa cho phép vào ban đêm.",
-      "Ấ Không vượt quả tốc đô cho phép."
+      "Không vượt quả tốc đô cho phép."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -658,7 +658,7 @@
     "question": "Phương tiện giao thông đường bộ di chuyển với tốc độ thắp hơn phải đi như thế nào?",
     "options": [
       "bi về phía bên trái.",
-      "Â® Đi về phía bên phải.",
+      "Đi về phía bên phải.",
       "Đi ở giữa."
     ],
     "correctIndex": 1,
@@ -684,7 +684,7 @@
       "Đi ở làn bên phải trong cùng.",
       "Đi ở làn phía bên trái.",
       "Đi ở làn giữa.",
-      "Ô Bi ở bắt cứ làn nào nhưng phải bắm đèn cảnh báo nguy hiểm để báo hiệu cho các phương tiện khác."
+      "Bi ở bắt cứ làn nào nhưng phải bắm đèn cảnh báo nguy hiểm để báo hiệu cho các phương tiện khác."
     ],
     "correctIndex": 0,
     "explanation": "Tốc độ chậm đi ở làn bên phải trong củng.",
@@ -704,12 +704,12 @@
   {
     "id": 30,
     "number": 30,
-    "question": "Hành vi vượt xe tại các vị trí có tầm nhìn hạn chế, đường vòng, đầu dốc có bị nghiêm cắm hay không?",
+    "question": "Hành vi vượt xe tại các vị trí có tầm nhìn hạn chế, đường vòng, đầu dốc có bị nghiêm cấm hay không?",
     "options": [
-      "Không bị nghiêm cắm.",
-      "Không bị nghiêm cắm khi rắt vội.",
-      "Bị nghiêm cắm.",
-      "Không bị nghiêm cắm khi khẩn cắp."
+      "Không bị nghiêm cấm.",
+      "Không bị nghiêm cấm khi rắt vội.",
+      "Bị nghiêm cấm.",
+      "Không bị nghiêm cấm khi khẩn cắp."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -729,7 +729,7 @@
   {
     "id": 31,
     "number": 31,
-    "question": "Khi lái xe trong khu đô thị và đông dân cư trừ các khu vực có biển cắm sử dụng còi, người lái xe được sử dụng còi như thế nào trong các trường hợp dưới đây?",
+    "question": "Khi lái xe trong khu đô thị và đông dân cư trừ các khu vực có biển cấm sử dụng còi, người lái xe được sử dụng còi như thế nào trong các trường hợp dưới đây?",
     "options": [
       "Từ 22 giờ đêm đến 5 giờ sáng.",
       "Từ 5 giờ sáng đến 22 giờ tối.",
@@ -756,8 +756,8 @@
     "question": "Người lái xe sử dụng đèn như thế nào khi lái xe trong khu đô thị và đông dân cư vào ban đêm?",
     "options": [
       "Bắt cứ đèn nào miễn là mắt nhìn rõ phía trước.",
-      "Ô Chỉ bật đèn chiếu xa (đèn pha) khi không nhìn rõ đường.",
-      "Ô Đèn chiếu xa (đèn pha) khi đường vắng, đèn pha chiếu gắn (đèn cốt) khi có xe đi ngược chiểu.",
+      "Chỉ bật đèn chiếu xa (đèn pha) khi không nhìn rõ đường.",
+      "Đèn chiếu xa (đèn pha) khi đường vắng, đèn pha chiếu gắn (đèn cốt) khi có xe đi ngược chiểu.",
       "Đèn chiếu gần (đèn cốt)."
     ],
     "correctIndex": 3,
@@ -781,7 +781,7 @@
     "question": "Hành vi lắp đặt, sử dụng còi, đèn không đúng thiết kế của nhà sản xuất đổi với từng loại xe cơ giới có được phép hay không?",
     "options": [
       "Được phép.",
-      "Ấ Không được phép.",
+      "Không được phép.",
       "Được phép tùy từng trường hợp."
     ],
     "correctIndex": 1,
@@ -830,7 +830,7 @@
     "options": [
       "Được phép sản xuất, sử dụng khi bị mắt biển số.",
       "Được phép mua bán, sử dụng khi bị mắt biển số.",
-      "Ấ Nghiêm cắm sản xuất, mua bản, sử dụng trái phép."
+      "Nghiêm cấm sản xuất, mua bản, sử dụng trái phép."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -850,11 +850,11 @@
   {
     "id": 36,
     "number": 36,
-    "question": "HỤ HƯU VƯỢC AE BHdt PP tHƯƯHỤ HỰP H40 ĐI Ở HƯỚI Hy ở",
+    "question": "Người lái xe không được vượt xe khác khi gặp trường hợp nào ghi ở dưới đây?",
     "options": [
-      "Trên cầu hẹp có một làn xe. Nơi đường giao nhau, đường bộ giao nhau cùng mức với đường sắt; xe",
-      "Trên cầu có từ 02 làn xe trở lên; nơi đường bộ giao nhau không cùng mức với đường sắt; xe được.",
-      "Ô Trên đường có 2 làn đường được phân chia làn bằng vạch kẻ nét đứt."
+      "Trên cầu hẹp có một làn xe. Nơi đường giao nhau, đường bộ giao nhau cùng mức với đường sắt; xe được quyền ưu tiên đang phát tín hiệu ưu tiên đi làm nhiệm vụ.",
+      "Trên cầu có từ 02 làn xe trở lên; nơi đường bộ giao nhau không cùng mức với đường sắt; xe được quyền ưu tiên đang đi phía trước nhưng không phát tín hiệu ưu tiên.",
+      "Trên đường có 2 làn đường được phân chia làn bằng vạch kẻ nét đứt."
     ],
     "correctIndex": 0,
     "explanation": "Không được vượt trên cầu hẹp có một làn xe.",
@@ -876,7 +876,7 @@
     "number": 37,
     "question": "Ờ phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, đường cao tốc, đường hẹp, đường dốc, tại nơi đường bộ giao nhau cùng mức với đường sắt có được quay đầu xe hay. không?",
     "options": [
-      "Ô Được phép.",
+      "Được phép.",
       "Không được phép.",
       "Tùy từng trường hợp."
     ],
@@ -902,7 +902,7 @@
     "options": [
       "Không được vượt.",
       "Được vượt khi đang đi trên cầu.",
-      "Ô Được phép vượt khi đi qua nơi giao nhau có ít phương tiện cùng tham gia giao thông.",
+      "Được phép vượt khi đi qua nơi giao nhau có ít phương tiện cùng tham gia giao thông.",
       "Được vượt khi đảm bảo an toàn."
     ],
     "correctIndex": 3,
@@ -926,9 +926,9 @@
     "question": "Bạn đang lái xe phía trước có một xe cứu thương đang phát tín hiệu ưu tiên bạn có được phép vượt hay không?",
     "options": [
       "Không được vượt.",
-      "Ô Được vượt khi đang đi trên cầu.",
-      "Ô Được phép vượt khi đi qua nơi giao nhau có ít phương tiện cùng tham gia giao thông.",
-      "Ô Được vượt khi đảm bảo an toàn."
+      "Được vượt khi đang đi trên cầu.",
+      "Được phép vượt khi đi qua nơi giao nhau có ít phương tiện cùng tham gia giao thông.",
+      "Được vượt khi đảm bảo an toàn."
     ],
     "correctIndex": 0,
     "explanation": "Không được vượt khi đang phát tín hiệu ưu tiên.",
@@ -950,7 +950,7 @@
     "number": 40,
     "question": "Người lái xe không được quay đầu xe trong các trường hợp nào dưới đây?",
     "options": [
-      "Ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, đường cao tốc, đường hẹp,",
+      "Ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, đường cao tốc, đường hẹp.",
       "Ở phía trước hoặc phía sau của phần đường dành cho người đi bộ qua đường, trên đường quốc lộ, tại",
       "Cả ý 1 và ý 2."
     ],
@@ -975,7 +975,7 @@
     "question": "Bạn đang lái xe trong khu dân cư, có đông xe qua lại, néu muốn quay đầu xe bạn cần làm gì để tránh ùn tắc và đảm bảo an toàn giao thông?",
     "options": [
       "bi tiếp đến điểm giao cắt gần nhất hoặc nơi có biển bảo cho phép quay đầu xe.",
-      "Ô Bắm đèn khẩn cắp và quay đầu xe từ từ bảo đảm an toàn.",
+      "Bắm đèn khẩn cắp và quay đầu xe từ từ bảo đảm an toàn.",
       "Bắm còi liên tục khi quay đầu xe để cảnh báo các xe khác.",
       "Nhờ một người ra hiệu giao thông trên đường chậm lại trước khi quay đầu."
     ],
@@ -1000,8 +1000,8 @@
     "question": "Người lái xe không được lùi xe ở những khu vực nào dưới đây?",
     "options": [
       "Ở khu vực cho phép đỗ xe.",
-      "Ở khu vực cắm dừng và trên phần đường dành cho người đi bộ qua đường.",
-      "Ô Nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tằm nhìn bị che khuất,",
+      "Ở khu vực cấm dừng và trên phần đường dành cho người đi bộ qua đường.",
+      "Nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tằm nhìn bị che khuất.",
       "Cả ý 2 và ý 3."
     ],
     "correctIndex": 3,
@@ -1051,7 +1051,7 @@
       "Chỉ được thực hiện trên đường quốc lộ có hai làn xe một chiều.",
       "Chỉ được thực hiện trên đường cao tốc.",
       "Không được thực hiện vào ban ngày.",
-      "Â Không được phép."
+      "Không được phép."
     ],
     "correctIndex": 3,
     "explanation": "Xe kéo đã kéo rơ moóc không được kéo thêm xe.",
@@ -1073,10 +1073,10 @@
     "number": 45,
     "question": "Người điều khiên xe mô tô hai bánh, ba bánh, xe gắn máy có được phép sử dụng xe để kéo. hoặc đây các phương tiện khác khi tham gia giao thông không?",
     "options": [
-      "Ô Được phép.",
+      "Được phép.",
       "Nếu phương tiện được kéo, đẩy có khối lượng nhỏ hơn phương tiện của mình.",
       "Tùy trường hợp.",
-      "Ấ Không được phép."
+      "Không được phép."
     ],
     "correctIndex": 3,
     "explanation": "Xe mô tô không được kéo xe khác.",
@@ -1100,7 +1100,7 @@
     "options": [
       "Được phép.",
       "Tùy trường hợp.",
-      "Ấ Không được phép."
+      "Không được phép."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -1122,7 +1122,7 @@
     "number": 47,
     "question": "Khi điều khiển xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy, những hành vi nào không được phép?",
     "options": [
-      "Ấ Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác, vật khác; sử dụng chân chống của xe quệt xuống",
+      "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác, vật khác; sử dụng chân chống của xe quệt xuống",
       "Buông một tay; sử dụng xe để chở người hoặc hàng hoá; để chân chạm xuống đắt khi khởi hành.",
       "Đội mũ bảo hiểm; chạy xe đúng tốc độ quy định và chắp hành đúng quy tắc giao thông đường bộ.",
       "Chở người ngồi sau dưới 16 tuổi."
@@ -1147,10 +1147,10 @@
     "number": 48,
     "question": "Người ngồi trên xe mô tô hai bánh, ba bánh, xe gắn máy khi tham gia giao thông có được mang, vác vật còng kềnh hay không?",
     "options": [
-      "Ô Được mang, vác tùy trường hợp cụ thể.",
+      "Được mang, vác tùy trường hợp cụ thể.",
       "Không được mang, vác.",
-      "Ô Được mang, vác nhưng phải đảm bảo an toàn.",
-      "Ô Được mang vác tùy theo sức khỏe của bản thân."
+      "Được mang, vác nhưng phải đảm bảo an toàn.",
+      "Được mang vác tùy theo sức khỏe của bản thân."
     ],
     "correctIndex": 1,
     "explanation": "Xe mô tô không được mang vác vật cng kènh.",
@@ -1173,9 +1173,9 @@
     "question": "Người ngồi trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy khi tham gia giao thông có được bám, kéo hoặc đảy các phương tiện khác không?",
     "options": [
       "Được phép.",
-      "Ô Được bám trong trường hợp phương tiện của mình bị hỏng.",
+      "Được bám trong trường hợp phương tiện của mình bị hỏng.",
       "Được kéo, đẩy trong trường hợp phương tiện khác bị hỏng.",
-      "Ấ Không được phép."
+      "Không được phép."
     ],
     "correctIndex": 3,
     "explanation": "Xe mô tô không được kéo xe khác.",
@@ -1198,7 +1198,7 @@
     "question": "Người ngồi trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy khi tham gia giao thông có được sử dụng ô khi trời mưa hay không?",
     "options": [
       "Được sử dụng.",
-      "Ô Chỉ người ngồi sau được sử dụng.",
+      "Chỉ người ngồi sau được sử dụng.",
       "Không được sử dụng.",
       "Được sử dụng nếu không có áo mưa."
     ],
@@ -1222,9 +1222,9 @@
     "number": 51,
     "question": "Khi đang lên dốc người ngồi trên xe mô tô có được phép kéo theo người đang điều khiển xe đạp hay không?",
     "options": [
-      "Ô Chỉ được phép nếu cả hai đội mũ bảo hiểm.",
+      "Chỉ được phép nếu cả hai đội mũ bảo hiểm.",
       "Không được phép.",
-      "Ô Chỉ được phép thực hiện trên đường thật vắng.",
+      "Chỉ được phép thực hiện trên đường thật vắng.",
       "Chỉ được phép khi người đi xe đạp đã quá mệt."
     ],
     "correctIndex": 1,
@@ -1245,10 +1245,10 @@
   {
     "id": 52,
     "number": 52,
-    "question": "Hành vi sử dung xe mô tô đề kéo, đấy xe mô tô khác bỉ hết xăng đến tram mua xăng có đươc",
+    "question": "Hành vi sử dụng xe mô tô để kéo, đẩy xe mô tô khác bị hết xăng đến trạm mua xăng có được phép hay không?",
     "options": [
-      "Ô Chỉ được kéo nếu đã nhìn thấy trạm xăng.",
-      "Ô Chỉ được thực hiện trên đường vắng phương tiện cùng tham gia giao thông.",
+      "Chỉ được kéo nếu đã nhìn thấy trạm xăng.",
+      "Chỉ được thực hiện trên đường vắng phương tiện cùng tham gia giao thông.",
       "Không được phép."
     ],
     "correctIndex": 2,
@@ -1371,7 +1371,7 @@
       "55 tuổi đối với nam và 50 tuổi đối với nữ.",
       "55 tuổi đối với nam và nữ.",
       "80 tuổi đối với nam và 55 tuổi đối với nữ.",
-      "Ô 46 tuổi đối với nam và 40 tuổi đối với nữ."
+      "46 tuổi đối với nam và 40 tuổi đối với nữ."
     ],
     "correctIndex": 0,
     "explanation": "Độ tuổi tối đa người lái xe ô tô hạng E: nam 55 tuổi và nữ 50 tuổi.",
@@ -1419,7 +1419,7 @@
     "question": "Người đủ 16 tuổi được điều khiển các loại xe nào dưới đây?",
     "options": [
       "Xe mô tô 2 bánh có dung tích xi-lanh từ 50 cm3 trở lên.",
-      "Â Xe gắn máy cỏ dung tích xi-lanh dưới 50 cm3.",
+      "Xe gắn máy cỏ dung tích xi-lanh dưới 50 cm3.",
       "Xe ô tô tải dưới 3.500 kg; xe chở người đến 9 chỗ ngồi.",
       "Tắt cả các ý nêu trên."
     ],
@@ -1441,7 +1441,7 @@
   {
     "id": 60,
     "number": 60,
-    "question": "Người có giấy phép lái xe mô tô hạng A1 không được phép điều khiển loại xe nào dưới đây? CY V2 =A SÁ A4 An Mfoh vi lanh 4E ~es2",
+    "question": "Người có giấy phép lái xe mô tô hạng A1 không được phép điều khiển loại xe nào dưới đây?",
     "options": [
       "Xe mô tô có dung tích xi-lanh từ 175 cm3 trở lên.",
       "Xe mô tô có dung tích xi-lanh 100 cm3."
@@ -1490,7 +1490,7 @@
     "number": 62,
     "question": "Người có giấy phép lái xe mô tô hạng A2 được phép điều khiển loại xe nào dưới đây?",
     "options": [
-      "Ô Xe mô tô ba bánh.",
+      "Xe mô tô ba bánh.",
       "Xe mô tô hai bánh có dung tích xi lanh từ 175 cm3 trở lên và các loại xe quy định cho giấy phép lái xe",
       "Các loại máy kéo nhỏ có trọng tải đến 1.000 kg."
     ],
@@ -1538,9 +1538,9 @@
     "number": 64,
     "question": "Người có giấy phép lái xe hạng B1 số tự động được điều khiển loại xe nào?",
     "options": [
-      "Ô tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải",
-      "Ô tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải",
-      "Ô tô chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có"
+      "tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải",
+      "tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải",
+      "tô chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có"
     ],
     "correctIndex": 0,
     "explanation": "B1, B2 đến 9 chỗ ngồi, xe tải dưới 3.500 kg; B1 không hành nghề lái xe.",
@@ -1562,9 +1562,9 @@
     "number": 65,
     "question": "Người có giấy phép lái xe hạng B1 được điều khiển loại xe nào?",
     "options": [
-      "Ô tô chở người đến 9 chỗ ngồi, kể cả chỗ ngôi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có",
-      "Ô tô chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có",
-      "Ô tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải"
+      "tô chở người đến 9 chỗ ngồi, kể cả chỗ ngôi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có",
+      "tô chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có",
+      "tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải"
     ],
     "correctIndex": 1,
     "explanation": "B1, B2 đến 9 chỗ ngồi, xe tải dưới 3.500 kg; B1 không hành nghề lái xe.",
@@ -1636,7 +1636,7 @@
     "options": [
       "Xe ö tô chở người đến 30 chỗ ngôi, kể cả chỗ ngồi cho người lái xe; xe ô tô tải, máy kéo có trọng tải",
       "Xe ô tô chở người trên 30 chỗ ngôi; xe ô tô tải, máy kéo có trọng tải trên 3.500 kg.",
-      "Ô Xe kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc và được điều khiển các loại xe theo quy định cho giấy"
+      "Xe kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc và được điều khiển các loại xe theo quy định cho giấy"
     ],
     "correctIndex": 0,
     "explanation": "D chở đến 30 người.",
@@ -1660,7 +1660,7 @@
     "options": [
       "Xe kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc và được điều khiển các loại xe theo quy định cho giấy",
       "Xe ô tô chở người trên 30 chỗ ngồi; xe ô tô tải, máy kéo có trọng tải trên 3.500 kg.",
-      "Ô Xe kéo rơ moóc và được điều khiển các loại xe; ô tô chở khách nối toa và các loại xe quy định cho giấy"
+      "Xe kéo rơ moóc và được điều khiển các loại xe; ô tô chở khách nối toa và các loại xe quy định cho giấy"
     ],
     "correctIndex": 1,
     "explanation": "E chở trên 30 người.",
@@ -1682,9 +1682,9 @@
     "number": 70,
     "question": "Người có giấy phép lái xe hạng FC được điều khiển loại xe nào dưới đây?",
     "options": [
-      "Các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo sơ mi rơ moóc,",
+      "Các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo sơ mi rơ moóc.",
       "Các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc.",
-      "Ô Mô tô hai bánh, các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo.",
+      "Mô tô hai bánh, các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo.",
       "Tắt cả các loại xe nêu trên."
     ],
     "correctIndex": 1,
@@ -1732,7 +1732,7 @@
     "question": "Biển báo hiệu có dạng hình tròn, viền đỏ, nền trắng, trên nền có hình vẽ hoặc chữ số, chữ viết màu đen là loại biển gì dưới đây?",
     "options": [
       "Biển báo nguy hiểm.",
-      "Biển báo cắm.",
+      "Biển báo cấm.",
       "Biển báo hiệu lệnh.",
       "Biển báo chỉ dẫn."
     ],
@@ -1757,7 +1757,7 @@
     "question": "Biển báo hiệu có dạng tam giác đều, viền đỏ, nền màu vàng, trên có hình vẽ màu đen là loại biển gì dưới đây?",
     "options": [
       "Biển báo nguy hiểm.",
-      "Ô Biển báo cắm.",
+      "Biển báo cấm.",
       "Biển báo hiệu lệnh.",
       "Biển báo chỉ dẫn."
     ],
@@ -1779,10 +1779,10 @@
   {
     "id": 74,
     "number": 74,
-    "question": "Biển báo hiệu hình tròn có nền xanh lam có hình vẽ màu trắng là loại biển gì dưới đây? “>>",
+    "question": "Biển báo hiệu hình tròn có nền xanh lam có hình vẽ màu trắng là loại biển gì dưới đây?",
     "options": [
       "Biển báo nguy hiểm.",
-      "Biển báo cắm.",
+      "Biển báo cấm.",
       "Biển báo hiệu lệnh phải thi hành.",
       "Biển báo chỉ dẫn."
     ],
@@ -1807,8 +1807,8 @@
     "question": "Biển báo hiệu hình chữ nhật hoặc hình vuông hoặc hình mũi tên nền xanh lam là loại biển gì dưới đây?",
     "options": [
       "Biển báo nguy hiểm.",
-      "Biển báo cắm.",
-      "Ô Biển báo hiệu lệnh phải thi hành.",
+      "Biển báo cấm.",
+      "Biển báo hiệu lệnh phải thi hành.",
       "€ Biển báo chỉ dẫn."
     ],
     "correctIndex": 3,
@@ -1833,7 +1833,7 @@
     "options": [
       "Phải thực hành lái xe trên xe tập lái và có giáo viên bảo trợ tay lái.",
       "Phải mang theo phù hiệu \"học viên tập lái xe\".",
-      "Ô Phải mang theo giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường còn hiệu lực, giấy",
+      "Phải mang theo giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường còn hiệu lực, giấy",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
@@ -1856,7 +1856,7 @@
     "number": 77,
     "question": "Khi dạy thực hành lái xe, giáo viên phải mang theo các loại giấy tờ gì dưới đây?",
     "options": [
-      "Ấ Phải mang theo phủ hiệu “Giáo viên dạy lái xe\", giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ",
+      "Phải mang theo phủ hiệu “Giáo viên dạy lái xe\", giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ",
       "Phải mang theo phù hiệu “học viên tập lái xe\" và kế hoạch học tập của khóa học.",
       "Phải mang theo giấy chứng nhận Giáo viên dạy thực hành lái xe, biên lai thu phí bảo trì đường bộ."
     ],
@@ -1880,7 +1880,7 @@
     "number": 78,
     "question": "Xe ô tô tập lái phải đảm bảo các điều kiện gì dưới đây?",
     "options": [
-      "Gắn 02 biển “TẬP LÁI\" trước và sau xe, có hệ thống phanh phụ được lắp đặt bảo đảm hiệu quả phanh,",
+      "Gắn 02 biển “TẬP LÁI\" trước và sau xe, có hệ thống phanh phụ được lắp đặt bảo đảm hiệu quả phanh.",
       "Xe tập lái loại tải thùng có mui che mưa, che nắng, ghế ngôi cho học viên, có giấy chứng nhận kiểm",
       "Cả ý 1 và ý 2."
     ],
@@ -1977,7 +1977,7 @@
     "number": 82,
     "question": "Khi gặp hiệu lệnh như dưới đây của cảnh sát giao thông thì người tham gia giao thông phải đi như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Ô Người tham gia giao thông ở các hướng phải dừng lại.",
+      "Người tham gia giao thông ở các hướng phải dừng lại.",
       "Người tham gia giao thông ở các hướng được đi theo chiều gậy chỉ của cảnh sát giao thông.",
       "Người tham gia giao thông ở phía trước và phía sau người điều khiển được đi tắt cả các hướng; giao",
       "Người tham gia giao thông ở phía trước và phía sau người điều khiển phải dừng lại; giao thông ở phía"
@@ -2005,7 +2005,7 @@
       "Người tham gia giao thông ở hướng đối diện cảnh sát giao thông được đi, các hướng khác cẳn phải",
       "Người tham gia giao thông được rẽ phải theo chiêu mũi tên màu xanh ở bục cảnh sát giao thông.",
       "Người tham gia giao thông ở các hướng đều phải dừng lại trừ các xe đã ở trong khu vực giao nhau.",
-      "Ô Người ở hướng đối diện cảnh sát giao thông phải dừng lại, các hướng khác được đi trong đó có bạn."
+      "Người ở hướng đối diện cảnh sát giao thông phải dừng lại, các hướng khác được đi trong đó có bạn."
     ],
     "correctIndex": 2,
     "explanation": "Người điều khiển giao thông giơ tay thẳng đứng thì ở các. hướng phải dừng lại.",
@@ -2075,8 +2075,8 @@
     "number": 86,
     "question": "Trên đường có nhiều làn đường cho xe đi cùng chiều được phân biệt bằng vạch kẻ phân làn đường, người điều khiển phương tiện phải cho xe đi như thế nào?",
     "options": [
-      "Ô Cho xe đi trên bắt kỳ làn đường nào hoặc giữa 02 làn đường nếu không có xe phía trước; khi cằn thiết",
-      "Ấ Phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; khi chuyển",
+      "Cho xe đi trên bắt kỳ làn đường nào hoặc giữa 02 làn đường nếu không có xe phía trước; khi cằn thiết",
+      "Phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; khi chuyển",
       "Phải cho xe đi trong một làn đường, khi cần thiết phải chuyển làn đường, người lái xe phải quan sát xe"
     ],
     "correctIndex": 1,
@@ -2099,7 +2099,7 @@
     "number": 87,
     "question": "Trên đường một chiều có vạch kẻ phân làn đường, xe thô sơ và xe cơ giới phải đi như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Ô Xe thô sơ phải đi trên làn đường bên trái ngoài cùng, xe cơ giới, xe máy chuyên dùng đi trên làn đường",
+      "Xe thô sơ phải đi trên làn đường bên trái ngoài cùng, xe cơ giới, xe máy chuyên dùng đi trên làn đường",
       "Xe thô sơ phải đi trên làn đường bên phải trong cùng; xe cơ giới, xe máy chuyên dùng đi trên làn",
       "Xe thô sơ đi trên làn đường phù hợp không gây cản trở giao thông, xe cơ giới, xe máy chuyên dùng đi"
     ],
@@ -2150,7 +2150,7 @@
     "options": [
       "Tăng tốc độ và ra hiệu cho xe sau vượt, không được gây trở ngại cho xe sau vượt.",
       "Người điều khiển phương tiện phía trước phải giảm tốc độ, đi sát về bên phải của phần đường xe chạy",
-      "Ô Cho xe tránh về bên trái mình và ra hiệu cho xe sau vượt; nếu có chướng ngại vật phía trước hoặc"
+      "Cho xe tránh về bên trái mình và ra hiệu cho xe sau vượt; nếu có chướng ngại vật phía trước hoặc"
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -2220,9 +2220,9 @@
     "number": 92,
     "question": "Khi muốn chuyển hướng, người lái xe phải thực hiện như thế nào để đảm bảo an toàn giao thông?",
     "options": [
-      "Ô Quan sát gương, ra tín hiệu chuyển hướng, quan sát an toàn và chuyển hướng.",
+      "Quan sát gương, ra tín hiệu chuyển hướng, quan sát an toàn và chuyển hướng.",
       "Quan sát gương, giảm tốc độ, ra tín hiệu chuyển hướng, quan sát an toàn và chuyển hướng.",
-      "Ô Quan sát gương, tăng tốc độ, ra tin hiệu và chuyển hướng."
+      "Quan sát gương, tăng tốc độ, ra tin hiệu và chuyển hướng."
     ],
     "correctIndex": 1,
     "explanation": "Chuyển hướng phải giảm tốc độ.",
@@ -2295,7 +2295,7 @@
     "options": [
       "Nơi đường hẹp chỉ đủ cho một xe chạy và có chỗ tránh xe thì xe nào ở gần chỗ tránh hơn phải vào vị",
       "Xe xuống dốc phải nhường đường cho xe đang lên dốc; xe nào có chướng ngại vật phía trước phải",
-      "Ô Xe lên đốc phải nhường đường cho xe xuống dc; xe nào không có chướng ngại vật phía trước phải",
+      "Xe lên đốc phải nhường đường cho xe xuống dc; xe nào không có chướng ngại vật phía trước phải",
       "Cả ý 1 và ý 2. ải thích đáp án: Tránh xe ngược chiều thì nhường đường qua đường hẹp và"
     ],
     "correctIndex": 3,
@@ -2319,7 +2319,7 @@
     "question": "Bạn đang lái xe trên đường hẹp, xuống dốc và gặp một xe đang đi lên dốc, bạn cần làm gì?",
     "options": [
       "Tiếp tục đi vì xe lên dốc phải nhường đường cho mình.",
-      "Ấ® Nhường đường cho xe lên dốc.",
+      "Nhường đường cho xe lên dốc.",
       "Chỉ nhường đường khi xe lên dốc nháy đèn."
     ],
     "correctIndex": 1,
@@ -2344,7 +2344,7 @@
     "options": [
       "Nhường đường cho xe đi ở bên phải mình tới.",
       "Nhường đường cho xe đi ở bên trái mình tới.",
-      "Ấ Nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bắt kỳ hướng nào tới."
+      "Nhường đường cho xe đi trên đường ưu tiên hoặc đường chính từ bắt kỳ hướng nào tới."
     ],
     "correctIndex": 2,
     "explanation": "Đường không ưu tiên nhường đường cho xe trên đường ưu tiên.",
@@ -2391,7 +2391,7 @@
     "question": "Trên đoạn đường bộ giao nhau cùng mức với đường sắt, cầu đường bộ đi chung với đường sắt thì loại phương tiện nào được quyền ưu tiên đi trước?",
     "options": [
       "Phương tiện nào bên phải không vướng.",
-      "Ô Phương tiện nào ra tín hiệu xin đường trước.",
+      "Phương tiện nào ra tín hiệu xin đường trước.",
       "Phương tiện giao thông đường sắt."
     ],
     "correctIndex": 2,
@@ -2462,8 +2462,8 @@
     "question": "Trên đường cao tốc, người lái xe phải dừng xe, đỗ xe như thế nào để đảm bảo an toàn giao thông?",
     "options": [
       "Không được dừng xe, đỗ xe hoặc chỉ được dừng xe, đỗ xe ở nơi đường rộng, nếu dừng, đỗ xe ở nơi",
-      "Â® Chỉ được dừng xe, đỗ xe ở nơi quy định, trường hợp buộc phải dừng xe, đỗ xe không đúng nơi quy.",
-      "Ô Chỉ được dừng xe, đỗ xe ở nơi đường rộng; trường hợp dừng xe, đỗ xe tại nơi đường hẹp phải đặt các."
+      "Chỉ được dừng xe, đỗ xe ở nơi quy định, trường hợp buộc phải dừng xe, đỗ xe không đúng nơi quy.",
+      "Chỉ được dừng xe, đỗ xe ở nơi đường rộng; trường hợp dừng xe, đỗ xe tại nơi đường hẹp phải đặt các."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -2483,14 +2483,13 @@
   {
     "id": 103,
     "number": 103,
-    "question": "Những trường hợp nào ghi ở dưới đây không được đi vào đường cao tốc trừ người, phương",
+    "question": "Những trường hợp nào ghi ở dưới đây không được đi vào đường cao tốc trừ người, phương tiện, thiết bị phục vụ cho việc quản lý, bảo trì đường cao tốc?",
     "options": [
-      "tiện, thiết bị phục vụ cho việc quản lý, bảo trì đường cao tốc?",
-      "Người đi bộ, xe thô sơ, xe gắn máy, xe mô tô và máy kéo; xe máy chuyên dùng có tốc độ thiết kế nhỏ",
-      "Xe mô tô và xe máy chuyên dùng có tốc độ thiết ké lớn hơn 70kmih.",
-      "Ô Người đi bộ, xe thô sơ, xe gắn máy và xe ô tô."
+      "Người đi bộ, xe thô sơ, xe gắn máy, xe mô tô và máy kéo; xe máy chuyên dùng có tốc độ thiết kế nhỏ hơn 70km/h.",
+      "Xe mô tô và xe máy chuyên dùng có tốc độ thiết kế lớn hơn 70km/h.",
+      "Người đi bộ, xe thô sơ, xe gắn máy và xe ô tô."
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Xe theit61 kế nhỏ hơn 70km/h không được vào cao tốc.",
     "visual": null,
     "source": {
@@ -2535,7 +2534,7 @@
     "question": "Xe quá tải trọng, quá khổ giới hạn tham gia giao thông cản tuân thủ quy định nào ghi ở dưới đây?",
     "options": [
       "Phải được cơ quan quản lý đường bộ có thẩm quyền cắp phép và phải thực hiện các biện pháp bắt",
-      "Ô Chủ phương tiện và lái xe chỉ cằn thực hiện biện pháp để hạn chế việc gây hư hại đường bộ.",
+      "Chủ phương tiện và lái xe chỉ cằn thực hiện biện pháp để hạn chế việc gây hư hại đường bộ.",
       "Được tham gia giao thông trên đường rộng.",
       "Chỉ được tham gia giao thông vào ban đêm."
     ],
@@ -2584,7 +2583,7 @@
     "question": "Xe kéo rơ moóc khi tham gia giao thông phải tuân thủ điều kiện nào ghi ở dưới đây?",
     "options": [
       "Phải có tổng trọng lượng lớn hơn tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có hiệu lực",
-      "Ô Phải có tổng trọng lượng tương đương tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có",
+      "Phải có tổng trọng lượng tương đương tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có",
       "Phải được lắp phanh phụ theo quy định để đảm bảo an toàn."
     ],
     "correctIndex": 0,
@@ -2608,8 +2607,8 @@
     "question": "Xe ô tô kéo xe khác thế nào là đúng quy tắc giao thông?",
     "options": [
       "Được kéo theo một xe ô tô hoặc xe máy chuyên dùng khác khi xe này không tự chạy được và phải",
-      "Ô Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và phải đảm",
-      "Ô Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và hệ thống"
+      "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và phải đảm",
+      "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và hệ thống"
     ],
     "correctIndex": 0,
     "explanation": "Kéo xe không hệ thống hãm phải dùng thanh nối cứng.",
@@ -2655,7 +2654,7 @@
     "number": 110,
     "question": "Người điều khiển xe mô tô hai bánh, xe gắn máy được phép chờ tối đa 2 người trong những trường hợp nào?",
     "options": [
-      "Ô Chở người bệnh đi cắp cứu; trẻ em dưới 14 tuổi.",
+      "Chở người bệnh đi cắp cứu; trẻ em dưới 14 tuổi.",
       "Áp giải người có hành vi vi phạm pháp luật.",
       "Cả ở 1 và ứ 2"
     ],
@@ -2705,7 +2704,7 @@
     "options": [
       "Được phép nhưng phải đảm bảo an toàn.",
       "Không được phép.",
-      "Ô Được phép tùy từng hoàn cảnh, điều kiện cụ thể."
+      "Được phép tùy từng hoàn cảnh, điều kiện cụ thể."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -2729,7 +2728,7 @@
     "options": [
       "Khi có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường; khi chuyển hướng xe chạy",
       "Khi qua cầu, cống hẹp; khi lên gần đỉnh dóc, khi xuống dốc, khi qua trường học, khu đông dân cư, khu",
-      "Ô Khi điều khiển xe vượt xe khác trên đường quốc lộ, đường cao tốc.",
+      "Khi điều khiển xe vượt xe khác trên đường quốc lộ, đường cao tốc.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
@@ -2776,7 +2775,7 @@
     "number": 115,
     "question": "Tại ngã ba hoặc ngã tư không có đảo an toàn, người lái xe phải nhường đường như thế nào là đúng trong các trường hợp dưới đây?",
     "options": [
-      "Ấ Nhường đường cho người đi bộ đang đi trên phần đường dành cho người đi bộ sang đường; nhường",
+      "Nhường đường cho người đi bộ đang đi trên phần đường dành cho người đi bộ sang đường; nhường",
       "Nhường đường cho người đi bộ đang đứng chờ đi qua phẳn đường dành cho người đi bộ sang đường;",
       "Không phải nhường đường."
     ],
@@ -2802,7 +2801,7 @@
     "options": [
       "Khi cho xe chạy thẳng.",
       "Trước khi thay đổi làn đường.",
-      "Ô Sau khi thay đổi làn đường."
+      "Sau khi thay đổi làn đường."
     ],
     "correctIndex": 1,
     "explanation": "Phải bật đèn tín hiệu rẽ trước khi thay đổi làn đường.",
@@ -2824,9 +2823,9 @@
     "number": 117,
     "question": "Trên đoạn đường hai chiều không có giải phân cách giữa, người lái xe không được vượt xe khác trong các trường hợp nào dưới đây?",
     "options": [
-      "Ô Xe bị vượt bắt ngờ tăng tốc độ và cố tinh không nhường đường.",
+      "Xe bị vượt bắt ngờ tăng tốc độ và cố tinh không nhường đường.",
       "Xe bị vượt giảm tốc độ và nhường đường.",
-      "Ô Phát hiện có xe đi ngược chiêu.",
+      "Phát hiện có xe đi ngược chiêu.",
       "Cả ý 1 và ý 3. thích đáp án: Không được vượt khi xe bị vượt bắt ngờ tăng tốc hoặc phát"
     ],
     "correctIndex": 3,
@@ -2851,7 +2850,7 @@
     "options": [
       "Tăng tốc độ kết hợp với nghe nhạc và đi tiếp.",
       "Quan sát và dừng xe tại nơi quy định; nghỉ cho đến khi hết buồn ngủ và đi tiếp.",
-      "Ô Sử diina mất ít nườn haäc hia để hắt hiển nai và đi tiến."
+      "Sử diina mất ít nườn haäc hia để hắt hiển nai và đi tiến."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -2945,7 +2944,7 @@
     "number": 122,
     "question": "Trong các trường hợp dưới đây, để đảm bảo an toàn khi tham gia giao thông, người lái xe mô. tô cần thực hiện như thế nào?",
     "options": [
-      "Phải đội mũ bảo hiểm đạt chuẩn, có cài quai đúng quy cách, mặc quản áo gọn gàng; không sử dụng ô,",
+      "Phải đội mũ bảo hiểm đạt chuẩn, có cài quai đúng quy cách, mặc quản áo gọn gàng; không sử dụng ô.",
       "Phải đội mũ bảo hiểm khi trời mưa gió hoặc trời quá nắng; có thể sử dụng ô, điện thoại di động, thiết bị",
       "Phải đội mũ bảo hiểm khi cảm thấy mắt an toàn giao thông hoặc khi chuẩn bị di chuyển quãng đường."
     ],
@@ -3065,7 +3064,7 @@
     "number": 127,
     "question": "Trên đường bộ (trừ đường cao tóc) trong khu vực đông dân cư, đường hai chiều hoặc đường một chiều có một làn xe cơ giới, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 50 kmíh?",
     "options": [
-      "Ô tô con, ô tô tải, ô tô chở người trên 30 chỗ.",
+      "tô con, ô tô tải, ô tô chở người trên 30 chỗ.",
       "Xe gắn máy, xe máy chuyên dùng.",
       "Cả ý 1 và ý 2."
     ],
@@ -3089,8 +3088,8 @@
     "number": 128,
     "question": "Trên đường bộ (trừ đường cao tốc) trong khu vực đông dân cư, đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 60 kmlh?",
     "options": [
-      "Ô tô con, ô tô tải, ô tô chở người trên 30 chỗ.",
-      "Ô Xe gắn máy, xe máy chuyên dùng.",
+      "tô con, ô tô tải, ô tô chở người trên 30 chỗ.",
+      "Xe gắn máy, xe máy chuyên dùng.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 0,
@@ -3113,10 +3112,10 @@
     "number": 129,
     "question": "Trên đường bộ (trừ đường cao tốc) ngoài khu vực đông dân cư, đường đôi có dải phân cách giữa, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 90 kmíh?",
     "options": [
-      "Ô tô chở người trên 30 chỗ (trừ ô tô buýt), ð tô tải có trọng tải trên 3.500 kg.",
+      "tô chở người trên 30 chỗ (trừ ô tô buýt), ð tô tải có trọng tải trên 3.500 kg.",
       "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ ô tô buýi), ô tô tải có trọng tải đến 3.500 kg",
-      "Ô tô buýt, ô tô đầu kéo kéo sơ mi rơ moéc, ô tô chuyên dùng, xe mô tô.",
-      "tải trên 3,6 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h."
+      "tô buýt, ô tô đầu kéo kéo sơ mi rơ moéc, ô tô chuyên dùng, xe mô tô.",
+      "tải trên 3,6 tấn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 90km/h."
     ],
     "correctIndex": 1,
     "explanation": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60kmih; mô tô, xe buýt, ô tô đầu kéo: 70kmih; xe trên 30 chỗ, xe tải trên 3,6 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h.",
@@ -3138,11 +3137,10 @@
     "number": 130,
     "question": "Trên đường bộ ngoài khu vực đông dân cư, đường đôi có dải phân cách giữa (trừ đường cao. tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 80 km/h?",
     "options": [
-      "Ô tô buýt; ô tô đầu kéo kéo sơ mi rơ moóc; ô tô chuyên dùng; xe mô tô.",
-      "Ô tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg (trừ ô tô xỉ téc).",
-      "Ô tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
-      "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải đến 3.500 kg.",
-      "tải trên 3,5 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h."
+      "tô buýt; ô tô đầu kéo kéo sơ mi rơ moóc; ô tô chuyên dùng; xe mô tô.",
+      "tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg (trừ ô tô xỉ téc).",
+      "tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
+      "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải đến 3.500 kg."
     ],
     "correctIndex": 1,
     "explanation": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60kmih; mô tô, xe buýt, ô tô đầu kéo: 70km/h; xe trên 30 chỗ, xe tải trên 3,5 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h.",
@@ -3164,11 +3162,10 @@
     "number": 131,
     "question": "Trên đường bộ ngoài khu vực đông dân cư, đường đôi có dải phân cách giữa (trừ đường cao. tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 70 km/h?",
     "options": [
-      "Ô tô buýt; ô tô đầu kéo kéo sơ mi rơ moóc; xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê.",
-      "Ô tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
-      "Ô tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg",
-      "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải đến 3.500 kg.",
-      "tải trên 3,5 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h."
+      "tô buýt; ô tô đầu kéo kéo sơ mi rơ moóc; xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê.",
+      "tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
+      "tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg",
+      "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải đến 3.500 kg."
     ],
     "correctIndex": 0,
     "explanation": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiêu có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60kmih; mô tô, xe buýt, ô tô đầu kéo: 70kmih; xe trên 30 chỗ, xe tải trên 3,5 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h.",
@@ -3190,8 +3187,8 @@
     "number": 132,
     "question": "Trên đường bộ ngoài khu vực đông dân cư, đường đôi có dài phân cách giữa (trừ đường cao tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 60 kmíh?",
     "options": [
-      "Ô tô kéo rơ moéc, ô tô kéo xe khác, ô tô trộn vữa, ö tô trộn bê tông, ô tô xi téc.",
-      "Ô tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.800 kg.",
+      "tô kéo rơ moéc, ô tô kéo xe khác, ô tô trộn vữa, ö tô trộn bê tông, ô tô xi téc.",
+      "tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.800 kg.",
       "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ xe buýt), ô tô tải có trọng tải nhỏ hơn hoặc bằng 3.500.",
       "tải trên 3,5 tân: 80km/h; xe con, xe đên 30 chô, tải dưới 3,5 tân: 90km/h."
     ],
@@ -3215,8 +3212,8 @@
     "number": 133,
     "question": "Trên đường bộ ngoài khu vực đông dân cư, đường hai chiều không có dải phân cách giữa; đường một chiều có một làn xe cơ giới (trừ đường cao tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 80 km/h?",
     "options": [
-      "Ô tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
-      "Ô tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô trọng tải trên 3.500 kg.",
+      "tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
+      "tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô trọng tải trên 3.500 kg.",
       "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ xe buýt), ô tô tải có trọng tải nhỏ hơn hoặc bằng 3.500"
     ],
     "correctIndex": 2,
@@ -3239,8 +3236,8 @@
     "number": 134,
     "question": "Trên đường bộ ngoài khu vực đông dân cư, đường hai chiều không có dải phân cách giữa; đường một chiều có một làn xe cơ giới (trừ đường cao tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 70 km/h?",
     "options": [
-      "Ô Ô tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
-      "Ô tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg (trừ ô tô xỉ téc).",
+      "tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
+      "tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg (trừ ô tô xỉ téc).",
       "Xe ô tô con, xe ô tô chở người đến 30 chỗ (trừ xe buýt), ô tô tải có trọng tải nhỏ hơn hoặc bằng 3.500"
     ],
     "correctIndex": 1,
@@ -3263,9 +3260,9 @@
     "number": 135,
     "question": "Trên đường bộ ngoài khu vực đông dân cư, đường hai chiều không có dải phân cách giữa; đường một chiều có một làn xe cơ giới trừ đường cao tốc, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 60 km/h?",
     "options": [
-      "Ô Ô tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
-      "Ô tô chở người trên 30 chỗ trừ ô tô buýt, ô tô tải có trọng tải trên 3.500 kg.",
-      "Ô tô buýt, ô tô đầu kéo kéo sơ mi rơ moóc, xe mô tô, ô tô chuyên dùng trừ ô tô trộn vữa, ô tô trộn bê",
+      "tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
+      "tô chở người trên 30 chỗ trừ ô tô buýt, ô tô tải có trọng tải trên 3.500 kg.",
+      "tô buýt, ô tô đầu kéo kéo sơ mi rơ moóc, xe mô tô, ô tô chuyên dùng trừ ô tô trộn vữa, ô tô trộn bê",
       "tông."
     ],
     "correctIndex": 2,
@@ -3288,10 +3285,10 @@
     "number": 136,
     "question": "Trên đường bộ ngoài khu vực đông dân cư, đường hai chiều không có dải phân cách giữa; đường một chiều có một làn xe cơ giới (trừ đường cao tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 50 km/h?",
     "options": [
-      "Ô Ô tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
-      "Ô tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg.",
-      "Ô tô kéo rơ moóc, ô tô kéo xe khác, ô tô trộn vữa, ô tô trộn bê tông, ô tô xi téc.",
-      "tắn: 80kmih."
+      "tô kéo rơ moóc, ô tô kéo xe khác, xe gắn máy.",
+      "tô chở người trên 30 chỗ (trừ ô tô buýt), ô tô tải có trọng tải trên 3.500 kg.",
+      "tô kéo rơ moóc, ô tô kéo xe khác, ô tô trộn vữa, ô tô trộn bê tông, ô tô xi téc.",
+      "tấn: 80kmih."
     ],
     "correctIndex": 2,
     "explanation": "Ngoài khu vực dân cư; đường hai chiều; đường một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 km/h; xe trên 30 chỗ, xe tải trên 3,5 tắn: 70 kmih; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 80kmih.",
@@ -3409,10 +3406,10 @@
     "number": 141,
     "question": "Người lái xe phải giảm tốc độ thấp hơn tốc độ đến mức cẳn thiết, chú ý quan sát và chuẩn bị sẵn sàng những tình huống có thế xảy ra để phòng ngửa tai nạn trong các trường hợp nào dưới đây?",
     "options": [
-      "Â Gặp biển báo nguy hiểm trên đường.",
+      "Gặp biển báo nguy hiểm trên đường.",
       "Gặp biển chỉ dẫn trên đường.",
-      "Gặp biển báo hết mọi lệnh cắm.",
-      "Ô Gặp biển báo hết hạn chế tốc độ tối đa cho phép."
+      "Gặp biển báo hết mọi lệnh cấm.",
+      "Gặp biển báo hết hạn chế tốc độ tối đa cho phép."
     ],
     "correctIndex": 0,
     "explanation": "Giảm tốc độ, chú ý quan sát khi gặp biển báo nguy hiểm.",
@@ -3436,7 +3433,7 @@
     "options": [
       "Khi vượt xe khác.",
       "Khi vượt xe khác tại đoạn đường được phép vượt.",
-      "Â Khi xe sau xin vượt và đảm bảo an toàn.",
+      "Khi xe sau xin vượt và đảm bảo an toàn.",
       "Khi xe sau có tín hiệu vượt bên phải."
     ],
     "correctIndex": 2,
@@ -3462,7 +3459,7 @@
       "Xe cứu hỏa.",
       "Xe cứu thương.",
       "Phương tiện giao thông đường sắt.",
-      "Ô tô, mô tô và xe máy chuyên dùng."
+      "tô, mô tô và xe máy chuyên dùng."
     ],
     "correctIndex": 2,
     "explanation": "Điểm giao cắt đường sắt thì ưu tiên đường sắt.",
@@ -3485,8 +3482,8 @@
     "question": "Các phương tiện tham gia giao thông đường bộ (kể cả những xe có quyền ưu tiên) đều phải dừng lại bên phải đường của mình và trước vạch “dừng xe” tại các điểm giao cắt giữa đường bộ và đường sắt khi có báo hiệu dừng nào dưới đây?",
     "options": [
       "Hiệu lệnh của nhân viên gác chắn.",
-      "Ô Đèn đỏ sáng nháy, cờ đỏ, biển đỏ.",
-      "Ô Còi, chuông kêu, chắn đã đóng.",
+      "Đèn đỏ sáng nháy, cờ đỏ, biển đỏ.",
+      "Còi, chuông kêu, chắn đã đóng.",
       "Tắt cả các ý trên."
     ],
     "correctIndex": 3,
@@ -3556,7 +3553,7 @@
   {
     "id": 147,
     "number": 147,
-    "question": "Khi điều khiển phương tiện tham gia giao thông, những hành vi nào dưới đây bị nghiêm cắm?",
+    "question": "Khi điều khiển phương tiện tham gia giao thông, những hành vi nào dưới đây bị nghiêm cấm?",
     "options": [
       "Thay đổi tốc độ của xe trên đường bộ.",
       "Thay đổi tay số của xe trên đường bộ.",
@@ -3582,8 +3579,8 @@
     "number": 148,
     "question": "Người lái xe phải nhanh chóng giảm tốc độ, tránh hoặc dừng lại sát lề đường bên phái để nhường đường cho các xe nào nêu dưới đây?",
     "options": [
-      "Ô Xe chữa cháy, xe quân sự, xe công an, xe cứu thương, xe hộ đê sau khi thực hiện nhiệm vụ khẩn cấp,",
-      "Ấ Xe chữa cháy, xe quân sự, xe công an, xe cứu thương, xe hộ đê đi làm nhiệm vụ khẩn cấp có tín hiệu",
+      "Xe chữa cháy, xe quân sự, xe công an, xe cứu thương, xe hộ đê sau khi thực hiện nhiệm vụ khẩn cấp.",
+      "Xe chữa cháy, xe quân sự, xe công an, xe cứu thương, xe hộ đê đi làm nhiệm vụ khẩn cấp có tín hiệu",
       "Xe ô tô, xe máy, đoàn xe đang diễu hành có tổ chức có báo tín hiệu xin vượt bằng còi và đèn."
     ],
     "correctIndex": 1,
@@ -3607,8 +3604,8 @@
     "question": "Tại nơi đường giao nhau, người lái xe đang đi trên đường không ưu tiên phải xử lý như thế nào là đúng quy tắc giao thông?",
     "options": [
       "Tăng tốc độ qua đường giao nhau để đi trước xe đi trên đường ưu tiên.",
-      "Ô Giảm tốc độ qua đường giao nhau để đi trước xe đi trên đường ưu tiên.",
-      "Ấ Nhường đường cho xe đi trên đường ưu tiên từ bắt kỷ hướng nào tới."
+      "Giảm tốc độ qua đường giao nhau để đi trước xe đi trên đường ưu tiên.",
+      "Nhường đường cho xe đi trên đường ưu tiên từ bắt kỷ hướng nào tới."
     ],
     "correctIndex": 2,
     "explanation": "Xe trên đường không ưu tiên nhường đường cho xe trên đường ưu tiên",
@@ -3655,7 +3652,7 @@
     "number": 151,
     "question": "Khi điều khiển xe trên đường vòng, khuất tầm nhìn người lái xe cẳn phải làm gì để đảm bảo an toàn?",
     "options": [
-      "Ấ Đi đúng làn đường, đúng tốc độ quy định, không được vượt xe khác.",
+      "Đi đúng làn đường, đúng tốc độ quy định, không được vượt xe khác.",
       "Bi sang làn đường của xe ngược chiều để mở rộng tầm nhìn và vượt xe khác.",
       "Cho xe đi sát bên phải làn đường, bật tín hiệu báo hiệu để vượt bên phải xe khác."
     ],
@@ -3704,7 +3701,7 @@
     "question": "Khi muốn lùi xe nhưng không quan sát được phía sau, cần phải làm gì để đảm bảo an toàn?",
     "options": [
       "Phải lùi thật chậm.",
-      "Ô Có thể được lùi xe nhưng phải mở cửa xe.",
+      "Có thể được lùi xe nhưng phải mở cửa xe.",
       "Không được lùi xe.",
       "Bắm còi 3 lần liên tiếp trước khi lùi."
     ],
@@ -3752,13 +3749,11 @@
     "number": 155,
     "question": "Tại những đoạn đường không bố trí biển báo hạn chế tốc độ, không bố trí biển báo khoảng. cách an toàn tối thiểu giữa hai xe, người điều khiển phương tiện tham gia giao thông phải thực hiện quy định nào dưới đây để đảm bảo an toàn giao thông?",
     "options": [
-      "Ô Người điều khiển phương tiện tham gia giao thông không hạn chế tốc độ và khoảng cách an toàn tối",
-      "thiểu giữa hai xe.",
-      "Ô Người điều khiển phương tiện tham gia giao thông không hạn chế tốc độ và khoảng cách an toàn tối",
-      "thiểu giữa hai xe vào ban đêm.",
-      "Người điều khiển phương tiện tham gia giao thông phải nghiêm chỉnh chắp hành quy định về tốc độ,"
+      "Người điều khiển phương tiện tham gia giao thông không hạn chế tốc độ và khoảng cách an toàn tối thiểu giữa hai xe.",
+      "Người điều khiển phương tiện tham gia giao thông không hạn chế tốc độ và khoảng cách an toàn tối thiểu giữa hai xe vào ban đêm.",
+      "Người điều khiển phương tiện tham gia giao thông phải nghiêm chỉnh chấp hành quy định về tốc độ, khoảng cách an toàn tối thiểu giữa hai xe."
     ],
-    "correctIndex": 4,
+    "correctIndex": 2,
     "explanation": "Nghiêm chỉnh chấp hành quy định về tốc độ và khoảng cách an toàn.",
     "visual": null,
     "source": {
@@ -3776,7 +3771,7 @@
   {
     "id": 156,
     "number": 156,
-    "question": "Câu 186: Khi tham gia giao thông trên đường cao tốc, người lái xe, người điều khiển xe máy chuyên dùng phải thực hiện các quy định như thế nào là đúng quy tắc giao thông?",
+    "question": "Khi tham gia giao thông trên đường cao tốc, người lái xe, người điều khiển xe máy chuyên dùng phải thực hiện các quy định như thế nào là đúng quy tắc giao thông?",
     "options": [
       "Tuân thủ tốc độ tối đa, tốc độ tối thiểu ghi trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn",
       "Tuân thủ tốc độ tối đa, tốc đô tối thiểu ghỉ trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn",
@@ -3804,7 +3799,7 @@
     "options": [
       "Đỏ - Vàng - Xanh",
       "Cam - Vàng - Xanh.",
-      "Ô Vàng - Xanh dương - Xanh lá.",
+      "Vàng - Xanh dương - Xanh lá.",
       "Đỏ - Cam - Xanh."
     ],
     "correctIndex": 0,
@@ -3825,11 +3820,11 @@
   {
     "id": 158,
     "number": 158,
-    "question": "Câu 188: Tại nơi đường giao nhau, khi đèn điều khiển giao thông có tín hiệu màu vàng, người điều khiển phương tiện giao thông phải chấp hành như thế nào là đúng quy tắc giao thông?",
+    "question": "Tại nơi đường giao nhau, khi đèn điều khiển giao thông có tín hiệu màu vàng, người điều khiển phương tiện giao thông phải chấp hành như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Ô Phải cho xe dừng lại trước vạch dừng, trường hợp đã đi quá vạch dừng hoặc đã quá gắn vạch dừng",
+      "Phải cho xe dừng lại trước vạch dừng, trường hợp đã đi quá vạch dừng hoặc đã quá gắn vạch dừng",
       "Trong trường hợp tín hiệu vàng nhấp nháy là được đi nhưng phải giảm tốc độ, chú ý quan sát nhường.",
-      "Ô Nhanh chóng tăng tốc độ, vượt qua nút giao và chú ý đảm bảo an toàn.",
+      "Nhanh chóng tăng tốc độ, vượt qua nút giao và chú ý đảm bảo an toàn.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
@@ -3853,7 +3848,7 @@
     "question": "Đề báo hiệu cho xe phía trước biết xe mô tô của bạn muốn vượt, bạn phải có tín hiệu như thế nào dưới đây?",
     "options": [
       "Ra hiệu bằng tay rồi cho xe vượt qua.",
-      "Tăng ga mạnh để gây sự chú ý rồi cho xe vượt qua,",
+      "Tăng ga mạnh để gây sự chú ý rồi cho xe vượt qua.",
       "Bạn phải có báo hiệu bằng đèn hoặc còi."
     ],
     "correctIndex": 2,
@@ -3877,8 +3872,8 @@
     "question": "Khi tham gia giao thông trên đường cao tốc, người điều khiển phương tiện cơ giới có được dừng, đỗ xe trên phần đường xe chạy hay không?",
     "options": [
       "Được dùng, đỗ.",
-      "Â® Không được dừng, đỗ.",
-      "Ô Được dừng, đỗ nhưng phải đảm bảo an toàn"
+      "Không được dừng, đỗ.",
+      "Được dừng, đỗ nhưng phải đảm bảo an toàn"
     ],
     "correctIndex": 1,
     "explanation": "Không được dừng, đỗ trên làn xe chạy đường cao tốc.",
@@ -3898,11 +3893,11 @@
   {
     "id": 161,
     "number": 161,
-    "question": "ï xử lý theo thứ tự như thế nào dưới Câu 161: Khi xe gặp sự có kỹ thuật trên đường cao tốc, bạn pI đây để đảm bảo an toàn giao thông?",
+    "question": "Khi xe gặp sự cố kỹ thuật trên đường cao tốc, bạn phải xử lý theo thứ tự như thế nào dưới đây để đảm bảo an toàn giao thông?",
     "options": [
-      "Bật đèn tín hiệu khẩn cắp, dừng xe ngay lập tức và đặt biển báo hiệu nguy hiểm để cảnh báo cho các.",
-      "Bật đèn tín hiệu khẩn cắp, lập tức đưa xe vào làn đường xe chạy bên phải trong cùng, đặt biển báo.",
-      "Bật đèn tín hiệu khẩn cắp, khi đủ điều kiện an toàn nhanh chóng đưa xe vào làn dừng đỗ khẩn cắp, đặt"
+      "Bật đèn tín hiệu khẩn cấp, dừng xe ngay lập tức và đặt biển báo hiệu nguy hiểm để cảnh báo cho các xe khác.",
+      "Bật đèn tín hiệu khẩn cấp, lập tức đưa xe vào làn đường xe chạy bên phải trong cùng, đặt biển báo hiệu nguy hiểm để cảnh báo cho các xe khác.",
+      "Bật đèn tín hiệu khẩn cấp, khi đủ điều kiện an toàn nhanh chóng đưa xe vào làn dừng đỗ khẩn cấp, đặt biển báo hiệu nguy hiểm để cảnh báo cho các xe khác."
     ],
     "correctIndex": 2,
     "explanation": "Khi gặp sự cố khi đủ điều kiện an toàn đưa xe vảo làn dừng đỗ khẩn cấp.",
@@ -3925,7 +3920,7 @@
     "question": "Khi người lái xe ô tô dừng, đỗ sát theo lề đường, hè phế phía bên phải theo chiều đi của mình, bánh xe gắn nhất không được cách xa lễ đường, hè phó quá bao nhiêu mét trong các trường hợp dưới đây để không gây cản trở, nguy hiểm cho giao thông?",
     "options": [
       ",25 mét.",
-      "Ô 0,3 mét.",
+      "0,3 mét.",
       "4 mét."
     ],
     "correctIndex": 0,
@@ -3949,8 +3944,8 @@
     "question": "Khi dừng, đỗ xe trên đường phố hẹp, người lái xe ô tô phải dừng, đỗ xe ở vị trí cách xe ô tô đang đỗ bên kia đường khoảng cách tối thiểu là bao nhiêu mét trong các trường hợp dưới đây đẻ đảm bảo an toàn giao thông?",
     "options": [
       "5mét.",
-      "Ô 10 mét.",
-      "Ô 15 mét.",
+      "10 mét.",
+      "15 mét.",
       "20 mét."
     ],
     "correctIndex": 3,
@@ -3973,9 +3968,9 @@
     "number": 164,
     "question": "Trên đường bộ, người lái xe ô tô có được phép dừng xe, đỗ xe song song với một xe khác. đang dừng, đỗ hay không?",
     "options": [
-      "Ô Được phép",
-      "Ấ Không được phép",
-      "Ô Chỉ được phép dừng, đỗ khi đường vắng"
+      "Được phép",
+      "Không được phép",
+      "Chỉ được phép dừng, đỗ khi đường vắng"
     ],
     "correctIndex": 1,
     "explanation": "Không được dừng, đỗ xe song song với xe khác trên đường.",
@@ -3997,8 +3992,8 @@
     "number": 165,
     "question": "Người điều khiển xe mô tô phải giảm tốc độ và hết sức thận trọng khi qua những đoạn đường. nào dưới đây?",
     "options": [
-      "Ô Đường ướt, đường có sỏi cát trên nền đường.",
-      "Ô Đường hẹp có nhiều điểm giao cắt từ hai phía.",
+      "Đường ướt, đường có sỏi cát trên nền đường.",
+      "Đường hẹp có nhiều điểm giao cắt từ hai phía.",
       "Đường đèo dốc, vòng liên tục",
       "Tắt cả các ý nêu trên."
     ],
@@ -4046,7 +4041,7 @@
     "number": 167,
     "question": "Người lái xe khách, xe buýt cẳn thực hiện những nhiệm vụ gì dưới đây?",
     "options": [
-      "Ấ Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện nghiêm biểu đồ xe chạy được phân công; thực hiện",
+      "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện nghiêm biểu đồ xe chạy được phân công; thực hiện",
       "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện linh hoạt biểu đồ xe chạy được phân công để tiết"
     ],
     "correctIndex": 0,
@@ -4067,11 +4062,11 @@
   {
     "id": 168,
     "number": 168,
-    "question": "Trong hoạt động vận tải đường bộ, các hành vi nào sau đây bị nghiêm cắm?",
+    "question": "Trong hoạt động vận tải đường bộ, các hành vi nào sau đây bị nghiêm cấm?",
     "options": [
       "Vận chuyển hàng nguy hiểm nhưng có giấy phép.",
       "Vận chuyển động vật hoang dã nhưng thực hiện đủ các quy định có liên quan.",
-      "Vận chuyển hàng cắm lưu thông; vận chuyển trái phép hàng nguy hiểm, động vật hoang dã."
+      "Vận chuyển hàng cấm lưu thông; vận chuyển trái phép hàng nguy hiểm, động vật hoang dã."
     ],
     "correctIndex": 2,
     "explanation": "Nghiêm cắm vận chuyển hàng cắm lưu thông.",
@@ -4091,7 +4086,7 @@
   {
     "id": 169,
     "number": 169,
-    "question": "Trong hoạt động vận tài khách, những hành vi nào dưới đây bị nghiêm cắm?",
+    "question": "Trong hoạt động vận tài khách, những hành vi nào dưới đây bị nghiêm cấm?",
     "options": [
       "Cạnh tranh nhau nhằm tăng lợi nhuận.",
       "Giảm giá để thu hút khách.",
@@ -4119,7 +4114,7 @@
     "question": "Thời gian làm việc của người lái xe ô tô không được lái xe liên tục quá bao nhiêu giờ trong. trường hợp dưới đây?",
     "options": [
       "Không quá 4 giờ.",
-      "Ô Không quá 6 giờ.",
+      "Không quá 6 giờ.",
       "Không quá 8 giờ."
     ],
     "correctIndex": 0,
@@ -4169,7 +4164,7 @@
     "options": [
       "Đón, trả khách đúng nơi quy định, không chở hành khách trên mui, trong khoang hành lý hoặc để hành",
       "Không chở hàng nguy hiểm, hàng có mùi hôi thối hoặc động vật, hàng hóa khác có ảnh hưởng đến sức",
-      "Ô Chở hành khách trên mui; đề hàng hỏa trong khoang chở khách, chở quá số người theo quy định.",
+      "Chở hành khách trên mui; đề hàng hỏa trong khoang chở khách, chở quá số người theo quy định.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
@@ -4192,11 +4187,10 @@
     "number": 173,
     "question": "Lái xe kinh doanh vận tải khách phải có trách nhiệm gì sau đây?",
     "options": [
-      "Ô Kiểm tra các điều kiện bảo đảm an toàn của xe trước khi khởi hành; kiểm tra việc sắp xếp, chằng buộc.",
+      "Kiểm tra các điều kiện bảo đảm an toàn của xe trước khi khởi hành; kiểm tra việc sắp xếp, chằng buộc.",
       "Đóng cửa lên xuống của xe trước và trong khi xe chạy.",
       "Đón trả khách tại vị trí do khách hàng yêu cầu.",
-      "Cả ý 1 và ý 2.",
-      "theo yêu cầu được."
+      "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
     "explanation": "Cả ÿ 1 và ý 2 đều đúng. Bởi vì không thể tự do trả khách theo yêu cầu được.",
@@ -4243,7 +4237,7 @@
     "question": "Hành khách có các quyền gì khi đi trên xe ô tô vận tải khách theo tuyến cố định?",
     "options": [
       "Được vận chuyển theo đúng hợp đồng vận tải, cam kết của người kinh doanh về chất lượng vận tải;",
-      "Ô Được vận chuyển theo hợp đồng vận tải, cam kết của người kinh doanh về vận tải; được miễn cước."
+      "Được vận chuyển theo hợp đồng vận tải, cam kết của người kinh doanh về vận tải; được miễn cước."
     ],
     "correctIndex": 0,
     "explanation": "Hàng khách được miễn cước hành lý không quá 20kg.",
@@ -4266,7 +4260,7 @@
     "question": "Hành khách có các nghĩa vụ gì khi đi trên xe ô tô vận tải hành khách?",
     "options": [
       "Mua vé và trả cước, phi vận tải hành lý mang theo quá mức quy định; có mặt tại nơi xuất phát đúng",
-      "Được mang theo hành lý, hàng hóa mà pháp luật cắm lưu thông khi đã trả cước, phí vận tải.",
+      "Được mang theo hành lý, hàng hóa mà pháp luật cấm lưu thông khi đã trả cước, phí vận tải.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 0,
@@ -4409,7 +4403,7 @@
     "number": 182,
     "question": "Người nhận hàng có các nghĩa vụ gì dưới đây?",
     "options": [
-      "Ô Nhận hàng hóa đúng thời gian, địa điểm đã thỏa thuận.",
+      "Nhận hàng hóa đúng thời gian, địa điểm đã thỏa thuận.",
       "Xuất trình giấy vận chuyển và giấy tờ tùy thân cho người kinh doanh vận tải trước khi nhận hàng hóa;",
       "Cả ý 1 và ý 2."
     ],
@@ -4435,7 +4429,7 @@
     "options": [
       "Là hàng có kích thước vượt quá kích thước và trọng lượng của xe.",
       "Là hàng có kích thước hoặc trọng lượng vượt quá giới hạn quy định nhưng có thể tháo rời.",
-      "Ấ Là hảng có kích thước hoặc trọng lượng vượt quá giới hạn quy định nhưng không thể thảo rời ra được."
+      "Là hảng có kích thước hoặc trọng lượng vượt quá giới hạn quy định nhưng không thể thảo rời ra được."
     ],
     "correctIndex": 2,
     "explanation": "Hàng siêu trường, siêu trọng không thể tháo rời.",
@@ -4481,7 +4475,7 @@
     "number": 185,
     "question": "Xe vận chuyến hàng nguy hiểm phải chấp hành những quy định nào dưới đây?",
     "options": [
-      "Phải có giấy phép do cơ quan có thẩm quyền cắp, xe vận chuyển hàng nguy hiểm không được dừng,",
+      "Phải có giấy phép do cơ quan có thẩm quyền cắp, xe vận chuyển hàng nguy hiểm không được dừng.",
       "Phải được chuyên chở trên xe chuyên dùng để vận chuyển hàng nguy hiểm; xe vận chuyển hàng nguy.",
       "Cả ý 1 và ý 2."
     ],
@@ -4506,7 +4500,7 @@
     "question": "Trong đô thị, người lái xe buýt, xe chở hàng phải thực hiện những quy định nào dưới đây?",
     "options": [
       "Người lái xe buýt phải chạy đúng tuyến, đúng lịch trình và dừng đỗ đúng nơi quy định; người lái xe chở",
-      "Ô Người lái xe buýt, xe chở hàng đón, trả khách, hàng hóa theo thỏa thuận giữa hành khách, chủ hàng"
+      "Người lái xe buýt, xe chở hàng đón, trả khách, hàng hóa theo thỏa thuận giữa hành khách, chủ hàng"
     ],
     "correctIndex": 0,
     "explanation": "Xe buýt phải chạy đúng tuyến.",
@@ -4528,7 +4522,7 @@
     "number": 187,
     "question": "Việc vận chuyển hàng hóa bằng xe ô tô phải chấp hành các quy định nào dưới đây?",
     "options": [
-      "Ô Hàng vận chuyển trên xe phải được xếp đặt gọn gàng và chằng buộc chắc chắn.",
+      "Hàng vận chuyển trên xe phải được xếp đặt gọn gàng và chằng buộc chắc chắn.",
       "Khi vận chuyển hàng rời phải che đậy, không để rơi vãi.",
       "Cả ý 1 và ý 2."
     ],
@@ -4550,7 +4544,7 @@
   {
     "id": 188,
     "number": 188,
-    "question": "Những ký hiệu hàng hóa dưới đây, ký hiệu nào chống mưa? NIz X///",
+    "question": "Những ký hiệu hàng hóa dưới đây, ký hiệu nào chống mưa?",
     "options": [
       "Hinh 1.",
       "Hình 2.",
@@ -4574,7 +4568,7 @@
   {
     "id": 189,
     "number": 189,
-    "question": "Ký hiệu chuyên dùng nào biểu hiện hàng chuyên chở phải tránh ánh nắng mặt trời? ` JJ/ử X [4b",
+    "question": "Ký hiệu chuyên dùng nào biểu hiện hàng chuyên chở phải tránh ánh nắng mặt trời?",
     "options": [
       "Hình 1.",
       "Hinh 2."
@@ -4597,7 +4591,7 @@
   {
     "id": 190,
     "number": 190,
-    "question": "Hình nào dưới đây biểu hiện hàng chuyên chở dễ vỡ phải cắn thận? xố Hình 1 Hình 3",
+    "question": "Hình nào dưới đây biểu hiện hàng chuyên chở dễ vỡ phải cắn thận?",
     "options": [
       "Hình 1",
       "Hình 2"
@@ -4620,7 +4614,7 @@
   {
     "id": 191,
     "number": 191,
-    "question": "Hình nào dưới đây đòi hỏi hàng phải xếp theo hướng thẳng đứng? — —¬ ^^",
+    "question": "Hình nào dưới đây đòi hỏi hàng phải xếp theo hướng thẳng đứng?",
     "options": [
       "Hinh 1.",
       "Hình 2.",
@@ -4644,7 +4638,7 @@
   {
     "id": 192,
     "number": 192,
-    "question": "Hình nào dưới đây biểu hiện hàng chuyên chờ là chất lòng? 6É ổ Hình 1 Hình 32",
+    "question": "Hình nào dưới đây biểu hiện hàng chuyên chờ là chất lòng?",
     "options": [
       "Hình 1.",
       "Hình 2."
@@ -4716,8 +4710,8 @@
     "number": 195,
     "question": "Người lái xe kinh doanh vận tải cần thực hiện những công việc gì ghỉ ở dưới đây để thường xuyên rèn luyện nâng cao đạo đức nghề nghiệp?",
     "options": [
-      "Ô Phải yêu quý xe, quản lý và sử dụng xe tốt; bảo dưỡng xe đúng định kỳ; thực hành tiết kiệm vật tư,",
-      "Ô Nắm vững các quy định của pháp luật, tự giác chấp hành pháp luật, lái xe an toàn; coi hành khách như:",
+      "Phải yêu quý xe, quản lý và sử dụng xe tốt; bảo dưỡng xe đúng định kỳ; thực hành tiết kiệm vật tư.",
+      "Nắm vững các quy định của pháp luật, tự giác chấp hành pháp luật, lái xe an toàn; coi hành khách như:",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 2,
@@ -4741,7 +4735,7 @@
     "question": "Người lái xe và nhân viên phục vụ trên xe ô tô vận tải hành khách phải có những trách ni gì theo quy định được ghi ở dưới đây?",
     "options": [
       "Kiểm tra các điều kiện bảo đảm an toàn của xe sau khi khởi hành; có trách nhiệm lái xe thật nhanh khi",
-      "Kiểm tra các điều kiện bảo đảm an toàn của xe trước khi khởi hành; có thái độ văn minh, lịch sự,",
+      "Kiểm tra các điều kiện bảo đảm an toàn của xe trước khi khởi hành; có thái độ văn minh, lịch sự.",
       "Có biện pháp bảo vệ tính mạng, sức khỏe, tài sản của hành khách đi xe, giữ gìn trật tự, vệ sinh trong",
       "Cả ý 2 và ý 3."
     ],
@@ -4789,9 +4783,9 @@
     "number": 198,
     "question": "Trên làn đường dành cho ô tô có vũng nước lớn, có nhiều người đi xe mô tô trên làn đường bên cạnh, người lái xe ô tô xử lý như thế nào là có văn hóa giao thông?",
     "options": [
-      "Ô Cho xe chạy thật nhanh qua vũng nước.",
+      "Cho xe chạy thật nhanh qua vũng nước.",
       "Giảm tốc độ cho xe chạy chậm qua vũng nước.",
-      "Ô Giảm tốc độ cho xe chạy qua làn đường dành cho mô tô để tránh vũng nước."
+      "Giảm tốc độ cho xe chạy qua làn đường dành cho mô tô để tránh vũng nước."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -4811,7 +4805,7 @@
   {
     "id": 199,
     "number": 199,
-    "question": "Người lái xe cố tình không phân biệt làn đường, vạch phân làn, phóng nhanh, vượt âu, vượt đèn đỏ, đi vào đường cắm, đường một chiều được coi là hành vi nào trong các hành vi dưới đây?",
+    "question": "Người lái xe cố tình không phân biệt làn đường, vạch phân làn, phóng nhanh, vượt âu, vượt đèn đỏ, đi vào đường cấm, đường một chiều được coi là hành vi nào trong các hành vi dưới đây?",
     "options": [
       "Là bình thường.",
       "Là thiếu văn hóa giao thông.",
@@ -4956,7 +4950,7 @@
     "number": 205,
     "question": "Người có văn hóa giao thông khi điều khiển xe cơ giới tham gia giao thông đường bộ phải đảm bảo các điều kiện gì?",
     "options": [
-      "Ô Có giấy phép lái xe phù hợp với loại xe được phép điều khiển; xe cơ giới đảm bảo các quy định về chất",
+      "Có giấy phép lái xe phù hợp với loại xe được phép điều khiển; xe cơ giới đảm bảo các quy định về chất",
       "Có giầy chứng nhận bảo hiểm trách nhiệm dân sự của chủ xe cơ giới còn hiệu lực; nộp phí sử dụng",
       "Cả ý 1 và ý 2."
     ],
@@ -5004,8 +4998,8 @@
     "number": 207,
     "question": "Khi xảy ra tai nạn giao thông, có người bị thương nghiêm trọng, người lái xe và người có mặt tại hiện trường vụ tai nạn phái thực hiện các công việc gì?",
     "options": [
-      "Â Thực hiên sơ cứu ban đầu trong trường hơp khẩn cấp: thông báo vu tai nan đến cơ quan thi hành pháp",
-      "Ô Nhanh chóng lái xe gây tai nạn hoặc đi nhờ xe khác ra khỏi hiện trường vụ tai nạn.",
+      "Thực hiên sơ cứu ban đầu trong trường hơp khẩn cấp: thông báo vu tai nan đến cơ quan thi hành pháp",
+      "Nhanh chóng lái xe gây tai nạn hoặc đi nhờ xe khác ra khỏi hiện trường vụ tai nạn.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 0,
@@ -5026,10 +5020,10 @@
   {
     "id": 208,
     "number": 208,
-    "question": "Khi sơ cứu ban đầu cho người bị tai nạn giao thông đường bộ không còn hô hắp, người lái xe",
+    "question": "Khi sơ cứu ban đầu cho người bị tai nạn giao thông đường bộ không còn hô hấp, người lái xe và người có mặt tại hiện trường vụ tai nạn phải thực hiện các công việc gì?",
     "options": [
       "Đặt nạn nhân nằm ngửa, khai thông đường thở của nạn nhân.",
-      "Thực hiện các biện pháp hô hắp nhân tạo.",
+      "Thực hiện các biện pháp hô hấp nhân tạo.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 2,
@@ -5050,11 +5044,11 @@
   {
     "id": 209,
     "number": 209,
-    "question": "Hành vi bỏ trốn sau khi gây tai nạn để trốn tránh trách nhiệm hoặc khi có điều kiện mà cố ý không cứu giúp người bị tai nạn giao thông có bị nghiêm cắm hay không?",
+    "question": "Hành vi bỏ trốn sau khi gây tai nạn để trốn tránh trách nhiệm hoặc khi có điều kiện mà cố ý không cứu giúp người bị tai nạn giao thông có bị nghiêm cấm hay không?",
     "options": [
-      "Không bị nghiêm cắm.",
-      "Ô Nghiêm cắm tùy từng trường hợp cụ thể.",
-      "Bị nghiêm cắm."
+      "Không bị nghiêm cấm.",
+      "Nghiêm cấm tùy từng trường hợp cụ thể.",
+      "Bị nghiêm cấm."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -5074,9 +5068,9 @@
   {
     "id": 210,
     "number": 210,
-    "question": "Khi xảy ra tai nạn giao thông, những hành vi nào dưới đây bị nghiêm cắm?",
+    "question": "Khi xảy ra tai nạn giao thông, những hành vi nào dưới đây bị nghiêm cấm?",
     "options": [
-      "Ô Xâm phạm tính mạng, sức khoẻ, tài sản của người bị nạn và người gây tai nạn.",
+      "Xâm phạm tính mạng, sức khoẻ, tài sản của người bị nạn và người gây tai nạn.",
       "Bỏ trốn sau khi gây ra tai nạn để trồn tránh trách nhiệm.",
       "Cả ý 1 và ý 2."
     ],
@@ -5098,11 +5092,11 @@
   {
     "id": 211,
     "number": 211,
-    "question": "Khi xảy ra tai nạn giao thông, những hành vi nào dưới đây bị nghiêm cắm?",
+    "question": "Khi xảy ra tai nạn giao thông, những hành vi nào dưới đây bị nghiêm cấm?",
     "options": [
       "Xâm phạm tỉnh mạng, sức khỏe, tài sản của người bị nạn và người gây tai nạn.",
       "Hoidap.THUVIENPHAPLUAT.vn",
-      "Ô Sơ cứu người gây tai nạn khi cơ quan có thẩm quyền chưa cho phép."
+      "Sơ cứu người gây tai nạn khi cơ quan có thẩm quyền chưa cho phép."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -5124,8 +5118,8 @@
     "number": 212,
     "question": "Trong đoạn đường hai chiều tại khu đông dân cư đang ùn tắc, người điều khiển xe mô tô hai bánh có văn hóa giao thông sẽ lựa chọn xử lý tình huống nào dưới đây?",
     "options": [
-      "Ô Cho xe lắn sang làn ngược chiều để nhanh chóng thoát khỏi nơi ùn tắc.",
-      "Ô Điều khiển xe lên vỉa hè để nhanh chóng thoát khỏi nơi ùn tắc.",
+      "Cho xe lắn sang làn ngược chiều để nhanh chóng thoát khỏi nơi ùn tắc.",
+      "Điều khiển xe lên vỉa hè để nhanh chóng thoát khỏi nơi ùn tắc.",
       "Kiên nhẫn tuân thủ hướng dẫn của người điều khiển giao thông hoặc tín hiệu giao thông, di chuyển."
     ],
     "correctIndex": 2,
@@ -5245,7 +5239,7 @@
     "question": "Khi khởi hành ô tô sử dụng hộp số cơ khí trên đường bằng, người lái xe cẳn thực hiện các thao tác nào theo trình tự dưới đây?",
     "options": [
       "Kiểm tra an toàn xung quanh xe ô tô; nhả từ từ đến 1/2 hành trình bản đạp ly hợp (côn) và giữ trong",
-      "Ô Kiểm tra an toàn xung quanh xe ô tô; đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay, báo"
+      "Kiểm tra an toàn xung quanh xe ô tô; đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay, báo"
     ],
     "correctIndex": 0,
     "explanation": "Khởi hành ô tô sử dụng hộp số đạp côn hết hành trình; vào số 1.",
@@ -5268,7 +5262,7 @@
     "question": "Khi quay đầu xe, người lái xe cần phải quan sát và thực hiện các thao tác nào để đảm bảo an toàn giao thông?",
     "options": [
       "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu;",
-      "Ô Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu;"
+      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu;"
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -5385,7 +5379,7 @@
     "number": 223,
     "question": "Khi điều khiển xe trên đường vòng người lái xe cần phải làm gì để đảm bảo an toàn?",
     "options": [
-      "Ấ® Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng cỏi, đèn; giảm tốc độ tới mức cần thiết, về số",
+      "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng cỏi, đèn; giảm tốc độ tới mức cần thiết, về số",
       "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng còi, đèn; tăng tốc để nhanh chóng qua"
     ],
     "correctIndex": 0,
@@ -5409,8 +5403,8 @@
     "question": "Khi điều khiển xe ô tô rẽ phải ở chỗ đường giao nhau, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
     "options": [
       "Có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe sang làn đường bên trái; giảm tốc độ và",
-      "Ấ® Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe bám.",
-      "Ô Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rễ phải; quan sát an toàn phía sau; điều khiển xe bám"
+      "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe bám.",
+      "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rễ phải; quan sát an toàn phía sau; điều khiển xe bám"
     ],
     "correctIndex": 1,
     "explanation": "Điều khiển xe rẽ phải thì bám sát vào phía phải đường và giảm tốc độ.",
@@ -5529,7 +5523,7 @@
     "question": "Khi điều khiển xe tăng số, người lái xe cần chú ý những điểm gì để đảm bảo an toàn?",
     "options": [
       "Không được nhìn xuống buông lái, cần phải tăng thứ tự từ tháp đến cao, phối hợp các động tác phải",
-      "Đ Nhìn xuống buồng lái để biết chính xác vị trí các tay số, cần phải tăng thứ tự từ thắp đến cao, phối hợp."
+      "Nhìn xuống buồng lái để biết chính xác vị trí các tay số, cần phải tăng thứ tự từ thắp đến cao, phối hợp."
     ],
     "correctIndex": 0,
     "explanation": "Không được nhìn xuống buồng lái khi tăng số.",
@@ -5552,7 +5546,7 @@
     "question": "Khi điều khiển xe giảm số, người lái xe cần chú ý những điểm gì để đảm bảo an toàn?",
     "options": [
       "Nhìn xuống buồng lái đế biết chính xác vị trí các tay số, cần phải giảm thứ tự từ cao đến thắp, phối hợp",
-      "Ấ Không được nhìn xuống buồng lái, cằn phải giảm thứ tự từ cao đến thắp, phối hợp các động tác phải"
+      "Không được nhìn xuống buồng lái, cằn phải giảm thứ tự từ cao đến thắp, phối hợp các động tác phải"
     ],
     "correctIndex": 1,
     "explanation": "Không được nhìn xuống buồng lái khi giảm só.",
@@ -5623,7 +5617,7 @@
     "question": "Khi điều khiển ô tô tới gần xe chạy ngược chiều vào ban đêm, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
     "options": [
       "Chuyển từ đèn chiếu xa sang đèn chiếu gần; không nhìn thẳng vào đèn của xe chạy ngược chiều mà",
-      "Ð Chuyển từ đèn chiếu gần sang đèn chiếu xa; không nhìn thẳng vào đèn của xe chạy ngược chiều mà",
+      "Chuyển từ đèn chiếu gần sang đèn chiếu xa; không nhìn thẳng vào đèn của xe chạy ngược chiều mà",
       "Chuyển từ đèn chiếu xa sang đèn chiếu gắn; nhìn thẳng vào đèn của xe chạy ngược chiều để tránh xe"
     ],
     "correctIndex": 0,
@@ -5670,7 +5664,7 @@
     "question": "Khi động cơ ô tô đã khởi động, bảng đồng hồ xuất hiện ký hiệu như hình vẽ dưới đây, báo hiệu tình trạng như thế nào của xe ô tô?",
     "options": [
       "Phanh tay đang hãm hoặc thiểu dầu phanh.",
-      "Ô Nhiệt độ nước làm mát quá mức cho phép."
+      "Nhiệt độ nước làm mát quá mức cho phép."
     ],
     "correctIndex": 0,
     "explanation": "BRAKE thì phanh tay đang hãm hoặc thiếu dẳu phanh.",
@@ -5694,7 +5688,7 @@
     "options": [
       "Phanh tay đang hãm",
       "Thiếu dầu phanh",
-      "Ð Nhiệt độ nước làm mát tăng quá mức cho phép.",
+      "Nhiệt độ nước làm mát tăng quá mức cho phép.",
       "Dầu bôi trơn bị thiếu"
     ],
     "correctIndex": 3,
@@ -5767,7 +5761,7 @@
     "number": 239,
     "question": "Khi động cơ ô tô đã khởi động, bảng đồng hò xuắt hiện ký hiệu như hình vẽ dưới đây, báo hiệu tình trạng như thế nào của xe ô tô?",
     "options": [
-      "Ð Báo hiệu thiếu dầu phanh.",
+      "Báo hiệu thiếu dầu phanh.",
       "Áp suất lốp không đủ.",
       "Đang hãm phanh tay.",
       "Sắp hết nhiên liệu."
@@ -5817,7 +5811,7 @@
     "question": "Các biện pháp tiết kiệm nhiên liệu khi chạy xe?",
     "options": [
       "Bảo dưỡng xe theo định kỳ và có kế hoạch lộ trình trước khi chạy xe.",
-      "Ð Kiểm tra áp suất lốp theo quy định và chạy xe với tốc độ phủ hợp với tình trạng mặt đường và mật độ",
+      "Kiểm tra áp suất lốp theo quy định và chạy xe với tốc độ phủ hợp với tình trạng mặt đường và mật độ",
       "Cảý 1và2"
     ],
     "correctIndex": 2,
@@ -5840,7 +5834,7 @@
     "number": 242,
     "question": "Khi đã đỗ xe ô tô sát lề đường bên phải, người lái xe phải thực hiện các thao tác nào dưới đây. khi mở cửa xuống xe để đảm bảo an toàn?",
     "options": [
-      "Ấ Quan sát tình hình giao thông phía sau, mở hé cánh cửa, nếu đảm bảo an toàn thì mở cửa ở mức cần",
+      "Quan sát tình hình giao thông phía sau, mở hé cánh cửa, nếu đảm bảo an toàn thì mở cửa ở mức cần",
       "thiết để xuống xe ô tô.",
       "Mở cánh cửa và quan sát tình hình giao thông phía trước, nếu đảm bảo an toàn thì mở cửa ở mức cần",
       "Mở cánh cửa hết hành trình và nhanh chóng ra khỏi xe ô tô."
@@ -5865,7 +5859,7 @@
     "number": 243,
     "question": "Khi lái xe ô tô qua đường sắt không có rào chắn, không có người điều khiển giao thông, người lái xe phải xử lý như thế nào để đảm bảo an toàn?",
     "options": [
-      "Tạm dừng xe tại vị trí cách đường sắt tối thiểu 5 mét, hạ kinh cửa, tắt các thiết bị âm thanh trên xe,",
+      "Tạm dừng xe tại vị trí cách đường sắt tối thiểu 5 mét, hạ kinh cửa, tắt các thiết bị âm thanh trên xe.",
       "Tại vị trí cách đường sắt tối thiểu 5 mét quan sát phía trước, nếu tàu còn cách xa, tăng số cao, tăng ga"
     ],
     "correctIndex": 0,
@@ -5890,7 +5884,7 @@
     "options": [
       "Không đúng.",
       "Đúng.",
-      "Ð Không cần thiết, vì nếu nhìn thấy tàu còn cách xa, người lái xe có thể tăng số cao, tăng ga để cho xe"
+      "Không cần thiết, vì nếu nhìn thấy tàu còn cách xa, người lái xe có thể tăng số cao, tăng ga để cho xe"
     ],
     "correctIndex": 1,
     "explanation": "Lái xe ô tô qua đường sắt không rào chắn thì cách 5 mét hạ kính cửa, tắt âm thanh, quan sát.",
@@ -5912,9 +5906,9 @@
     "number": 245,
     "question": "Khi điều khiển ô tô có hộp số tự động đi vào đường trơn trượt, lầy lội, người lái xe phải xử lý như thế nào để đảm bảo an toàn trong các trường hợp dưới đây?",
     "options": [
-      "Vẻ số thắp, kết hợp phanh chân để giảm tốc đô.",
-      "3 Giữ nauvên tav sắ D kắt hạn nhanh tav để niảm tẮc đÂ.",
-      "và sẽ N (số 0), kết hợp thi? chân để giảm “h độ."
+      "Về số thấp, kết hợp phanh chân để giảm tốc độ.",
+      "Giữ nguyên tay số D, kết hợp phanh tay để giảm tốc độ.",
+      "Về số N (số 0), kết hợp phanh chân để giảm tốc độ."
     ],
     "correctIndex": 0,
     "explanation": "Điều khiển xe tự đông vào đường trơn trượt thì về số thấp kết hợp phanh chân.",
@@ -5961,7 +5955,7 @@
     "question": "Khi điều khiển ô tô có hộp số tự động, người lái xe sử dụng chân như thế nào là đúng để đảm bảo an toàn?",
     "options": [
       "Không sử dụng chân trái, chân phải điều khiển bàn đạp phanh và bàn đạp ga.",
-      "Ô Chân trái điều khiển bàn đạp phanh, chân phải điều khiển bàn đạp ga.",
+      "Chân trái điều khiển bàn đạp phanh, chân phải điều khiển bàn đạp ga.",
       "Không sử dụng chân phải; chân trái điều khiển bàn đạp phanh và bàn đạp ga."
     ],
     "correctIndex": 0,
@@ -5985,7 +5979,7 @@
     "question": "Khi tằm nhìn bị hạn chế bởi sương mù hoặc mưa to, người lái xe phải thực hiện các thao tác nào?",
     "options": [
       "Tăng tốc đô, chạy gần xe trước, nhìn đèn hậu để định hướng.",
-      "Ấ Giảm tốc độ, chạy cách xa xe trước với khoảng cách an toàn, bật đèn sương mù và đèn chiếu gần.",
+      "Giảm tốc độ, chạy cách xa xe trước với khoảng cách an toàn, bật đèn sương mù và đèn chiếu gần.",
       "Tông tốc độ, bật đèn pha vượt qua xe chạy trước. ích đáp án: Tầm nhìn bị hạn chế thì giảm tốc độ. _"
     ],
     "correctIndex": 1,
@@ -6009,7 +6003,7 @@
     "question": "Khi đèn pha của xe đi ngược chiều gây chói mắt, làm giảm khả năng quan sát trên đường, người lái xe xử lý như thế nào để đảm bảo an toàn?",
     "options": [
       "Giảm tốc độ, néu cân thiết có thể dừng xe lại.",
-      "Ô Bật đèn pha chiếu xa và giữ nguyên tốc độ.",
+      "Bật đèn pha chiếu xa và giữ nguyên tốc độ.",
       "Tăng tốc độ, bật đèn pha đối diện xe phía trước."
     ],
     "correctIndex": 0,
@@ -6030,7 +6024,7 @@
   {
     "id": 250,
     "number": 250,
-    "question": "Câu 280: Để đạt được hiệu quả phanh cao nhất, người lái xe mô tô phải sử dụng các kỹ năng như thế nào dưới đây?",
+    "question": "Để đạt được hiệu quả phanh cao nhất, người lái xe mô tô phải sử dụng các kỹ năng như thế nào dưới đây?",
     "options": [
       "Sử dụng phanh trước.",
       "Sử dụng phanh sau.",
@@ -6081,7 +6075,7 @@
     "question": "Khi điều khiển ô tô gặp mưa to hoặc sương mù, người lái xe phải làm gì để đảm bảo an toàn?",
     "options": [
       "Bật đèn chiều gần và đèn vàng, điều khiển gạt nước điều khiển ô tô đi với tốc độ chậm để có thể quan",
-      "Ô Bật đèn chiếu xa và đèn vàng, điều khiển gạt nước, tăng tốc độ, điều khiển ô tô qua khỏi khu vực mưa.",
+      "Bật đèn chiếu xa và đèn vàng, điều khiển gạt nước, tăng tốc độ, điều khiển ô tô qua khỏi khu vực mưa.",
       "Tăng tốc độ, bật đèn pha vượt qua xe chạy phía trước."
     ],
     "correctIndex": 0,
@@ -6130,7 +6124,7 @@
     "options": [
       "Quang sát bên trái, bên phải, phía sau xe, có tín hiệu cần thiết và lùi xe với tốc độ phủ hợp.",
       "Quan sát phía trước xe và lùi xe với tốc độ nhanh.",
-      "Ô Quan sát bên trái và phía trước của xe và lùi với tốc độ nhanh."
+      "Quan sát bên trái và phía trước của xe và lùi với tốc độ nhanh."
     ],
     "correctIndex": 0,
     "explanation": "Lùi xe thì cằn quan sát phía sau xe.",
@@ -6201,7 +6195,7 @@
     "question": "Khi điều khiển xe ô tô ra khỏi đường cao tốc người lái xe cần thực hiện như thế nào để bảo đảm an toàn giao thông?",
     "options": [
       "Quan sát phía trước để tìm biển báo chỉ dẫn \"Lối ra đường cao tốc”, kiểm tra tình trạng giao thông phía",
-      "Ô Quan sát về phía trước để tìm biển báo chỉ dẫn \"Lối ra đường cao tốc”, trường hợp vượt qua \"Lối ra"
+      "Quan sát về phía trước để tìm biển báo chỉ dẫn \"Lối ra đường cao tốc”, trường hợp vượt qua \"Lối ra"
     ],
     "correctIndex": 0,
     "explanation": "Điều khiển xe ra khỏi làn cao tốc thì không được phép lùi xe, nên đáp án 2 là sai.",
@@ -6248,8 +6242,8 @@
     "question": "Trong trường hợp bắt khả kháng, khi dừng xe, đỗ xe trên làn dừng khẩn cắp của đường cao. tốc người lái xe phải xử lý như thế nào dưới đây là đúng quy tắc giao thông?",
     "options": [
       "Bật đèn cánh báo sự có, di chuyển phương tiện đến vị trí sát lề đường",
-      "Ô Sử dụng các thiết bị cảnh báo như chóp nón, biển báo, đèn chớp... đặt phía sau xe để cảnh báo các",
-      "Ô Gọi số điện thoại khẩn cắp của đường cao tốc để được hỗ trợ nếu xe gặp sự có, tai nạn, hoặc các",
+      "Sử dụng các thiết bị cảnh báo như chóp nón, biển báo, đèn chớp... đặt phía sau xe để cảnh báo các",
+      "Gọi số điện thoại khẩn cắp của đường cao tốc để được hỗ trợ nếu xe gặp sự có, tai nạn, hoặc các",
       "Tắt cả các ÿ nêu trêt"
     ],
     "correctIndex": 3,
@@ -6273,7 +6267,7 @@
     "question": "Khi điều khiển ô tô xuống đường dốc dài, độ dốc cao, người lái xe số tự động cần thực hiện các thao tác nào dưới đây để đảm bảo an toàn?",
     "options": [
       "Nhả bàn đạp ga, vẻ số thắp (sử dụng số L hoặc 1, 2), đạp phanh chân với mức độ phủ hợp để giảm tốc",
-      "Ô Nhả bàn đạp ga, về số không (N) đạp phanh chân và kéo phanh tay để giảm tốc độ. thích đáp án: Điều khiển ô tô số tự động xuống dốc dài thì nhả bản đạp."
+      "Nhả bàn đạp ga, về số không (N) đạp phanh chân và kéo phanh tay để giảm tốc độ. thích đáp án: Điều khiển ô tô số tự động xuống dốc dài thì nhả bản đạp."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -6297,7 +6291,7 @@
     "options": [
       "Giảm tốc độ, nhường đường cho xe trên đường chính từ bắt kì hướng nào tới.",
       "Nháy đèn, bắm còi để xe đi trên đường chính biết và tăng tốc độ cho xe đi ra đường chính.",
-      "Ô Quan sát xe đang đi trên đường chính, nếu là xe có kích thước lớn hơn thì nhường đường, xe có kích",
+      "Quan sát xe đang đi trên đường chính, nếu là xe có kích thước lớn hơn thì nhường đường, xe có kích",
       "thước nhỏ hơn thì tăng tốc độ cho xe đi ra đường chính."
     ],
     "correctIndex": 0,
@@ -6318,7 +6312,7 @@
   {
     "id": 262,
     "number": 262,
-    "question": "Khi đang lái xe mô tô và ô tô, nều có nhu cầu sử dụng điện thoại để nhắn tin hoặc gọi điện, người lái xe phải thực hiện như thế nào trong các tình huống nêu dưới đây? `... ` ^",
+    "question": "Khi đang lái xe mô tô và ô tô, nều có nhu cầu sử dụng điện thoại để nhắn tin hoặc gọi điện, người lái xe phải thực hiện như thế nào trong các tình huống nêu dưới đây?",
     "options": [
       "Giảm tốc độ để dừng xe ở nơi cho phép dừng xe sau đó sử dụng điện thoại để liên lạc.",
       "Tăng tốc độ để cách xa xe phía sau và sử dụng điện thoại để liên lạc."
@@ -6344,7 +6338,7 @@
     "question": "Những thói quen nào dưới đây khi điều khiển xe mô tô tay ga tham gia giao thông dễ gây tai nạn nguy hiểm?",
     "options": [
       "Sử dụng còi.",
-      "Ô Phanh đồng thời cả phanh trước và phanh sau.",
+      "Phanh đồng thời cả phanh trước và phanh sau.",
       "Chỉ sử dụng phanh trước."
     ],
     "correctIndex": 2,
@@ -6368,7 +6362,7 @@
     "question": "Người ngồi trên ô tô cẳn thực hiện những thao tác mở cửa như thế nào dưới đây để xuống xe một cách an toàn?",
     "options": [
       "Quan sát gương chiếu hậu hoặc xoay người quan sát phía trước và phía sau để phát hiện các phương.",
-      "Ô Quan sát tình hình giao thông phía trước, không cần quan sát phía sau và bên mở cửa; mở cánh cửa"
+      "Quan sát tình hình giao thông phía trước, không cần quan sát phía sau và bên mở cửa; mở cánh cửa"
     ],
     "correctIndex": 0,
     "explanation": "Mở cửa xe thì quan sát rồi mới mở hé cánh cửa.",
@@ -6391,12 +6385,11 @@
     "question": "Khi điều khiến xe mô tô quay đầu người lái xe cẳn thực hiện như thế nào đẻ đảm bảo an toàn?",
     "options": [
       "Bật tín hiệu báo rẽ trước khi quay đầu, từ từ giảm tốc độ đến mức có thể dừng lại.",
-      "Ô Chỉ quay đầu xe tại những nơi được phép quay đầu.",
-      "Ô Quan sát an toàn các phương tiện tới từ phía trước, phía sau, hai bên đồng thời nhường đường cho xe",
-      "từ bên phải và phía trước đi tới.",
-      "Tắt cả các ÿ nêu trên."
+      "Chỉ quay đầu xe tại những nơi được phép quay đầu.",
+      "Quan sát an toàn các phương tiện tới từ phía trước, phía sau, hai bên đồng thời nhường đường cho xe từ bên phải và phía trước đi tới.",
+      "Tất cả các ý nêu trên."
     ],
-    "correctIndex": 4,
+    "correctIndex": 3,
     "explanation": null,
     "visual": null,
     "source": {
@@ -6418,7 +6411,7 @@
     "options": [
       "Để điều khiển xe chạy về phía trước.",
       "Để điều tiết công suất động cơ qua đó điều khiển tốc độ của xe.",
-      "Ô Để điều khiển xe chạy lùi.",
+      "Để điều khiển xe chạy lùi.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
@@ -6443,8 +6436,8 @@
     "options": [
       "Để quan sát an toàn phía bên trái khi chuẩn bị rẽ trái.",
       "Để quan sát an toàn phía bên phải khi chuẩn bị rẽ phải.",
-      "Ấ Để quan sát an toàn phía sau cả bên trái và bên phải trước khi chuyển hướng.",
-      "Ô Để quan sát an toàn phía trước cả bên trái và bên phải trước khi chuyển hướng."
+      "Để quan sát an toàn phía sau cả bên trái và bên phải trước khi chuyển hướng.",
+      "Để quan sát an toàn phía trước cả bên trái và bên phải trước khi chuyển hướng."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -6612,8 +6605,8 @@
     "number": 274,
     "question": "Kính chắn gió của xe ô tô phải đảm bảo yêu cầu nào dưới đây?",
     "options": [
-      "Ấ Là loại kinh an toàn, kính nhiều lớp, đúng quy cách, không rạn nứt, đảm bảo hình ảnh quan sát rõ ràng,",
-      "Ô Là loại kính trong suốt, đúng quy cách, không rạn nứt, đảm bảo tằm nhìn cho người điều khiển về phía."
+      "Là loại kinh an toàn, kính nhiều lớp, đúng quy cách, không rạn nứt, đảm bảo hình ảnh quan sát rõ ràng.",
+      "Là loại kính trong suốt, đúng quy cách, không rạn nứt, đảm bảo tằm nhìn cho người điều khiển về phía."
     ],
     "correctIndex": 0,
     "explanation": "Yêu cầu của kính chắn gió, chọn \"Loại kính an toàn”.",
@@ -6659,7 +6652,7 @@
     "number": 276,
     "question": "Âm lượng của còi điện lắp trên ô tô (đo ở độ cao 1,2 mét với khoảng cách 2 mét tính từ đầu xe) là bao nhiêu?",
     "options": [
-      "Â Không nhỏ hơn 90 dB (A), không lớn hơn 115 dB (A).",
+      "Không nhỏ hơn 90 dB (A), không lớn hơn 115 dB (A).",
       "Không nhỏ hơn 80 dB (A), không lớn hơn 105 dB (A).",
       "Không nhỏ hơn 70 dỡ (A), không lớn hơn 90 dB (A)."
     ],
@@ -6684,7 +6677,7 @@
     "question": "Mục đích của bảo dưỡng thường xuyên đối với xe ô tô có tác dụng gì?",
     "options": [
       "Bảo dưỡng ô tô thường xuyên làm cho ô tô luôn luôn có tính năng kỹ thuật tốt, giảm cường độ hao",
-      "Ô Ngăn ngừa và phát hiện kịp thời các hư hỏng và sai lệch kỹ thuật để khắc phục, giữ gìn được hình",
+      "Ngăn ngừa và phát hiện kịp thời các hư hỏng và sai lệch kỹ thuật để khắc phục, giữ gìn được hình",
       "thức bên ngoài.",
       "Cả ý 1 và ý 2."
     ],
@@ -6733,7 +6726,7 @@
     "question": "Gạt nước lắp trên ô tô phải đảm bảo yêu cầu an toàn kỹ thuật nào dưới đây?",
     "options": [
       "Đầy đủ số lượng, lắp đặt chắc chắn, hoạt động bình thường.",
-      "Ô Lưỡi gạt không quả mòn, diện tích quét đảm bảo tầm nhìn của người lái.",
+      "Lưỡi gạt không quả mòn, diện tích quét đảm bảo tầm nhìn của người lái.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 2,
@@ -6828,7 +6821,7 @@
     "question": "Niên hạn sử dụng của ô tô tải (tính bắt đầu từ năm sản xuắt) là bao nhiêu năm?",
     "options": [
       "15 năm.",
-      "Ô 20 năm.",
+      "20 năm.",
       "25 năm."
     ],
     "correctIndex": 2,
@@ -7215,7 +7208,7 @@
   {
     "id": 299,
     "number": 299,
-    "question": "Dây đai an toàn được trang bị trên xe ô tô có tác dụng gì dưới đây? Ẩn định nhuuĂn AAnn Ìa và Ä BÀ hi đi uần “heôme An",
+    "question": "Dây đai an toàn được trang bị trên xe ô tô có tác dụng gì dưới đây?",
     "options": [
       "Giữ chặt người lái và hành khách trên ghế ngồi khi xe ô tô đột ngột dừng lại",
       "Để tích trữ điện năng và cung cắp điện cho các phụ tải làm việc."
@@ -7288,7 +7281,7 @@
   {
     "id": 302,
     "number": 302,
-    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ có tác dụng gì? ©",
+    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ có tác dụng gì?",
     "options": [
       "Dùng để kích (hay nâng) xe ô tô",
       "Vặn ốc lắp bánh xe.",
@@ -7313,13 +7306,14 @@
   {
     "id": 303,
     "number": 303,
-    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ, dùng đề làm gì?",
+    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ, dùng để làm gì?",
     "options": [
       "Thay lốp xe.",
+      "Chữa cháy.",
       "Phá cửa kính xe ô tô trong các trường hợp khẩn cấp.",
-      "Phương án 3"
+      "Vặn ốc để tháo lắp bánh xe."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": null,
     "visual": "assets/question-images/q303.webp",
     "source": {
@@ -7362,15 +7356,14 @@
   {
     "id": 305,
     "number": 305,
-    "question": "Biển nào cắm các loại xe cơ giới đi vào, trừ xe gắn máy, mô tô hai bánh và các loại xe ưu tiên",
+    "question": "Biển nào cấm các loại xe cơ giới đi vào, trừ xe gắn máy, mô tô hai bánh và các loại xe ưu tiên theo luật định?",
     "options": [
-      "Phương án 1",
-      "Biển 1",
+      "Biển 1.",
       "Biển 2.",
-      "Đ Biển 1 và 3.",
-      ") Cả ba biển."
+      "Biển 1 và 3.",
+      "Cả ba biển."
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": null,
     "visual": null,
     "source": {
@@ -7388,11 +7381,11 @@
   {
     "id": 306,
     "number": 306,
-    "question": "Biển nào cắm ô tô tải? @@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cấm ô tô tải?",
     "options": [
       "Cả ba biển.",
-      ") Biển 2 và 3.",
-      ") Biển 1 và 3,",
+      "Biển 2 và 3.",
+      "Biển 1 và 3.",
       "Biển 1 và 2."
     ],
     "correctIndex": 3,
@@ -7405,7 +7398,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q306.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7413,7 +7406,7 @@
   {
     "id": 307,
     "number": 307,
-    "question": "Biển nào cắm máy kéo? @@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cấm máy kéo?",
     "options": [
       "Biển 1.",
       "Biển 2 và 3.",
@@ -7430,7 +7423,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q307.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7438,7 +7431,7 @@
   {
     "id": 308,
     "number": 308,
-    "question": "Biển nào báo hiệu cắm xe mô tô ba bánh đi vào? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu cấm xe mô tô ba bánh đi vào?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
@@ -7454,7 +7447,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q308.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7462,11 +7455,11 @@
   {
     "id": 309,
     "number": 309,
-    "question": "Biển nào dưới đây xe gắn máy được phép đi vào? @@ Biển 1 Biển 2",
+    "question": "Biển nào dưới đây xe gắn máy được phép đi vào?",
     "options": [
       "Biển 1",
       "Biển 2",
-      "Â Cả hai biển."
+      "Cả hai biển."
     ],
     "correctIndex": 2,
     "explanation": "Biển 104 \"Cắm mô tô\" và biển 103a \"Cắm ô tô\" không cắm xe gắn máy (không phải mô tô). Nếu cả 2 biển đều cho phép xe gắn máy đi vào.",
@@ -7478,7 +7471,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q309.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7486,7 +7479,7 @@
   {
     "id": 310,
     "number": 310,
-    "question": "Biển nào báo hiệu cắm xe mô tô hai bánh đi vào? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu cấm xe mô tô hai bánh đi vào?",
     "options": [
       "Biển 1",
       "Biển 2.",
@@ -7502,7 +7495,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q310.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7510,9 +7503,9 @@
   {
     "id": 311,
     "number": 311,
-    "question": "Khi gặp biển nào thì xe mô tô hai bánh được đi vào? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Khi gặp biển nào thì xe mô tô hai bánh được đi vào?",
     "options": [
-      "Ð Không biển nào.",
+      "Không biển nào.",
       "Biển 1 và 2.",
       "Biển 2 và 3.",
       "Cả ba biển."
@@ -7527,7 +7520,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q311.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7535,7 +7528,7 @@
   {
     "id": 312,
     "number": 312,
-    "question": "Biển nào cho phép ô tô con được vượt? @@€ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cho phép ô tô con được vượt?",
     "options": [
       "Biển 1 và 2.",
       "Biển 2.",
@@ -7552,7 +7545,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q312.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7560,7 +7553,7 @@
   {
     "id": 313,
     "number": 313,
-    "question": "Biển nào không cho phép ô tô con vượt? 2@©@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào không cho phép ô tô con vượt?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -7584,7 +7577,7 @@
   {
     "id": 314,
     "number": 314,
-    "question": "Biển nào cấm ô tô tải vượt? 2@©@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cấm ô tô tải vượt?",
     "options": [
       "Biển 1.",
       "Biển 1 và 2.",
@@ -7609,7 +7602,7 @@
   {
     "id": 315,
     "number": 315,
-    "question": "Biển nào cắm xe tải vượt?",
+    "question": "Biển nào cấm xe tải vượt?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -7656,7 +7649,7 @@
   {
     "id": 317,
     "number": 317,
-    "question": "Biển nào cấm quay xe? GV",
+    "question": "Biển nào cấm quay xe?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -7681,7 +7674,7 @@
   {
     "id": 318,
     "number": 318,
-    "question": "Biền nào cắm xe rẽ trái? @@ Biển 1 Biển 2",
+    "question": "Biển nào cấm xe rẽ trái?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -7697,7 +7690,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q318.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7705,7 +7698,7 @@
   {
     "id": 319,
     "number": 319,
-    "question": "Khi gặp biển nào xe được rẽ trái? @@ Biển 1 Biển 2",
+    "question": "Khi gặp biển nào xe được rẽ trái?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -7721,7 +7714,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q319.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7729,7 +7722,7 @@
   {
     "id": 320,
     "number": 320,
-    "question": "Biển nào cắm ô tô rẽ trái? ®@ Biển 1 Biển 2",
+    "question": "Biển nào cấm ô tô rẽ trái?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -7753,7 +7746,7 @@
   {
     "id": 321,
     "number": 321,
-    "question": "Biển nào cắm các phương tiện giao thông đường bộ rẽ phải? ®@(@® Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cấm các phương tiện giao thông đường bộ rẽ phải?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
@@ -7778,12 +7771,12 @@
   {
     "id": 322,
     "number": 322,
-    "question": "Biên nào câm các phương tiện giao thông đường bộ rẽ trái? ®@@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cấm các phương tiện giao thông đường bộ rẽ trái?",
     "options": [
       "Biển 1 và 2.",
-      "Ð Biển 1 và 3",
-      "Ð Biển 2 và 3",
-      ") Cả ba biển."
+      "Biển 1 và 3",
+      "Biển 2 và 3",
+      "Cả ba biển."
     ],
     "correctIndex": 0,
     "explanation": "Biển 1: 123b \"Cắm rẽ phải\"; Biển 2: 124c \"Cắm rẽ trái\"; Biển 3: 124e \"Cắm ô tô rẽ trái và quay xe\". Nên biển 3 chỉ cắm xe ô tô, còn biển 1 và biển 2 cắm hoàn toàn bộ phương tiện rẽ trái.",
@@ -7795,7 +7788,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q322.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7803,12 +7796,12 @@
   {
     "id": 323,
     "number": 323,
-    "question": "Biển nào cắm cắm ô tô quay đầu? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cấm cấm ô tô quay đầu?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
       "Biển 2 và 3.",
-      "Ð Không biển nào."
+      "Không biển nào."
     ],
     "correctIndex": 0,
     "explanation": "Biển 1: 124b \"Cắm ô tô quay đâu xe\"; Biển 2: 124e \"Cắm õ tô rẽ trái và quay xe\"; Biển 3: P.103b \"Cắm ô tô rẽ phải\" - Biển này không cắm quay đầu",
@@ -7820,7 +7813,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q323.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7828,13 +7821,12 @@
   {
     "id": 324,
     "number": 324,
-    "question": "Biển nào cắm ô tô rẽ phải và quay đầu xe? @@@® Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào cấm ô tô rẽ phải và quay đầu xe?",
     "options": [
       "Biển 1.",
-      "Ð Biển 2.",
+      "Biển 2.",
       "Biển 3.",
-      "2 Biển 1 và 3.",
-      "tô rẽ trái và quay xe\"; Biển 3: P.124f \"Cắm ôtô rẽ phải và quay xe\""
+      "Biển 1 và 3."
     ],
     "correctIndex": 2,
     "explanation": "Biển 1: 124b \"Cắm ô tô quay đầu xe\"; Biển 2: 124e \"Cắm ô tô rẽ trái và quay xe\"; Biển 3: P.124f \"Cắm ôtô rẽ phải và quay xe\"",
@@ -7846,7 +7838,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q324.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7854,11 +7846,11 @@
   {
     "id": 325,
     "number": 325,
-    "question": "Biển nào cắm xe taxi mà không cắm các phương tiện khác? @@ Biển 1 Biển 2",
+    "question": "Biển nào cấm xe taxi mà không cấm các phương tiện khác?",
     "options": [
       "Biển 1.",
       "Biển 2.",
-      "Đ Không biển nào"
+      "Không biển nào"
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -7870,7 +7862,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q325.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7880,7 +7872,7 @@
     "number": 326,
     "question": "Biển nào cho phép xe rẽ trái?",
     "options": [
-      "2 Biển 1.",
+      "Biển 1.",
       "Biển 2.",
       "Không biển nào."
     ],
@@ -7902,10 +7894,10 @@
   {
     "id": 327,
     "number": 327,
-    "question": "Biển nào xe quay đầu không bị cắm? SjBl Biển 1 Biển 2",
+    "question": "Biển nào xe quay đầu không bị cấm?",
     "options": [
       "Biển 1",
-      "Ð Biển 2.",
+      "Biển 2.",
       "Cả 2 biển"
     ],
     "correctIndex": 2,
@@ -7926,7 +7918,7 @@
   {
     "id": 328,
     "number": 328,
-    "question": "Biển nào xe được phép quay đầu nhưng không được rẽ trái? ®@@) Biển 1 Biển 2",
+    "question": "Biển nào xe được phép quay đầu nhưng không được rẽ trái?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -7942,7 +7934,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q328.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -7950,11 +7942,11 @@
   {
     "id": 329,
     "number": 329,
-    "question": "Biển nào là biển “Cắm đi ngược chiều”? O@©@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào là biển “cấm đi ngược chiều”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
-      "Ð Cả ba biển."
+      "Cả ba biển."
     ],
     "correctIndex": 1,
     "explanation": "Biển 1: P.101 \"Đường cắm\"; Biển 2: P.102 \"Cắm đi ngược chiêu\"; Biển 3: P.301a \"Cắm đỗ xe\". Nên biển 2 là cắm đi ngược chiều.",
@@ -7974,9 +7966,9 @@
   {
     "id": 330,
     "number": 330,
-    "question": "Biển nào dưới đây các phương tiện không được phép đi vào? O@©@®@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào dưới đây các phương tiện không được phép đi vào?",
     "options": [
-      "2 Biển 1.",
+      "Biển 1.",
       "Biển 2.",
       "Biển 1 và 2."
     ],
@@ -8023,7 +8015,7 @@
   {
     "id": 332,
     "number": 332,
-    "question": "Gặp biển nào người lái xe không được đỗ xe vào ngày lẻ? @@®@® Biển 1 Biển 2 Biển 3",
+    "question": "Gặp biển nào người lái xe không được đỗ xe vào ngày lẻ?",
     "options": [
       "Biển 1 và 2.",
       "Biển 2.",
@@ -8040,7 +8032,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q332.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8048,7 +8040,7 @@
   {
     "id": 333,
     "number": 333,
-    "question": "Khi gặp biển nào xe ưu tiên theo luật định vẫn phải dừng lại? O®@Q© Biển 1 Biển 2 Biển 3",
+    "question": "Khi gặp biển nào xe ưu tiên theo luật định vẫn phải dừng lại?",
     "options": [
       "Biển 1.",
       "Biển 2",
@@ -8072,11 +8064,11 @@
   {
     "id": 334,
     "number": 334,
-    "question": "Biển nào cắm tắt cả các loại xe cơ giới và thô sơ đi lại trên đường, trừ xe ưu tiên theo luật định (nếu đường vẫn cho xe chạy được)?",
+    "question": "Biển nào cấm tắt cả các loại xe cơ giới và thô sơ đi lại trên đường, trừ xe ưu tiên theo luật định (nếu đường vẫn cho xe chạy được)?",
     "options": [
       "Biển 1.",
-      ") Biển 2.",
-      "Ð Cả hai biển."
+      "Biển 2.",
+      "Cả hai biển."
     ],
     "correctIndex": 0,
     "explanation": "Biển 1: P.101 \"Đường cắm\" không cắm xe ưu tiên; Biển 2: R.122 \"Dừng lại\" áp dụng với cả xe ưu tiên; Nên Biển 1 là đáp án đúng;",
@@ -8096,10 +8088,10 @@
   {
     "id": 335,
     "number": 335,
-    "question": "Biển nào là biển “Cắm xe chở hàng nguy hiểm”?",
+    "question": "Biển nào là biển “cấm xe chở hàng nguy hiểm”?",
     "options": [
-      "2 Biển 1.",
-      "2 Biển 2.",
+      "Biển 1.",
+      "Biển 2.",
       "Biển 3."
     ],
     "correctIndex": 2,
@@ -8120,7 +8112,7 @@
   {
     "id": 336,
     "number": 336,
-    "question": "Gặp biển nào xe xích lô được phép đi vào? @@ Biển 1 Biển 2 Biển 3",
+    "question": "Gặp biển nào xe xích lô được phép đi vào?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -8137,7 +8129,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q336.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8145,10 +8137,10 @@
   {
     "id": 337,
     "number": 337,
-    "question": "Gặp biên nào xe lam, xe xích lô máy được phép đi vào? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Gặp biên nào xe lam, xe xích lô máy được phép đi vào?",
     "options": [
       "Biển 1.",
-      "Ð Biển 2.",
+      "Biển 2.",
       "Biển 3."
     ],
     "correctIndex": 2,
@@ -8161,7 +8153,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q337.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8171,9 +8163,9 @@
     "number": 338,
     "question": "Biển báo này có ý nghĩa gì?",
     "options": [
-      "Đường cắm súc vật vận tải hàng hóa",
-      "Ð Đường cắm súc vật vận tải hành khách.",
-      "Đường cắm súc vật vận tải hàng hóa hoặc hành khách dù kéo xe hay chở trên lưng đi qua."
+      "Đường cấm súc vật vận tải hàng hóa",
+      "Đường cấm súc vật vận tải hành khách.",
+      "Đường cấm súc vật vận tải hàng hóa hoặc hành khách dù kéo xe hay chở trên lưng đi qua."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -8196,7 +8188,7 @@
     "question": "Biển báo này có ý nghĩa như thế nào?",
     "options": [
       "Tốc độ tối đa cho phép về ban đêm cho các phương tiện là 70 kmih.",
-      "Ð Tốc độ tối thiểu cho phép về ban đêm cho các phương tiện là 70 kmih."
+      "Tốc độ tối thiểu cho phép về ban đêm cho các phương tiện là 70 kmih."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -8216,7 +8208,7 @@
   {
     "id": 340,
     "number": 340,
-    "question": "Khi gặp các biển này xe ưu tiên theo luật định (có tải trọng hay chiều cao toàn bộ vượt quá chí số ghi trên biển) có được phép đi qua hay không? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Khi gặp các biển này xe ưu tiên theo luật định (có tải trọng hay chiều cao toàn bộ vượt quá chí số ghi trên biển) có được phép đi qua hay không?",
     "options": [
       "Được phép.",
       "Không được phép."
@@ -8231,7 +8223,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q340.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8239,11 +8231,11 @@
   {
     "id": 341,
     "number": 341,
-    "question": "Biển nào hạn chế chiều cao của xe và hàng? @@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào hạn chế chiều cao của xe và hàng?",
     "options": [
       "Biển 1",
       "Biển 2",
-      "Đ Biển 3."
+      "Biển 3."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -8255,7 +8247,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q341.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8263,10 +8255,10 @@
   {
     "id": 342,
     "number": 342,
-    "question": "Biển số 2 có ý nghĩa như thế nào? @€@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển số 2 có ý nghĩa như thế nào?",
     "options": [
-      "Cho phép ô tô có tải trọng trục lớn hơn 7 tắn đi qua.",
-      "Cho phép ô tô có tải trọng trên trục xe từ 7 tắn trở xuống đi qua."
+      "Cho phép ô tô có tải trọng trục lớn hơn 7 tấn đi qua.",
+      "Cho phép ô tô có tải trọng trên trục xe từ 7 tấn trở xuống đi qua."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -8286,11 +8278,11 @@
   {
     "id": 343,
     "number": 343,
-    "question": "Biển 3 có ý nghĩa như thế nào? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển 3 có ý nghĩa như thế nào?",
     "options": [
-      "Cắm các loại xe có tải trọng toàn bộ trên 10 tắn đi qua.",
-      "Ð Hạn chế khối lượng hàng hóa chở trên xe.",
-      "Ð Hạn chế tải trọng trên trục xe."
+      "cấm các loại xe có tải trọng toàn bộ trên 10 tấn đi qua.",
+      "Hạn chế khối lượng hàng hóa chở trên xe.",
+      "Hạn chế tải trọng trên trục xe."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -8302,7 +8294,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q343.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8310,7 +8302,7 @@
   {
     "id": 344,
     "number": 344,
-    "question": "Biển nào cắm máy kéo kéo theo rơ moóc? @@ Biển 1 Biển 2",
+    "question": "Biển nào cấm máy kéo kéo theo rơ moóc?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -8326,7 +8318,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q344.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8334,7 +8326,7 @@
   {
     "id": 345,
     "number": 345,
-    "question": "Khi gặp biễn 1, xe ô tô tải có được đi vào không? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Khi gặp biễn 1, xe ô tô tải có được đi vào không?",
     "options": [
       "Được đi vào.",
       "Không được đi vào."
@@ -8349,7 +8341,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q345.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8357,13 +8349,12 @@
   {
     "id": 346,
     "number": 346,
-    "question": "Biển nào không có hiệu lực đối với ô tô tải không kéo moóc? @@@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào không có hiệu lực đối với ô tô tải không kéo moóc?",
     "options": [
       "Biển 1 và 2.",
       "Biển 2 và 3.",
       "Biển 1 và 3.",
-      "Cả ba biển.",
-      "tô tải không kéo rơ moóc; Biển 2: P.109 \"Cắm máy kéo\" không áp dụng với xe"
+      "Cả ba biển."
     ],
     "correctIndex": 0,
     "explanation": "Biển 1: P.108 \"Cắm ô tô kéo moóc” không áp dụng với xe ô tô tải không kéo rơ moóc; Biển 2: P.109 \"Cắm máy kéo\" không áp dụng với xe ô tô tải. Biển 3: P.103a \"Cắm ô tô” thì cắm ô tô tải. Do đó đáp án đúng là biến 1 và 2.",
@@ -8375,7 +8366,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q346.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8383,7 +8374,7 @@
   {
     "id": 347,
     "number": 347,
-    "question": "Biển nào cắm máy kéo?",
+    "question": "Biển nào cấm máy kéo?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
@@ -8457,8 +8448,8 @@
     "question": "Biển này có ý nghĩa gì?",
     "options": [
       "Cảm xe cơ giới (trừ xe ưu tiên theo luật định) đi thẳng",
-      "Cắm xe ô tô và mô tô (trừ xe ưu tien theo luật định) đi về bên trái và bên phải",
-      "Hướng trái và phải không cắm xe cơ giới."
+      "cấm xe ô tô và mô tô (trừ xe ưu tien theo luật định) đi về bên trái và bên phải",
+      "Hướng trái và phải không cấm xe cơ giới."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -8478,11 +8469,11 @@
   {
     "id": 351,
     "number": 351,
-    "question": "Biển phụ đặt dưới biển cắm bóp còi có ý nghĩa gì?",
+    "question": "Biển phụ đặt dưới biển cấm bóp còi có ý nghĩa gì?",
     "options": [
-      "Báo khoảng cách đến nơi cắm bóp còi.",
-      "Chiều dài đoạn đường cắm bóp còi từ nơi đật biển.",
-      "Bảo cắm dùng còi cỏ độ vang xa 500 m."
+      "Báo khoảng cách đến nơi cấm bóp còi.",
+      "Chiều dài đoạn đường cấm bóp còi từ nơi đật biển.",
+      "Bảo cấm dùng còi cỏ độ vang xa 500 m."
     ],
     "correctIndex": 1,
     "explanation": "Biển phụ là biển S.501 \"Phạm vi tác dụng của biển” xác định chiều dài áp dụng biển chính từ nơi đặt biển.",
@@ -8549,11 +8540,11 @@
   {
     "id": 354,
     "number": 354,
-    "question": "lên nào xe mô tô hai bánh không được đi vào? Câu 354:",
+    "question": "Biển nào xe mô tô hai bánh không được đi vào?",
     "options": [
       "Biển 1.",
-      "Biển 2",
-      "Biển 3"
+      "Biển 2.",
+      "Biển 3."
     ],
     "correctIndex": 1,
     "explanation": "Biển chính là P.101 \"Đường cắm\", có biển phụ thì áp dụng. cắm theo biển phụ. Nên Biển 2 áp dụng với xe mô tô là câu trả lời đúng.",
@@ -8573,10 +8564,10 @@
   {
     "id": 355,
     "number": 355,
-    "question": "Ba biển này có hiệu lực như thế nào? sSe8 Biển 1 Biển 2 Biển 3",
+    "question": "Ba biển này có hiệu lực như thế nào?",
     "options": [
-      "Cắm các loại xe ở biển phụ đi vào.",
-      "Cắm các loại xe cơ giới đi vào trừ loại xe ở biển phụ."
+      "cấm các loại xe ở biển phụ đi vào.",
+      "cấm các loại xe cơ giới đi vào trừ loại xe ở biển phụ."
     ],
     "correctIndex": 0,
     "explanation": "Biển chính là P.101 \"Đường cắm\", có biển phụ thì áp dụng cắm theo biển phụ",
@@ -8644,10 +8635,10 @@
   {
     "id": 358,
     "number": 358,
-    "question": "Biển này có ý nghĩa gì? I@®",
+    "question": "Biển này có ý nghĩa gì?",
     "options": [
-      "Cắm dừng xe về hướng bên trái.",
-      "Cắm đỗ xe và cắm dừng xe theo hướng bên phải.",
+      "cấm dừng xe về hướng bên trái.",
+      "cấm đỗ xe và cấm dừng xe theo hướng bên phải.",
       "Được phép đỗ xe và dừng xe theo hướng bên phải."
     ],
     "correctIndex": 1,
@@ -8668,7 +8659,7 @@
   {
     "id": 359,
     "number": 359,
-    "question": "Câu 389: Theo hướng bên phải có được phép đỗ xe, dừng xe không? I@®",
+    "question": "Theo hướng bên phải có được phép đỗ xe, dừng xe không?",
     "options": [
       "Không được phép.",
       "Được phép."
@@ -8714,10 +8705,10 @@
   {
     "id": 361,
     "number": 361,
-    "question": "Xe ô tô chở hàng vượt quá phía trước và sau thùng xe, mỗi phía quá 10% chiều dài toàn bộ thân xe, tổng chiều dài xe (cả hàng) từ trước đến sau nhỏ hơn trị số ghỉ trên biển thì có được phép đi vào không? Ô @@",
+    "question": "Xe ô tô chở hàng vượt quá phía trước và sau thùng xe, mỗi phía quá 10% chiều dài toàn bộ thân xe, tổng chiều dài xe (cả hàng) từ trước đến sau nhỏ hơn trị số ghi trên biển thì có được phép đi vào không?",
     "options": [
       "Không được phép.",
-      "Ð Được phép."
+      "Được phép."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -8729,7 +8720,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q361.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -8739,8 +8730,8 @@
     "number": 362,
     "question": "Biển này có ý nghĩa gì?",
     "options": [
-      "Cắm ô tô buýt.",
-      "Ấ® Cắm ô tô chở khách.",
+      "cấm ô tô buýt.",
+      "cấm ô tô chở khách.",
       "Cảm ô tô con."
     ],
     "correctIndex": 1,
@@ -8788,7 +8779,7 @@
     "question": "Biển nào là biển “Tốc độ tối đa cho phép về ban đêm”?",
     "options": [
       "Biển 1",
-      "Ð Biển 2.",
+      "Biển 2.",
       "Cả 2 biển."
     ],
     "correctIndex": 0,
@@ -8809,7 +8800,7 @@
   {
     "id": 365,
     "number": 365,
-    "question": "Biển báo nào báo hiệu bắt đầu đoạn đường vào phạm vi khu dân cư, các phương tiện tham gia giao thông phải tuân theo các quy định đi đường được áp dụng ở khu đông dân cư? Hhn |.á, Biển 1 Biển 2",
+    "question": "Biển báo nào báo hiệu bắt đầu đoạn đường vào phạm vi khu dân cư, các phương tiện tham gia giao thông phải tuân theo các quy định đi đường được áp dụng ở khu đông dân cư?",
     "options": [
       "Biển 1",
       "Biển 2."
@@ -8832,7 +8823,7 @@
   {
     "id": 366,
     "number": 366,
-    "question": "Biển nào báo hiệu hạn chế tốc độ của phương tiện không vượt quá trị số ghi trên biển? —F <=",
+    "question": "Biển nào báo hiệu hạn chế tốc độ của phương tiện không vượt quá trị số ghi trên biển?",
     "options": [
       "Biển 1.",
       "Biển 2."
@@ -8855,11 +8846,11 @@
   {
     "id": 367,
     "number": 367,
-    "question": "Trong các biển báo dưới đây biển nào báo hiệu “Hết đường cao tốc”? ñ1 ñ",
+    "question": "Trong các biển báo dưới đây biển nào báo hiệu “Hết đường cao tốc”?",
     "options": [
       "Biển 1.",
-      "Biển 2",
-      "Phương án 3"
+      "Biển 2.",
+      "Biển 3."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -8902,11 +8893,11 @@
   {
     "id": 369,
     "number": 369,
-    "question": "Trong các biển báo dưới đây biển nào chỉ dẫn bắt đầu đường cao tốc. Ậ [ Biển 1 Biển 2",
+    "question": "Trong các biển báo dưới đây biển nào chỉ dẫn bắt đầu đường cao tốc?",
     "options": [
-      "Ô Biển 1.",
+      "Biển 1.",
       "Biển 2.",
-      "Cả biển 1 và biển 2,"
+      "Cả biển 1 và biển 2."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -8949,7 +8940,7 @@
   {
     "id": 371,
     "number": 371,
-    "question": "Gặp biển nào người lái xe phải nhường đường cho người đi bộ? A@®@ Biển 1 Biển 2 Biển 3",
+    "question": "Gặp biển nào người lái xe phải nhường đường cho người đi bộ?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -8973,9 +8964,9 @@
   {
     "id": 372,
     "number": 372,
-    "question": "Biển nào chỉ đường dành cho người đi bộ, các loại xe không được đi vào khi gặp biển này? A@$@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào chỉ đường dành cho người đi bộ, các loại xe không được đi vào khi gặp biển này?",
     "options": [
-      "2 Biển 1.",
+      "Biển 1.",
       "Biển 1 và 3",
       "Biển 3.",
       "Cả ba biển."
@@ -8998,7 +8989,7 @@
   {
     "id": 373,
     "number": 373,
-    "question": "Biển nào báo hiệu “Đường dành cho xe thô sơ”? $ Đ/À Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Đường dành cho xe thô sơ”?",
     "options": [
       "Biển 1",
       "Biển 2.",
@@ -9022,7 +9013,7 @@
   {
     "id": 374,
     "number": 374,
-    "question": "Biển nào báo hiệu sắp đến chỗ giao nhau nguy hiểm? AVA Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu sắp đến chỗ giao nhau nguy hiểm?",
     "options": [
       "Biển 1.",
       "Biển 1 và 2.",
@@ -9047,7 +9038,7 @@
   {
     "id": 375,
     "number": 375,
-    "question": "Biển nào báo hiệu “Giao nhau với đường sắt có rào chắn”? AVA Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Giao nhau với đường sắt có rào chắn”?",
     "options": [
       "Biển 1.",
       "Biển 2 và 3.",
@@ -9071,12 +9062,12 @@
   {
     "id": 376,
     "number": 376,
-    "question": "Biển nào báo hiệu “Giao nhau có tín hiệu đèn\"? AVW",
+    "question": "Biển nào báo hiệu “Giao nhau có tín hiệu đèn\"?",
     "options": [
       "Biển 1.",
       "Biển 2.",
       "Biển 3.",
-      "Ô Cả ba biển."
+      "Cả ba biển."
     ],
     "correctIndex": 2,
     "explanation": "Biển 1: W.210 \"Giao nhau với đường sắt có rào chắn\"; Biển 2: W.208 \"Giao nhau với đường ưu tiên\"; Biển 3: W.209 \"Giao nhau có tín hiệu đèn\";",
@@ -9096,7 +9087,7 @@
   {
     "id": 377,
     "number": 377,
-    "question": "Biển nào báo hiệu nguy hiểm giao nhau với đường sắt? A À>< Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu nguy hiểm giao nhau với đường sắt?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
@@ -9121,12 +9112,12 @@
   {
     "id": 378,
     "number": 378,
-    "question": "Biển nào báo hiệu Đường sắt giao nhau với đường bộ không có rào chắn? A`Â>< Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu Đường sắt giao nhau với đường bộ không có rào chắn?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
       "Biển 2 và 3.",
-      "Ô Cả ba biển."
+      "Cả ba biển."
     ],
     "correctIndex": 2,
     "explanation": "Biển 1: W.210 \"Giao nhau với đường sắt có rào chắn\"; Biển 2: W.211a \"Giao nhau với đường sắt không có rào chắn\"; Biển 3: W.242a \"Nơi đường sắt giao vuông góc với đường bộ\" bổ sung cho biến W.211a. Nên cả 2 biển 2 và 3 đều đúng.",
@@ -9149,7 +9140,7 @@
     "question": "Biển nào báo hiệu sắp đến chỗ giao nhau giữa đường bộ và đường sắt?",
     "options": [
       "Biển 1.",
-      "Ô Biển 2.",
+      "Biển 2.",
       "Biển 3",
       "Biển 1 và 3."
     ],
@@ -9171,7 +9162,7 @@
   {
     "id": 380,
     "number": 380,
-    "question": "Biển nào báo hiệu “Cửa chui\"? Ậ Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Cửa chui\"?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9198,7 +9189,7 @@
     "question": "Hai biển này có ý nghĩa gì?",
     "options": [
       "Để chỉ nơi đường sắt giao vuông góc với đường bộ không có rào chắn.",
-      "Ô Để bảo trước sắp đến vị trí giao cắt đường bộ với đường sắt cùng mức, không vuông góc và không có",
+      "Để bảo trước sắp đến vị trí giao cắt đường bộ với đường sắt cùng mức, không vuông góc và không có",
       "Nơi đường sắt giao nhau với đường bộ."
     ],
     "correctIndex": 0,
@@ -9219,7 +9210,7 @@
   {
     "id": 382,
     "number": 382,
-    "question": "Biển nào báo hiệu “Giao nhau với đường không ưu tiên”? ÀêVW Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Giao nhau với đường không ưu tiên”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9268,7 +9259,7 @@
   {
     "id": 384,
     "number": 384,
-    "question": "Biển nào báo hiệu “Hết đoạn đường ưu tiên”? AVe Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Hết đoạn đường ưu tiên”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9317,10 +9308,10 @@
   {
     "id": 386,
     "number": 386,
-    "question": "Biển nào báo hiệu “Giao nhau với đường không ưu tiên\"? AVệ© Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Giao nhau với đường không ưu tiên\"?",
     "options": [
       "Biển 1.",
-      "Đ Biển 2.",
+      "Biển 2.",
       "Biển 3.",
       "Biển 2 và 3."
     ],
@@ -9342,7 +9333,7 @@
   {
     "id": 387,
     "number": 387,
-    "question": "Biển nào báo hiệu “Giao nhau với đường ưu tiên”? A Vệ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Giao nhau với đường ưu tiên”?",
     "options": [
       "Biển 1 và 3.",
       "Biển 2.",
@@ -9366,7 +9357,7 @@
   {
     "id": 388,
     "number": 388,
-    "question": "Biển nào báo hiệu “Đường bị thu hẹp”? UV VÀ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Đường bị thu hẹp”?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
@@ -9391,7 +9382,7 @@
   {
     "id": 389,
     "number": 389,
-    "question": "Khi gặp biển nào, người lái xe phải giảm tốc độ, chú ý xe đi ngược chiều, xe đi ở phía đường. bị hẹp phải nhường đường cho xe đi ngược chiều? AÀ ẨÀ ÂN",
+    "question": "Khi gặp biển nào, người lái xe phải giảm tốc độ, chú ý xe đi ngược chiều, xe đi ở phía đường. bị hẹp phải nhường đường cho xe đi ngược chiều?",
     "options": [
       "Biển 1.",
       "Biển 1 và 3.",
@@ -9416,13 +9407,12 @@
   {
     "id": 390,
     "number": 390,
-    "question": "Biển nào báo hiệu “Giao nhau với đường ưu tiên”? ÀV Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Giao nhau với đường ưu tiên”?",
     "options": [
-      "Ð Biển 1.",
+      "Biển 1.",
       "Biển 2.",
       "Biển 3.",
-      "Cả ba biển.",
-      "W.207a \"Giao nhau với đường không ưu tiên\"; Biển 3: W.208 \"Giao nhau với"
+      "Cả ba biển."
     ],
     "correctIndex": 2,
     "explanation": "Biển 1: W.205a \"Đường giao nhau\" cùng cắp; Biển 2: 'W.207a \"Giao nhau với đường không ưu tiên\"; Biển 3: W.208 \"Giao nhau với đường ưu tiên\";",
@@ -9442,7 +9432,7 @@
   {
     "id": 391,
     "number": 391,
-    "question": "Biển nào báo hiệu “Đường giao nhau” của các tuyến đường cùng cấp? ÀAAV Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Đường giao nhau” của các tuyến đường cùng cấp?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9496,7 +9486,7 @@
     "options": [
       "Biển 1",
       "Biển 2.",
-      "Ð Biển 3."
+      "Biển 3."
     ],
     "correctIndex": 0,
     "explanation": "Biến 1: W.204 \"Đường hai chiều\"; Biến 2: P.132 \"Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp\"; Biển 3: I.406 \"Được ưu tiên qua đường hẹp”.",
@@ -9540,12 +9530,12 @@
   {
     "id": 395,
     "number": 395,
-    "question": "Biển nào chỉ dẫn “Được ưu tiên qua đường hẹp”? ÁA@) Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào chỉ dẫn “Được ưu tiên qua đường hẹp”?",
     "options": [
-      "Ð Biển 1.",
-      "Đ Biển 2",
+      "Biển 1.",
+      "Biển 2",
       "Biển 3.",
-      "Ð Biển 2 và 3,"
+      "Biển 2 và 3."
     ],
     "correctIndex": 2,
     "explanation": "Biển 1: W.204 \"Đường hai chiều\"; Biển 2: P.132 \"Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp\"; Biển 3: I.406 \"Được ưu tiên qua đường hẹp”.",
@@ -9565,11 +9555,11 @@
   {
     "id": 396,
     "number": 396,
-    "question": "Biền nào báo hiệu “Đường đôi”? lá Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Đường đôi”?",
     "options": [
-      "Ð Biển 1.",
+      "Biển 1.",
       "Biển 2.",
-      ") Biển 3."
+      "Biển 3."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -9589,7 +9579,7 @@
   {
     "id": 397,
     "number": 397,
-    "question": "Biển nào báo hiệu “Đường đôi”? ALÀ£",
+    "question": "Biển nào báo hiệu “Đường đôi”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9613,10 +9603,10 @@
   {
     "id": 398,
     "number": 398,
-    "question": "Biển nào báo hiệu “Kết thúc đường đôi\"? ÁN ZA Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Kết thúc đường đôi\"?",
     "options": [
       "Biển 1.",
-      "Ð Biển 2.",
+      "Biển 2.",
       "Biển 3."
     ],
     "correctIndex": 2,
@@ -9637,7 +9627,7 @@
   {
     "id": 399,
     "number": 399,
-    "question": "Biển nào báo hiệu “Giao nhau với đường hai chiều”? AA@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Giao nhau với đường hai chiều”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9661,11 +9651,11 @@
   {
     "id": 400,
     "number": 400,
-    "question": "Biển nào báo hiệu “Đường hai chiều”? VI) Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Đường hai chiều”?",
     "options": [
       "— Biển 1.",
       "Biển 2",
-      "Ð Biển 3."
+      "Biển 3."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -9685,9 +9675,9 @@
   {
     "id": 401,
     "number": 401,
-    "question": "Biển nào báo hiệu “Giao nhau với đường hai chiều”? A2 Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Giao nhau với đường hai chiều”?",
     "options": [
-      ") Biển 1",
+      "Biển 1",
       "Biển 2.",
       "Biển 3."
     ],
@@ -9709,11 +9699,11 @@
   {
     "id": 402,
     "number": 402,
-    "question": "Biển nào báo hiệu \"Chú ý chướng ngại vật\"? À ¿À Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu \"Chú ý chướng ngại vật\"?",
     "options": [
       "Biển 1.",
       "Biển 2 và 3.",
-      "Ð Cả ba biển."
+      "Cả ba biển."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -9737,7 +9727,7 @@
     "options": [
       "Biển 1.",
       "Biển 2.",
-      "Ð Cả hai biển"
+      "Cả hai biển"
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -9757,9 +9747,9 @@
   {
     "id": 404,
     "number": 404,
-    "question": "Biển nào báo hiệu “Đường hằm\"? Ậ Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Đường hằm\"?",
     "options": [
-      "Đ Cả ba biển.",
+      "Cả ba biển.",
       "Biển 2.",
       "Biển 2 và 3."
     ],
@@ -9781,11 +9771,11 @@
   {
     "id": 405,
     "number": 405,
-    "question": "Biển nào dưới đây là biển “Cầu hẹp”? Â @À»Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào dưới đây là biển “Cầu hẹp”?",
     "options": [
-      "Ð Biển 1.",
+      "Biển 1.",
       "Biển 2.",
-      "Ð Biển 3.",
+      "Biển 3.",
       "W.214 \"Cầu xoay - câu cát”."
     ],
     "correctIndex": 1,
@@ -9806,10 +9796,10 @@
   {
     "id": 406,
     "number": 406,
-    "question": "Biển nào dưới đây là biển “Cầu xoay - cầu cất\"? Ậ 4Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào dưới đây là biển “Cầu xoay - cầu cất\"?",
     "options": [
       "Biển 1.",
-      "Đ Biển 2.",
+      "Biển 2.",
       "Biển 3."
     ],
     "correctIndex": 2,
@@ -9830,7 +9820,7 @@
   {
     "id": 407,
     "number": 407,
-    "question": "Biển nào dưới đây là biển “Kè, vực sâu phía trước”? âôâ Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào dưới đây là biển “Kè, vực sâu phía trước”?",
     "options": [
       "Biển 1",
       "› Biển 2.",
@@ -9854,12 +9844,12 @@
   {
     "id": 408,
     "number": 408,
-    "question": "Biền nào sau đây là biền “Kè, vực sâu bên đường phía bên trái”? âôê Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào sau đây là biền “Kè, vực sâu bên đường phía bên trái”?",
     "options": [
-      "Đ Biển 1.",
+      "Biển 1.",
       "Biển 2.",
       "Biển 3.",
-      "Ð Biển 1 và Biển 2."
+      "Biển 1 và Biển 2."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -9879,7 +9869,7 @@
   {
     "id": 409,
     "number": 409,
-    "question": "Biển nào sau đây là biển “Kè, vực sâu bên đường phía bên phải”? ÂÊ Â Điển 4 Biển 2 Điển 2",
+    "question": "Biển nào sau đây là biển “Kè, vực sâu bên đường phía bên phải”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9903,7 +9893,7 @@
   {
     "id": 410,
     "number": 410,
-    "question": "Biển nào sau đây là biển “Đường trơn”? A 2ê Biến 1 Biển 2 Biển 3",
+    "question": "Biển nào sau đây là biển “Đường trơn”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -9928,7 +9918,7 @@
   {
     "id": 411,
     "number": 411,
-    "question": "Biển nào sau đây là biển “Lễ đường nguy hiểm”? ệ 2Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào sau đây là biển “Lề đường nguy hiểm”?",
     "options": [
       "Biển 1.",
       "Biển 2",
@@ -9952,12 +9942,12 @@
   {
     "id": 412,
     "number": 412,
-    "question": "Biển nào sau đây báo trước gần tới đoạn đường đang tiến hành thi công? Â AÀ dà Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào sau đây báo trước gần tới đoạn đường đang tiến hành thi công?",
     "options": [
       "Biển 1",
       "Biển 2.",
       "Biển 3.",
-      "Đ Không biển nào."
+      "Không biển nào."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -9977,7 +9967,7 @@
   {
     "id": 413,
     "number": 413,
-    "question": "Biển nào dưới đây cảnh báo nguy hiểm đoạn đường thường xảy ra tai nạn? CỔ Biển 2 Biển 3",
+    "question": "Biển nào dưới đây cảnh báo nguy hiểm đoạn đường thường xảy ra tai nạn?",
     "options": [
       "Biển 1",
       "Biển 2.",
@@ -10001,7 +9991,7 @@
   {
     "id": 414,
     "number": 414,
-    "question": "Biển nào dưới đây báo hiệu đoạn đường hay xảy ra ùn tắc giao thông? Á @ Biển 1 Biển 2",
+    "question": "Biển nào dưới đây báo hiệu đoạn đường hay xảy ra ùn tắc giao thông?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10026,7 +10016,7 @@
   {
     "id": 415,
     "number": 415,
-    "question": "Gặp biển nào người tham gia giao thông phải đi chậm và thận trọng đề phòng khả năng xuất hiện và di chuyển bắt ngờ của trẻ em trên mặt đường? Â Á Biển 1 Biển 2",
+    "question": "Gặp biển nào người tham gia giao thông phải đi chậm và thận trọng đề phòng khả năng xuất hiện và di chuyển bắt ngờ của trẻ em trên mặt đường?",
     "options": [
       "Biển 1",
       "Biển 2."
@@ -10073,13 +10063,12 @@
   {
     "id": 417,
     "number": 417,
-    "question": "Biển nào báo hiệu gần đến đoạn đường thường có trẻ em đi ngang qua? Â Â Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu gần đến đoạn đường thường có trẻ em đi ngang qua?",
     "options": [
       "Biển 1.",
       "Biển 2",
       "Biển 3.",
-      "Cả 3 biển.",
-      "W.225 \"Trẻ em\"; Biển 3: W.226 \"Đường người đi xe đạp cắt ngang”"
+      "Cả 3 biển."
     ],
     "correctIndex": 1,
     "explanation": "Biển 1: W.224 \"Đường người đi bộ cắt ngang\"; iễn 2: W.225 \"Trẻ em\"; Biển 3: W.226 \"Đường người đi xe đạp cắt ngang”",
@@ -10099,7 +10088,7 @@
   {
     "id": 418,
     "number": 418,
-    "question": "Gặp biển nào dưới đây người tham gia giao thông cẩn phải điều chinh tốc độ xe chạy cho. thích hợp, đề phòng gió thổi mạnh gây lật xe? Â Â Biển 1 Biển 2",
+    "question": "Gặp biển nào dưới đây người tham gia giao thông cẩn phải điều chinh tốc độ xe chạy cho. thích hợp, đề phòng gió thổi mạnh gây lật xe?",
     "options": [
       "Biển 1.",
       "Biển 2",
@@ -10123,7 +10112,7 @@
   {
     "id": 419,
     "number": 419,
-    "question": "Biển nào sau đây là biển “Đốc xuống nguy hiểm”? Á. Â",
+    "question": "Biển nào sau đây là biển “Đốc xuống nguy hiểm”?",
     "options": [
       "Biển 1",
       "Biển 2"
@@ -10146,7 +10135,7 @@
   {
     "id": 420,
     "number": 420,
-    "question": "Biển nào sau đây là biển “Dốc lên nguy hiểm”? Ác Â Biển 1 Biển 2",
+    "question": "Biển nào sau đây là biển “Dốc lên nguy hiểm”?",
     "options": [
       "Biển 1.",
       "Biển 2"
@@ -10171,7 +10160,7 @@
     "number": 421,
     "question": "Biển báo này có ý nghĩa gì?",
     "options": [
-      "Ấ® Chỗ ngoặt nguy hiểm có nguy cơ lật xe bên phải khi đường cong vòng sang trái",
+      "Chỗ ngoặt nguy hiểm có nguy cơ lật xe bên phải khi đường cong vòng sang trái",
       "Chỗ ngoặt nguy hiểm có nguy cơ lật xe bên trái khi đường cong vòng bên phải."
     ],
     "correctIndex": 0,
@@ -10196,7 +10185,7 @@
     "options": [
       "Báo trước đoạn đường có gió ngang.",
       "Báo trước đoạn đường trơn trượt.",
-      "Ấ® Báo trước sắp đến bến phà."
+      "Báo trước sắp đến bến phà."
     ],
     "correctIndex": 2,
     "explanation": "Biển W.217 \"Bến phà\"",
@@ -10216,10 +10205,10 @@
   {
     "id": 423,
     "number": 423,
-    "question": "Biển báo này có ý nghĩa gì? )",
+    "question": "Biển báo này có ý nghĩa gì?",
     "options": [
       "Báo hiệu đường có ổ gà, lồi lõm.",
-      "Đ Báo hiệu đường có gờ giảm tốc phía trước."
+      "Báo hiệu đường có gờ giảm tốc phía trước."
     ],
     "correctIndex": 0,
     "explanation": "Biển W.221a \"Đường ổ gà, sông trâu\"",
@@ -10239,7 +10228,7 @@
   {
     "id": 424,
     "number": 424,
-    "question": "Biển báo này có ý nghĩa gì? Ì>",
+    "question": "Biển báo này có ý nghĩa gì?",
     "options": [
       "Báo hiệu đường có ổ gà, lồi lõm.",
       "Báo hiệu đường có gờ giảm tốc phía trước."
@@ -10266,7 +10255,7 @@
     "options": [
       "Để báo trước gắn tới đoạn đường có hiện tượng đắt đá từ trên ta luy dương sạt lở bắt ngờ gây nguy",
       "Đổ bảo trước nơi có kết cầu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi băng",
-      "Ấ Để cảnh báo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ"
+      "Để cảnh báo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ"
     ],
     "correctIndex": 2,
     "explanation": "Biển W.228d \"Nền đường yếu”",
@@ -10357,7 +10346,7 @@
   {
     "id": 429,
     "number": 429,
-    "question": "Biển báo này có ý nghĩa gì? ^",
+    "question": "Biển báo này có ý nghĩa gì?",
     "options": [
       "Báo hiệu khu vực nguy hiểm thường xuyên có sét đánh.",
       "Báo hiệu khu vực có đường dây điện cắt ngang phía trên tuyến đường."
@@ -10499,7 +10488,7 @@
     "number": 435,
     "question": "Biển này có ý nghĩa gì?",
     "options": [
-      "Ô Chỉ hướng đi phải theo.",
+      "Chỉ hướng đi phải theo.",
       "Biển báo hiệu cho người lái xe biết số lượng làn đường trên mật đường và hướng đi trên mỗi làn",
       "Chỉ hướng đường phải theo."
     ],
@@ -10521,7 +10510,7 @@
   {
     "id": 436,
     "number": 436,
-    "question": "Biển nào (đặt trước ngã ba, ngã tư) cho phép xe được rẽ sang hướng khác? LÁT, Biển 1 Biển 2",
+    "question": "Biển nào (đặt trước ngã ba, ngã tư) cho phép xe được rẽ sang hướng khác?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10545,7 +10534,7 @@
   {
     "id": 437,
     "number": 437,
-    "question": "Biển nào báo hiệu “Hướng đi thẳng phải theo”? Í",
+    "question": "Biển nào báo hiệu “Hướng đi thẳng phải theo”?",
     "options": [
       "Biển 1.",
       "Biển 2."
@@ -10592,7 +10581,7 @@
   {
     "id": 439,
     "number": 439,
-    "question": "Trong các biển dưới đây biển nào là biển “Hết tốc độ tối đa cho phép”? œ@{@@ Biển 1 Biển 2 Biển 3",
+    "question": "Trong các biển dưới đây biển nào là biển “Hết tốc độ tối đa cho phép”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10609,7 +10598,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q439.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -10617,7 +10606,7 @@
   {
     "id": 440,
     "number": 440,
-    "question": "Hiệu lực của biển “Tốc độ tối đa cho phép” hết tác dụng khi gặp biển nào dưới đây? œ@ằ@@ Biển 1 Biển 2 Biển 3",
+    "question": "Hiệu lực của biển “Tốc độ tối đa cho phép” hết tác dụng khi gặp biển nào dưới đây?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10634,7 +10623,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q440.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -10642,7 +10631,7 @@
   {
     "id": 441,
     "number": 441,
-    "question": "Trong các biển dưới đây biển nào là biển “Hết tốc độ tối thiểu\"? œ@ằ@@ Biển 1 Biển 2 Biển 3",
+    "question": "Trong các biển dưới đây biển nào là biển “Hết tốc độ tối thiểu\"?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10659,7 +10648,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q441.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -10667,7 +10656,7 @@
   {
     "id": 442,
     "number": 442,
-    "question": "Biển nào dưới đây báo hiệu hết cắm vượt? @@ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào dưới đây báo hiệu hết cấm vượt?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10684,7 +10673,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q442.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -10692,12 +10681,12 @@
   {
     "id": 443,
     "number": 443,
-    "question": "Trong các biển dưới đây biển nào là biển “Hết mọi lệnh cấm”? œ@ằ@@ Biển 1 Biển 2 Biển 3",
+    "question": "Trong các biển dưới đây biển nào là biển “Hết mọi lệnh cấm”?",
     "options": [
       "Biển 1.",
       "Biển 2.",
       "Biển 3.",
-      "Ô Cả ba biển"
+      "Cả ba biển"
     ],
     "correctIndex": 1,
     "explanation": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135 \"Hết tắt cả các lệnh cám\"; Biển 307: R.307 \"hết hạn chế tốc độ tối thiểu\".",
@@ -10709,7 +10698,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": true
+      "needsReview": false
     },
     "sourceQuestionImage": "assets/source-questions/q443.webp",
     "group": "Biển báo & vạch kẻ đường"
@@ -10816,7 +10805,7 @@
   {
     "id": 448,
     "number": 448,
-    "question": "Biển nào chỉ dẫn tên đường trên các tuyến đường đối ngoại? 70NE",
+    "question": "Biển nào chỉ dẫn tên đường trên các tuyến đường đối ngoại?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10841,9 +10830,9 @@
   {
     "id": 449,
     "number": 449,
-    "question": "Biển 1 có ý nghĩa gì? 70NE 70N",
+    "question": "Biển 1 có ý nghĩa gì?",
     "options": [
-      "Biển chỉ dẫn hết cắm đỗ xe theo giờ trong khu vực.",
+      "Biển chỉ dẫn hết cấm đỗ xe theo giờ trong khu vực.",
       "Biển chỉ dẫn hết hiệu lực khu vực đỗ xe trên các tuyến đường đối ngoại.",
       "Biển chỉ dẫn khu vực đỗ xe trên các tuyến đường đối ngoại."
     ],
@@ -10865,12 +10854,12 @@
   {
     "id": 450,
     "number": 450,
-    "question": "Biển 3 có ý nghĩa gì? 70NE 70N| 70NE",
+    "question": "Biển 3 có ý nghĩa gì?",
     "options": [
-      "Biển chỉ dẫn khu vực cắm đỗ xe trên các tuyến đường đối ngoại",
+      "Biển chỉ dẫn khu vực cấm đỗ xe trên các tuyến đường đối ngoại",
       "Biển chỉ dẫn khu vực đỗ xe trên các tuyến đường đối ngoại.",
       "Biển hạn chế tốc độ tối đa trong khu vực.",
-      "Biển chỉ dẫn hết hiệu lực khu vực cắm đỗ xe theo giờ trên các tuyến đường đối ngoại."
+      "Biển chỉ dẫn hết hiệu lực khu vực cấm đỗ xe theo giờ trên các tuyến đường đối ngoại."
     ],
     "correctIndex": 2,
     "explanation": "Biển 1: R.E,9a \"Cắm đỗ xe trong khu vực\"; Biển 2: Biển R.E,10c \"hết khu vực đỗ xe\"; Biển 3: Biển R.E,9d \"Hạn ché tốc độ tối đa trong khu vực\".",
@@ -10914,7 +10903,7 @@
   {
     "id": 452,
     "number": 452,
-    "question": "Biền nào báo hiệu “Rẽ ra đường có làn đường dành cho ô tô khách\"?",
+    "question": "Biển nào báo hiệu “Rẽ ra đường có làn đường dành cho ô tô khách\"?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -10942,7 +10931,7 @@
     "options": [
       "Biển 1 và 2.",
       "Cả ba biển.",
-      "Ô Không biển nào."
+      "Không biển nào."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -10962,11 +10951,11 @@
   {
     "id": 454,
     "number": 454,
-    "question": "Biển nào chỉ dẫn cho người đi bộ sử dụng cầu vượt qua đường? tai _— =4",
+    "question": "Biển nào chỉ dẫn cho người đi bộ sử dụng cầu vượt qua đường?",
     "options": [
       "Biển 1.",
       "Biển 2.",
-      "Ô Cả hai biển.",
+      "Cả hai biển.",
       "Không biển nào."
     ],
     "correctIndex": 0,
@@ -10992,7 +10981,7 @@
       "Biển 1.",
       "Biển 2.",
       "Cả hai biển.",
-      "Ô Không biển nào."
+      "Không biển nào."
     ],
     "correctIndex": 1,
     "explanation": "Biển 1: I.424b \"Câu vượt qua đường cho người đi bộ\"; Biển 2: 1.424d \"Hằm chui qua đường cho người đi bộ\" nên đáp án đúng là biển 2.",
@@ -11012,7 +11001,7 @@
   {
     "id": 456,
     "number": 456,
-    "question": "Câu 46: Biển nào báo hiệu nơi đỗ xe cho người tàn tật l1 @ Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu nơi đỗ xe cho người tàn tật?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -11036,10 +11025,10 @@
   {
     "id": 457,
     "number": 457,
-    "question": "Gặp biển báo này, người lái xe phải đỗ xe như thế nào? 2",
+    "question": "Gặp biển báo này, người lái xe phải đỗ xe như thế nào?",
     "options": [
       "Đỗ xe hoàn toàn trên hè phố.",
-      "Ô Đỗ xe hoàn toàn dưới lòng đường.",
+      "Đỗ xe hoàn toàn dưới lòng đường.",
       "Đỗ 1⁄ thân xe trở lên trên hè phổ."
     ],
     "correctIndex": 2,
@@ -11084,7 +11073,7 @@
   {
     "id": 459,
     "number": 459,
-    "question": "Câu 49: Gặp biển báo dưới đây, người lái xe có bắt buộc phải chạy vòng theo đảo an toàn theo hướng mũi tên khi muốn chuyển hướng hay không?",
+    "question": "Gặp biển báo dưới đây, người lái xe có bắt buộc phải chạy vòng theo đảo an toàn theo hướng mũi tên khi muốn chuyển hướng hay không?",
     "options": [
       "Bắt buộc.",
       "Không bắt buộc."
@@ -11180,7 +11169,7 @@
   {
     "id": 463,
     "number": 463,
-    "question": "Biển nào báo hiệu “Tuyến đường cầu vượt cắt qua”? )Q À Biển 1 Biển 2 Biển 3",
+    "question": "Biển nào báo hiệu “Tuyến đường cầu vượt cắt qua”?",
     "options": [
       "Biển 1 và 2.",
       "Biển 1 và 3.",
@@ -11209,7 +11198,7 @@
       "Chỉ dẫn khoảng cách đến làn đường cứu nạn (làn thoát xe khẩn cắp).",
       "Báo hiệu đường cụt phía trước.",
       "Báo hiệu nút giao gần nhất phía trước",
-      "Ô Bảo hiệu trạm dừng nghỉ phía trước."
+      "Bảo hiệu trạm dừng nghỉ phía trước."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -11252,7 +11241,7 @@
   {
     "id": 466,
     "number": 466,
-    "question": "Tại đoạn đường có cắm biển dưới đây, xe tải và xe khách có được phép đi vào không?",
+    "question": "Tại đoạn đường có cấm biển dưới đây, xe tải và xe khách có được phép đi vào không?",
     "options": [
       "có.",
       "Không."
@@ -11275,9 +11264,9 @@
   {
     "id": 467,
     "number": 467,
-    "question": "Tại đoạn đường có cắm biển dưới đây, xe tải và xe khách có được phép đi vào không?",
+    "question": "Tại đoạn đường có cấm biển dưới đây, xe tải và xe khách có được phép đi vào không?",
     "options": [
-      "SG,",
+      "SG.",
       "Không."
     ],
     "correctIndex": 1,
@@ -11321,10 +11310,10 @@
   {
     "id": 469,
     "number": 469,
-    "question": "Biển này có ý nghĩa gì? ` HÀ NHẬP LÀN MERGE LANE 250 m",
+    "question": "Biển này có ý nghĩa gì?",
     "options": [
       "Chỉ dẫn sắp đến vị trí nhập làn xe.",
-      "Ấ Chỉ dẫn vị trí nhập làn xe cách 250 m,",
+      "Chỉ dẫn vị trí nhập làn xe cách 250 m.",
       "Chỉ dẫn vị trí nhập làn cách trạm thu phí 250 m."
     ],
     "correctIndex": 1,
@@ -11348,7 +11337,7 @@
     "question": "Biển này có ý nghĩa gì?",
     "options": [
       "Bắt đầu đường cao tốc.",
-      "Ô Chỉ dẫn địa giới đường cao tốc, chiều dài đường cao tốc.",
+      "Chỉ dẫn địa giới đường cao tốc, chiều dài đường cao tốc.",
       "Tên và ký hiệu đường cao tốc, tốc độ tối đa và tối thiểu khi di chuyển trên cao tốc.",
       "Cả ý 1 và ý 3."
     ],
@@ -11397,7 +11386,7 @@
     "question": "Biển này có ý nghĩa gì?",
     "options": [
       "Chỉ dẫn đến trạm kiểm tra tải trọng xe.",
-      "Ô Chỉ dẫn hướng rẽ vào nơi đặt trạm kiểm tra tải trọng xe.",
+      "Chỉ dẫn hướng rẽ vào nơi đặt trạm kiểm tra tải trọng xe.",
       "Chỉ dẫn khoảng cách đến trạm kiểm tra tải trọng xe cách 750 m"
     ],
     "correctIndex": 2,
@@ -11422,7 +11411,7 @@
     "options": [
       "Biển 1",
       "Biển 2.",
-      "2 Biển 3."
+      "Biển 3."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -11495,7 +11484,7 @@
       "Biển 1 và 2.",
       "Biển 1 và 3.",
       "Biển 2.",
-      "Ð Biển 3."
+      "Biển 3."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -11592,9 +11581,9 @@
     "number": 480,
     "question": "Vạch kẻ đường nào dưới đây là vạch phân chia hai chiều xe chạy (vạch tim đường)?",
     "options": [
-      "Phương án 1",
-      "Phương án 2",
-      "Phương án 3",
+      "Vạch 1.",
+      "Vạch 2.",
+      "Vạch 3.",
       "Vạch 1 và 3."
     ],
     "correctIndex": 3,
@@ -11615,10 +11604,10 @@
   {
     "id": 481,
     "number": 481,
-    "question": "Các vạch dưới đây có tác dụng gì? - - Š _ ï—| Vạch3 Vạch2 Vạch3",
+    "question": "Các vạch dưới đây có tác dụng gì?",
     "options": [
       "Phân chia hai chiều xe chạy ngược chiều nhau",
-      "Ô Phân chia các làn xe chạy cùng chiều nhau."
+      "Phân chia các làn xe chạy cùng chiều nhau."
     ],
     "correctIndex": 0,
     "explanation": null,
@@ -11641,7 +11630,7 @@
     "question": "Các vạch dưới đây có tác dụng gì?",
     "options": [
       "Phân chia hai chiều xe chạy ngược chiều nhau.",
-      "Â Phân chia các làn xe chạy cùng chiều nhau."
+      "Phân chia các làn xe chạy cùng chiều nhau."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -11688,7 +11677,7 @@
     "number": 484,
     "question": "Vạch dưới đây có tác dụng gì?",
     "options": [
-      "Ô Để xác định làn đường.",
+      "Để xác định làn đường.",
       "Báo hiệu người lái xe chỉ được phép đi thẳng.",
       "Dùng để xác định khoảng cách giữa các phương tiện trên đường."
     ],
@@ -11710,7 +11699,7 @@
   {
     "id": 485,
     "number": 485,
-    "question": "Vạch dưới đây có ý nghĩa gì? ==.. <= Š=.. “7",
+    "question": "Vạch dưới đây có ý nghĩa gì?",
     "options": [
       "Báo cho người điều khiển không được dừng phương tiện trong phạm vi phần mặt đường có bố trí vạch",
       "Báo hiệu sắp đến chỗ có bố trí vạch đi bộ qua đường.",
@@ -11734,7 +11723,7 @@
   {
     "id": 486,
     "number": 486,
-    "question": "Vạch dưới đây có ý nghĩa gì? 0.1020 20",
+    "question": "Vạch dưới đây có ý nghĩa gì?",
     "options": [
       "Vị trí dừng xe của các phương tiện vận tải hành khách công công.",
       "Báo cho người điều khiển được dừng phương tiện trong phạm vi phần mặt đường có bố trí vạch để",
@@ -11762,7 +11751,7 @@
     "options": [
       "Xe tải, xe khách, xe con, mô tô.",
       "Xe tải, mô tô, xe khách, xe con.",
-      "Ô Xe khách, xe tải, xe con, mô tô.",
+      "Xe khách, xe tải, xe con, mô tô.",
       "Mô tô, xe khách, xe tải, xe con."
     ],
     "correctIndex": 1,
@@ -11786,9 +11775,9 @@
     "question": "Theo hướng mũi tên, thứ tự các xe đi như thế nào là đúng?",
     "options": [
       "Xe công an, xe con, xe tải, xe khách.",
-      "Ô Xe công an, xe khách, xe con, xe tải.",
-      "Ô Xe công an, xe tải, xe khách, xe con.",
-      "Ô Xe con, xe công an, xe tải, xe khách."
+      "Xe công an, xe khách, xe con, xe tải.",
+      "Xe công an, xe tải, xe khách, xe con.",
+      "Xe con, xe công an, xe tải, xe khách."
     ],
     "correctIndex": 0,
     "explanation": "Thứ tự ưu tiên: Xe ưu tiên - Đường ưu tiên - Đường củng cắp theo thứ tự bên phải trống - rẽ phải - đi thẳng - rẽ trái. 1. Xe công an: Xe ưu tiên. 2. Xe con: Đường ưu tiên 3. Xe tải: Đường không ưu tiên, đi thẳng. 4. Xe khách: Đường không ưu tiên, rẽ trái.",
@@ -11884,7 +11873,7 @@
     "number": 492,
     "question": "Trường hợp này xe nào được quyền đi trước?",
     "options": [
-      "Ô Mô tô.",
+      "Mô tô.",
       "Xe con."
     ],
     "correctIndex": 1,
@@ -11905,7 +11894,7 @@
   {
     "id": 493,
     "number": 493,
-    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?.",
+    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
     "options": [
       "Xe con (A), xe cứu thương, xe con (B).",
       "Xe cứu thương, xe con (B), xe con (A).",
@@ -11934,7 +11923,7 @@
     "options": [
       "Xe cứu thương, xe cứu hỏa, xe con.",
       "Xe cứu hỏa, xe cứu thương, xe con.",
-      "Ô Xe cứu thương, xe con, xe cứu hỏa."
+      "Xe cứu thương, xe con, xe cứu hỏa."
     ],
     "correctIndex": 1,
     "explanation": "Thứ tự xe ưu tiên: Xe cứu hoả (mức độ thương vong lớn hơn); Xe công an; Xe cứu thương.",
@@ -11981,7 +11970,7 @@
     "options": [
       "Xe khách.",
       "Xe tải.",
-      "Ô Xe con."
+      "Xe con."
     ],
     "correctIndex": 0,
     "explanation": "Thứ tự ưu tiên: Xe ưu tiên - Đường ưu tiên - Đường cùng cắp theo thứ tự bên phải trống - rẽ phải - đi thẳng - rẽ trái. 1. Xe con: Đường ưu tiên; 2. Xe tải: Đường không ưu tiên, rẽ phải 3. Xe khách: Đường không ưu tiên, rẽ trái (Đáp án đúng).",
@@ -12050,7 +12039,7 @@
     "question": "Theo tín hiệu đèn, xe nào được phép đi?",
     "options": [
       "Xe con và xe khách.",
-      "Ô Mô tô."
+      "Mô tô."
     ],
     "correctIndex": 0,
     "explanation": "Xe con và xe khách đang ở làn đường có tín hiệu đèn xanh nên được phép đi.",
@@ -12073,8 +12062,8 @@
     "question": "Theo tín hiệu đèn, xe nào được quyền đi là đúng quy tắc giao thông?",
     "options": [
       "Xe khách, mô tô.",
-      ".® Xe con, xe tải.",
-      "Ô Xe tải, mô tô."
+      "Xe con, xe tải.",
+      "Xe tải, mô tô."
     ],
     "correctIndex": 1,
     "explanation": "Xe con và xe tải đang ở trên làn đường có tín hiệu đèn xanh. nên được phép đi.",
@@ -12117,7 +12106,7 @@
   {
     "id": 502,
     "number": 502,
-    "question": "Theo tín hiệu đèn, xe tải đi theo hướng nào là đúng quy tắc giao thông? bàn",
+    "question": "Theo tín hiệu đèn, xe tải đi theo hướng nào là đúng quy tắc giao thông?",
     "options": [
       "Hướng 2, 3, 4.",
       "Chỉ hướng 1.",
@@ -12166,13 +12155,12 @@
   {
     "id": 504,
     "number": 504,
-    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?.",
+    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
     "options": [
       "Xe khách, xe tải, mô tô, xe con.",
       "Xe con, xe khách, xe tải, mô tô.",
-      "Â® Mô tô, xe tải, xe khách, xe con.",
-      "Mô tô, xe tải, xe con, xe khách.",
-      "thì ưu tiên xe bên phải, đã vào vòng xuyến ưu tiên từ bên trái tới. Toàn bộ các"
+      "Mô tô, xe tải, xe khách, xe con.",
+      "Mô tô, xe tải, xe con, xe khách."
     ],
     "correctIndex": 2,
     "explanation": "Giao nhau cùng cắp có vòng xuyến: Chưa vào vòng xuyến thì ưu tiên xe bên phải, đã vào vòng xuyến ưu tiên từ bên trái tới. Toàn bộ các xe chưa vào phòng xuyến nên ưu tiên xe bên phải. Thứ tự sẽ là Mô tô, xe tải, xe khách, xe con.",
@@ -12194,7 +12182,7 @@
     "number": 505,
     "question": "Trong trường hợp này xe nào đỗ vi phạm quy tắc giao thông?",
     "options": [
-      "Phương án 1",
+      "Xe tải.",
       "Xe con và mô tô.",
       "Cả ba xe.",
       "Xe con và xe tải."
@@ -12293,9 +12281,9 @@
     "question": "Xe nào đỗ vi phạm quy tắc giao thông?",
     "options": [
       "Chỉ mô tô.",
-      "Ô Chỉ xe tải.",
+      "Chỉ xe tải.",
       "Cả ba xe.",
-      "Ô Chỉ mô tô và xe tải"
+      "Chỉ mô tô và xe tải"
     ],
     "correctIndex": 2,
     "explanation": "Xe tải đậu trái đường; Xe con và mô tô đậu xe đè vạch nên. cả 3 xe vi phạm.",
@@ -12317,7 +12305,7 @@
     "number": 510,
     "question": "Xe tải kéo mô tô ba bánh như hình này có đúng quy tắc giao thông không?",
     "options": [
-      "Ô Đúng.",
+      "Đúng.",
       "Không đúng."
     ],
     "correctIndex": 1,
@@ -12363,9 +12351,9 @@
     "number": 512,
     "question": "Theo hướng mũi tên, những hướng nào ô tô không được phép đi?",
     "options": [
-      "Ô Hướng 1 và 2.",
+      "Hướng 1 và 2.",
       "Hướng 3.",
-      "Ô Hướng 1 và 4.",
+      "Hướng 1 và 4.",
       "Hướng 2 và 3."
     ],
     "correctIndex": 1,
@@ -12389,8 +12377,8 @@
     "question": "Xe nào vượt đúng quy tắc giao thông?",
     "options": [
       "Cả 2 xe đều đúng.",
-      "Ô Xe con.",
-      "Ô Xe khách."
+      "Xe con.",
+      "Xe khách."
     ],
     "correctIndex": 0,
     "explanation": "Biển số P.126 \"Cắm ô tô tải vượt\" nên không áp dụng với xe con và xe khách.",
@@ -12437,7 +12425,7 @@
     "question": "Xe kéo nhau như hình này có vi phạm quy tắc giao thông không?",
     "options": [
       "Không.",
-      "Â® Vi phạm."
+      "Vi phạm."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -12460,7 +12448,7 @@
     "question": "Xe kéo nhau như hình này có vi phạm quy tắc giao thông không?",
     "options": [
       "Xe khách.",
-      "Ô Xe tải."
+      "Xe tải."
     ],
     "correctIndex": 0,
     "explanation": "Xe kéo rơ moóc, xe kéo sơ mi rơ moóc đã kéo rơ moóc thì không được kéo thêm xe khác nên trường hợp này là vi phạm.",
@@ -12482,7 +12470,7 @@
     "number": 517,
     "question": "Xe nào được quyền đi trước trong trường hợp này?",
     "options": [
-      "Ô Xe con.",
+      "Xe con.",
       "Xe mô tô.",
       "rẽ phải được quyền đi trước. Xe con re trái phải nhường đường."
     ],
@@ -12552,12 +12540,12 @@
   {
     "id": 520,
     "number": 520,
-    "question": "Câu 820: Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?.",
+    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
     "options": [
       "Xe con A, mô tô, xe con B, xe đạp.",
-      "Ô Xe con B, xe đạp, mô tô, xe con A.",
+      "Xe con B, xe đạp, mô tô, xe con A.",
       "Xe con A, xe con B, mô tô + xe đạp.",
-      "Ấ Mô tô + xe đạp, xe con A, xe con B."
+      "Mô tô + xe đạp, xe con A, xe con B."
     ],
     "correctIndex": 3,
     "explanation": "Thứ tự ưu tiên đường cùng cắp: Xe ưu tiên - Đường ưu tiên ~ Bên phải trống - rẽ phải - đi thẳng - rẽ trái. 1. Mô tô và xe đạp: Bên phải trống; 2. Xe con (A): Đi thẳng; 3. Xe con (B): Rẽ trái.",
@@ -12604,7 +12592,7 @@
     "number": 522,
     "question": "Những hướng nào xe tải được phép đi?",
     "options": [
-      "Ô Cả ba hướng.",
+      "Cả ba hướng.",
       "Hướng 2 và 3."
     ],
     "correctIndex": 1,
@@ -12627,10 +12615,10 @@
     "number": 523,
     "question": "Những hướng nào ô tô tải được phép đi?",
     "options": [
-      "Ô Chỉ hướng 1.",
+      "Chỉ hướng 1.",
       "Hướng 1 và 4.",
       "Hướng 1 và 5.",
-      "Ô Hướng 1, 4 và 5."
+      "Hướng 1, 4 và 5."
     ],
     "correctIndex": 2,
     "explanation": "Hướng 2, 3, 4bị cắm do có biển cắm xe ô tô đi vào. Hướng 1 và 5 xe tải đi được bình thường.",
@@ -12654,7 +12642,7 @@
     "options": [
       "Cả bổn hướng.",
       "Trừ hướng 2.",
-      "Ô Hướng 2, 3 và 4.",
+      "Hướng 2, 3 và 4.",
       "Trừ hướng 4."
     ],
     "correctIndex": 1,
@@ -12678,7 +12666,7 @@
     "question": "Xe nào được quyền đi trước trong trường hợp này?",
     "options": [
       "Mô tô.",
-      "Ô Xe con."
+      "Xe con."
     ],
     "correctIndex": 0,
     "explanation": "Thứ tự ưu tiên: Xe ưu tiên - Đường ưu tiên - Bên phải trồng ~ Rẽ phải - Đi thẳng - Rẽ trái. Xe mô tô rẽ trái từ đường ưu tiên (theo biển nào và biển phụ) nên được quyền đi trước.",
@@ -12698,7 +12686,7 @@
   {
     "id": 526,
     "number": 526,
-    "question": "Ô tô con đi theo chiều mũi tên có vi phạm quy tắc giao thông không?",
+    "question": "tô con đi theo chiều mũi tên có vi phạm quy tắc giao thông không?",
     "options": [
       "Không vi phạm.",
       "Vi phạm."
@@ -12723,9 +12711,9 @@
     "number": 527,
     "question": "Xe nào vi phạm quy tắc giao thông?",
     "options": [
-      "Ô Xe khách.",
+      "Xe khách.",
       "Mô 0ô.",
-      "Ấ® Xe con.",
+      "Xe con.",
       "Xe con và mô tô."
     ],
     "correctIndex": 2,
@@ -12748,7 +12736,7 @@
     "number": 528,
     "question": "Các xe đi như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Ô Các xe ở phia tay phải và tay trái của người điều khiển được phép đi thẳng.",
+      "Các xe ở phia tay phải và tay trái của người điều khiển được phép đi thẳng.",
       "Cho phép các xe ở mọi hướng được rẽ phải.",
       "Tắt cả các xe phải dừng lại trước ngã tư, trừ những xe đã ở trong ngã tư được phép tiếp tục đi."
     ],
@@ -12772,10 +12760,10 @@
     "number": 529,
     "question": "Theo hướng mũi tên, xe nào được phép đi?",
     "options": [
-      "Ô Mô tô, xe con.",
-      "Ô Xe con, xe tải.",
+      "Mô tô, xe con.",
+      "Xe con, xe tải.",
       "Mô tô, xe tải.",
-      "Ô Cả ba xe."
+      "Cả ba xe."
     ],
     "correctIndex": 2,
     "explanation": "Giang ngang tay: Trái phải đi; Trước sau dừng. Xe mô tô và xe tải được phép đi là đáp án đúng.",
@@ -12795,7 +12783,7 @@
   {
     "id": 530,
     "number": 530,
-    "question": "du 990, AE CƠN VƯỢT AE tết HH HƠI TIỢTP (lầy CƠ AI RHỢUg E",
+    "question": "Xe con vượt xe tải như trường hợp này có đúng không?",
     "options": [
       "Đúng.",
       "Không đúng."
@@ -12846,7 +12834,7 @@
     "options": [
       "Xe chữa cháy.",
       "Xe tải.",
-      "Ô Cả hai xe."
+      "Cả hai xe."
     ],
     "correctIndex": 1,
     "explanation": "Biển cắm xe ngược chiều không có tác dụng với xe chữa cháy (xe ưu tiên) nên không vi phạm. Trước mặt xe tải có biển cắm rẽ trái và quay đầu nên vì phạm là đáp án đúng.",
@@ -12868,7 +12856,7 @@
     "number": 533,
     "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Ô Xe khách, xe tải, xe con.",
+      "Xe khách, xe tải, xe con.",
       "Xe con và xe tải, xe khách.",
       "Xe tải, xe khách, xe con."
     ],
@@ -12890,10 +12878,10 @@
   {
     "id": 534,
     "number": 534,
-    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?.",
+    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Ấ Xe khách và xe tải, xe con.",
-      "Ô Xe tải, xe khách, xe con.",
+      "Xe khách và xe tải, xe con.",
+      "Xe tải, xe khách, xe con.",
       "Xe con, xe khách, xe tải."
     ],
     "correctIndex": 0,
@@ -12916,7 +12904,7 @@
     "number": 535,
     "question": "Những hướng nào ô tô tải được phép đi?",
     "options": [
-      "Ô Cả bốn hướng.",
+      "Cả bốn hướng.",
       "Chỉ hướng 1 và 2.",
       "Trừ hướng 4."
     ],
@@ -12941,9 +12929,9 @@
     "question": "Theo hướng mũi tên, thứ tự các xe đi như thế nào là đúng?",
     "options": [
       "Xe công an, xe con, xe tải, xe khách.",
-      "Ô Xe con, xe khách và xe công an, xe tải.",
-      "Ô Xe công an, xe con, xe khách, xe tải.",
-      "Ô Xe con, xe tải, xe khách, xe công an."
+      "Xe con, xe khách và xe công an, xe tải.",
+      "Xe công an, xe con, xe khách, xe tải.",
+      "Xe con, xe tải, xe khách, xe công an."
     ],
     "correctIndex": 0,
     "explanation": "Thứ tự ưu tiên: Xe ưu tiên - Đường ưu tiên - Bên phải trống ~ Rẽ phải - Đi thẳng - Rẽ trái, 1. Xe công an: Xe ưu tiên. 2. Xe con: đường ưu tiên, bên phải trồng. 3. Xe tải: Đường ưu tiên, bên phải vướng xe con nếu đi trước; 4. Xe khách: Đường không ưu tiên.",
@@ -12965,9 +12953,9 @@
     "number": 537,
     "question": "Những hướng nào ô tô tải được phép đi?",
     "options": [
-      "Ô Cả bổn hướng.",
-      "Ô Hướng 1, 2 và 3.",
-      "Ô Hướng 1 và 4.",
+      "Cả bổn hướng.",
+      "Hướng 1, 2 và 3.",
+      "Hướng 1 và 4.",
       "Hướng 1, 3 và 4."
     ],
     "correctIndex": 3,
@@ -12990,7 +12978,7 @@
     "number": 538,
     "question": "Trong hình dưới đây, xe nào chắp hành đúng quy tắc giao thông?",
     "options": [
-      "Ô Chỉ xe khách, mô tô.",
+      "Chỉ xe khách, mô tô.",
       "Tắt cả các loại xe trên.",
       "Không xe nào chắp hành đúng quy tắc giao thông."
     ],
@@ -13041,7 +13029,7 @@
     "options": [
       "Xe công an, xe quân sự, xe con + mô tô.",
       "Xe quân sự, xe công an, xe con + mô tô.",
-      "Ô Xe mô tô + xe con, xe quân sự, xe công an."
+      "Xe mô tô + xe con, xe quân sự, xe công an."
     ],
     "correctIndex": 1,
     "explanation": "Thứ tự ưu tiên: Xe ưu tiên - Đường ưu tiên - Bên phải trống ~ Rẽ phải - Đi thẳng - Rẽ trái, 1. Xe quân sự: Xe ưu tiên củng cắp xe công an nhưng đi thẳng; 2. Xe công an: Xe ưu tiên; rẽ trái; 3. Xe con và xe mô tô: Cùng đi thẳng.",
@@ -13109,7 +13097,7 @@
     "number": 543,
     "question": "Trong hình dưới, những xe nào vi phạm quy tắc giao thông?",
     "options": [
-      "Xe con (E), mô tô (C),",
+      "Xe con (E), mô tô (C).",
       "Xe tải (A), mô tô (D).",
       "Xe khách (B), mô tô (C).",
       "Xe khách (B), mô tô (D)."
@@ -13279,7 +13267,7 @@
     "options": [
       "Quay đầu theo hướng A.",
       "Quay đầu theo hướng B.",
-      "Cắm quay đầu."
+      "cấm quay đầu."
     ],
     "correctIndex": 0,
     "explanation": "Trước mặt người lái xe có Biển số P.123a \"Cắm rẽ trái\" không cắm quay đầu. Tuy nhiên, hướng B quay đầu đè vạch liền nên vi phạm. Do đó, chỉ có hướng A quay đầu xe là câu trả lời đúng.",
@@ -13301,9 +13289,9 @@
     "number": 551,
     "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Đ Xe con và xe tải, xe của bạn.",
+      "Xe con và xe tải, xe của bạn.",
       "Xe của bạn, xe tải, xe con.",
-      "Ấ Xe của bạn và xe con, xe tải.",
+      "Xe của bạn và xe con, xe tải.",
       "Xe của bạn, xe tải + xe con."
     ],
     "correctIndex": 2,
@@ -13328,7 +13316,7 @@
     "options": [
       "Tăng tốc cho xe chạy vượt qua.",
       "Bật tín hiệu báo hiệu bằng đèn hoặc còi, khi đủ điều kiện an toàn, tăng tốc cho xe chạy vượt qua.",
-      ") Đánh lái sang làn bên trái và tăng tốc cho xe chạy vượt qua."
+      "Đánh lái sang làn bên trái và tăng tốc cho xe chạy vượt qua."
     ],
     "correctIndex": 1,
     "explanation": null,
@@ -13348,10 +13336,10 @@
   {
     "id": 553,
     "number": 553,
-    "question": "Theo tín hiệu đèn, xe nào phải dừng lại là đúng quy tắc giao thông?.",
+    "question": "Theo tín hiệu đèn, xe nào phải dừng lại là đúng quy tắc giao thông?",
     "options": [
-      "Ô Xe khách, mô tô.",
-      "Ô Xe tải, mô tô.",
+      "Xe khách, mô tô.",
+      "Xe tải, mô tô.",
       "Xe con, xe tải."
     ],
     "correctIndex": 2,
@@ -13470,7 +13458,7 @@
     "question": "Bạn được dừng xe ở vị trí nào trong tình huống này?",
     "options": [
       "Được phép dừng ở vị trí A.",
-      "Ô Được phép dừng ở vị trí B.",
+      "Được phép dừng ở vị trí B.",
       "Được phép dừng ở vị trí A và B.",
       "Không được dừng."
     ],
@@ -13494,7 +13482,7 @@
     "number": 559,
     "question": "Theo tín hiệu đèn của xe cơ giới, xe nào vi phạm quy tắc giao thông?",
     "options": [
-      "Xe mô tô,",
+      "Xe mô tô.",
       "Xe ô tô con",
       "Không xe nào vi phạm.",
       "Cả hai xe."
@@ -13519,9 +13507,9 @@
     "number": 560,
     "question": "Các xe đi theo hướng mũi tên, xe nào vi phạm quy tắc giao thông?",
     "options": [
-      "Ô Xe con.",
+      "Xe con.",
       "Xe tải.",
-      "Ô Xe con, xe tải."
+      "Xe con, xe tải."
     ],
     "correctIndex": 1,
     "explanation": "Xe con trong cả hai phía đều đang ở đúng làn đường và đi theo hướng mà đèn xanh đang bật nên đúng quy tắc. Xe tải trong cả hai phía đều ở sai làn đường so với hướng rễ nên vi phạm quy tắc giao thông.",
@@ -13544,7 +13532,7 @@
     "question": "Các xe đi theo hướng mũi tên, xe nào vi phạm quy tắc giao thông?",
     "options": [
       "Xe tải, xe con.",
-      "Ô Xe khách, xe con.",
+      "Xe khách, xe con.",
       "Xe khách, xe tải."
     ],
     "correctIndex": 2,
@@ -13569,7 +13557,7 @@
     "options": [
       "Xe con, xe tải, xe khách.",
       "Xe tải, xe khách, xe mô tô.",
-      "Ô Xe khách, xe mô tô, xe con.",
+      "Xe khách, xe mô tô, xe con.",
       "Cả bốn xe."
     ],
     "correctIndex": 1,
@@ -13592,9 +13580,9 @@
     "number": 563,
     "question": "Các xe đi theo hướng mũi tên, xe nào vi phạm quy tắc giao thông?",
     "options": [
-      "Ấ Xe khách, xe tải.",
-      "Ô Xe khách, xe con.",
-      "Ô Xe con, xe tải",
+      "Xe khách, xe tải.",
+      "Xe khách, xe con.",
+      "Xe con, xe tải",
       "Xe khách, xe tải, xe con."
     ],
     "correctIndex": 0,
@@ -13615,11 +13603,11 @@
   {
     "id": 564,
     "number": 564,
-    "question": "Trong tình huống dưới đây, đẻ tránh xe phía trước bị hỏng đột xuất trên đường, người lái xe",
+    "question": "Trong tình huống dưới đây, để tránh xe phía trước bị hỏng đột xuất trên đường, người lái xe phải làm gì?",
     "options": [
       "Đánh lái sang trái cho xe vượt qua.",
-      "Quan sát phía trước, phía sau, khi đủ điều kiện an toàn, bật tín hiệu bằng đèn hoặc còi rồi cho xe chạy",
-      "Ô Cám vượt."
+      "Quan sát phía trước, phía sau, khi đủ điều kiện an toàn, bật tín hiệu bằng đèn hoặc còi rồi cho xe chạy vượt qua.",
+      "Cấm vượt."
     ],
     "correctIndex": 1,
     "explanation": "Chú ý quan sát, bật tín hiệu đèn, còi rồi mới được vượt nên Đáp án 2 trong trường hợp này mô tả chính xác.",
@@ -13641,10 +13629,10 @@
     "number": 565,
     "question": "Các xe đi theo hướng mũi tên, xe nào chấp hành đúng quy tắc giao thông?",
     "options": [
-      "Ô Xe tải, mô tô.",
+      "Xe tải, mô tô.",
       "Xe khách, mô tô.",
       "Xe tải, xe con.",
-      "Ô Nô tô, xe con."
+      "Nô tô, xe con."
     ],
     "correctIndex": 1,
     "explanation": "Xe con và xe tải: Vi phạm tín hiệu đèn; Xe khách và xe mô tô: Đúng làn đường và đúng tín hiệu đèn.",
@@ -13717,7 +13705,7 @@
     "options": [
       "Xe của bạn, mô tô, xe con.",
       "Xe con, xe của bạn, mô tô.",
-      "Ð Mô tô, xe con, xe của bạn."
+      "Mô tô, xe con, xe của bạn."
     ],
     "correctIndex": 1,
     "explanation": "Thứ tự ưu tiên: Xe ưu tiên - Đường ưu tiên - Đường cùng cắp: Bên phải trống rẽ phải, đi thẳng, rẽ trái. 1. Xe con: Rẽ phải; 2. Xe của bạn: Đi thẳng; 3. Mô tô: Rẽ trái.",
@@ -13740,8 +13728,8 @@
     "question": "Xe nào phải dừng lại trong trường hợp này?",
     "options": [
       "Xe con",
-      "Đ Xe của bạn.",
-      "Ð Cả hai xe."
+      "Xe của bạn.",
+      "Cả hai xe."
     ],
     "correctIndex": 0,
     "explanation": "Xe con dùng lại vì phía trước là tín heiu65 đèn đỏ. Xe của bạn được đi vì rẽ phải trước đèn đỏ nên không vi phạm.",
@@ -13763,11 +13751,10 @@
     "number": 570,
     "question": "Xe của bạn được đi theo hướng nào trong trường hợp này?",
     "options": [
-      "Ấ Đi thẳng hoặc rẽ trái.",
-      "bi thẳng hoặc rẽ phải.",
+      "Đi thẳng hoặc rẽ trái.",
+      "Đi thẳng hoặc rẽ phải.",
       "Rẽ trái.",
-      "Bi thẳng, rẽ phải hoặc rẽ trái.",
-      "rẽ trái thôi. Nếu bạn chọn rẽ phải là bị đèn tín hiệu lừa rồi đó."
+      "Đi thẳng, rẽ phải hoặc rẽ trái."
     ],
     "correctIndex": 0,
     "explanation": "Làn đường mà xe của bạn đang đi chỉ được đi thẳng hoặc rẽ trái thôi. Nếu bạn chọn rẽ phải là bị đèn tín hiệu lừa rồi đó.",
@@ -13789,8 +13776,8 @@
     "number": 571,
     "question": "Xe của bạn được đi theo hướng nào trong trường hợp này?",
     "options": [
-      "Ð Chuyển sang làn đường bên phải và rẽ phải.",
-      "Đ Dừng lại trước vạch dừng và rẽ phải khi đèn xanh.",
+      "Chuyển sang làn đường bên phải và rẽ phải.",
+      "Dừng lại trước vạch dừng và rẽ phải khi đèn xanh.",
       "Dừng lại trước vạch dừng và đi thẳng hoặc rẽ trái khi đèn xanh."
     ],
     "correctIndex": 2,
@@ -13885,9 +13872,9 @@
     "number": 575,
     "question": "Xe nào phải nhường đường trong trường hợp này?",
     "options": [
-      "Ð Xe con.",
+      "Xe con.",
       "Xe tải",
-      "Ð Xe của bạn."
+      "Xe của bạn."
     ],
     "correctIndex": 1,
     "explanation": "Biển W.207c \"Giao nhau với đường không ưu tiên\" cho biết xe tải đi từ đường không ưu tiên nên phải nhường đường",
@@ -13955,9 +13942,9 @@
     "number": 578,
     "question": "Phía trước có một xe đang lùi vào nơi đỗ, xe con phía trước đang chuyển sang làn đường bên trái, bạn xử lý như thế nào trong trường hợp này?",
     "options": [
-      "Ð Nếu phía sau không có xe xin vượt, chuyển sang làn đường bên trái.",
+      "Nếu phía sau không có xe xin vượt, chuyển sang làn đường bên trái.",
       "Nếu phía sau có xe xin vượt, thì giảm tốc độ, ở lại làn đường, dừng lại khi cẳn thiết.",
-      "Đ Tăng tốc độ trên làn đường của mình và vượt xe con.",
+      "Tăng tốc độ trên làn đường của mình và vượt xe con.",
       "Ýtvàý2"
     ],
     "correctIndex": 3,
@@ -14006,7 +13993,7 @@
     "options": [
       "Phanh xe giảm tốc độ và đi sát lề đường bên phải.",
       "Bắm còi, nháy đèn báo hiệu, giữ nguyên tốc độ và đi tiếp.",
-      ") Phanh xe giảm tốc độ và đi sát lề đường bên trái."
+      "Phanh xe giảm tốc độ và đi sát lề đường bên trái."
     ],
     "correctIndex": 0,
     "explanation": "Vì xe màu xanh đang trên làn đường của bạn, để đảm bảo an toàn, bạn cần phanh xe giảm tốc độ và đi sát lề đường bên phải.",
@@ -14028,8 +14015,8 @@
     "number": 581,
     "question": "Xe tải phía trước có tín hiệu xin chuyển làn đường, bạn xử lý như thế nào trong trường hợp này?",
     "options": [
-      "Ð Bật tín hiệu xin chuyển làn đường sang trái để vượt xe tải.",
-      "Â Phanh xe giảm tốc độ chờ xe tải phía trước chuyển làn đường.",
+      "Bật tín hiệu xin chuyển làn đường sang trái để vượt xe tải.",
+      "Phanh xe giảm tốc độ chờ xe tải phía trước chuyển làn đường.",
       "Bắm còi báo hiệu và vượt qua xe tải trên làn đường của mình."
     ],
     "correctIndex": 1,
@@ -14052,7 +14039,7 @@
     "number": 582,
     "question": "Bạn xử lý như thế nào trong trường hợp này?",
     "options": [
-      "Ð Tăng tốc độ và đi thẳng qua ngã tư.",
+      "Tăng tốc độ và đi thẳng qua ngã tư.",
       "Dừng xe trước vạch dừng.",
       "Giảm tốc độ và đi thẳng qua ngã tư."
     ],
@@ -14102,7 +14089,7 @@
     "options": [
       "Xe của bạn, xe tải, xe con.",
       "Xe con, xe tải, xe của bạn.",
-      "Đ Xe tải, xe của bạn, xe con.",
+      "Xe tải, xe của bạn, xe con.",
       "Xe của bạn, xe con, xe tải."
     ],
     "correctIndex": 3,
@@ -14149,7 +14136,7 @@
     "question": "Xe nào phải nhường đường trong trường hợp này?",
     "options": [
       "Xe con.",
-      "Ấ Xe của bạn."
+      "Xe của bạn."
     ],
     "correctIndex": 1,
     "explanation": "Trước mặt xe của bạn có Biển số P.132 \"Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp\" nên phải nhường đường.",
@@ -14169,7 +14156,7 @@
   {
     "id": 587,
     "number": 587,
-    "question": "Bạn xử lý như thế nào trong trường hợp này? + ll|l|",
+    "question": "Bạn xử lý như thế nào trong trường hợp này?",
     "options": [
       "Tăng tốc độ, đi qua vạch người đi bộ sang đường, để người đi bộ sang đường sau.",
       "Giảm tốc độ, đi qua vạch người đi bộ sang đường, để người đi bộ sang đường sau.",
@@ -14220,7 +14207,7 @@
     "options": [
       "Xe con, xe tải, xe của bạn.",
       "Xe tải, xe con, xe của bạn.",
-      "Ð Xe tải, xe của bạn, xe con."
+      "Xe tải, xe của bạn, xe con."
     ],
     "correctIndex": 1,
     "explanation": "Thứ tự ưu tiên: Xe ưu tiên - Đường ưu tiên - Bên phải trống - Rẽ phải - Đi thẳng - Rẽ trải. 1. Xe tải: Bên phải trống; 2. Xe con: Đi thẳng; 3. Xe của bạn: Rẽ trái.",
@@ -14311,9 +14298,9 @@
   {
     "id": 593,
     "number": 593,
-    "question": "Các xe đi theo thứ tự nào là đúng quy tắc giao thông đường bộ? = ¬",
+    "question": "Các xe đi theo thứ tự nào là đúng quy tắc giao thông đường bộ?",
     "options": [
-      "Đ Xe tải, xe đạp, xe của bạn.",
+      "Xe tải, xe đạp, xe của bạn.",
       "Xe của bạn, xe đạp, xe tải.",
       "Xe của bạn, xe tải, xe đạp."
     ],
@@ -14387,7 +14374,7 @@
     "options": [
       "Quan sát nếu thấy không có tàu thì tăng tốc cho xe vượt qua đường sắt.",
       "Dừng lại trước rào chắn một khoảng cách an toàn.",
-      "Đ Ra tín hiệu, yêu cầu người gác chắn tàu kéo chậm Barie để xe bạn qua."
+      "Ra tín hiệu, yêu cầu người gác chắn tàu kéo chậm Barie để xe bạn qua."
     ],
     "correctIndex": 1,
     "explanation": "Bắt buộc phải dừng xe.",

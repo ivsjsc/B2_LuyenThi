@@ -1,11 +1,12 @@
-const CACHE_NAME = 'b2-v103';
+const CACHE_NAME = 'b2-v104';
 const STATIC_SHELL = [
   './',
   'index.html',
-  'styles.css?v=5',
-  'app.js?v=5',
+  'styles.css?v=7',
+  'app.js?v=7',
   'styles.css',
   'app.js',
+  'assets/tw-utils.css?v=7',
   'manifest.webmanifest',
   'data/questions.json',
   'data/manifest.json',

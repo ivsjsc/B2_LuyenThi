@@ -226,6 +226,9 @@ function toggleBookmark(id) {
 // ----------------------------------------------------
 // EXAM MODE: 35 questions random with persistent snapshot
 // ----------------------------------------------------
+const EXAM_TOTAL = 35;
+const EXAM_PASS_SCORE = 32; // Chuẩn sát hạch lý thuyết B2: đạt từ 32/35 câu
+
 function startNewExam() {
   // Fisher-Yates shuffle
   const allIds = S.questions.map(q => q.id);
@@ -234,7 +237,7 @@ function startNewExam() {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-  const examIds = shuffled.slice(0, 35);
+  const examIds = shuffled.slice(0, EXAM_TOTAL);
 
   P.exam = {
     questions: examIds,
@@ -305,6 +308,39 @@ function executeConfirmAction() {
   }
 }
 
+/**
+ * Điểm liệt: nếu thí sinh sai (hoặc bỏ trống) BẤT KỲ câu nào có isCritical = true
+ * thì bài thi bị kết luận KHÔNG ĐẠT, bất kể tổng điểm.
+ * Hàm thuần (pure) để có thể kiểm thử độc lập với giao diện.
+ */
+function evaluateExamResult(exam, getQ) {
+  const ids = (exam && Array.isArray(exam.questions)) ? exam.questions : [];
+  const answers = (exam && exam.answers) || {};
+  let score = 0;
+  const criticalWrong = [];
+
+  for (const id of ids) {
+    const q = getQ(id);
+    if (!q) continue;
+    const chosen = answers[id];
+    const isCorrect = (chosen !== undefined && chosen === q.correctIndex);
+    if (isCorrect) {
+      score++;
+    } else if (q.isCritical === true) {
+      criticalWrong.push(q.number || id);
+    }
+  }
+
+  const meetsScore = score >= EXAM_PASS_SCORE;
+  return {
+    score,
+    total: ids.length,
+    criticalWrong,
+    hasCriticalWrong: criticalWrong.length > 0,
+    isPass: meetsScore && criticalWrong.length === 0
+  };
+}
+
 function submitExam() {
   if (!P.exam) return;
   const total = P.exam.questions.length;
@@ -323,6 +359,9 @@ function submitExam() {
 
     P.exam.submitted = true;
     P.exam.score = correctCount;
+    // Lưu vết các câu điểm liệt làm sai để màn hình kết quả hiển thị nhất quán
+    // (kể cả với dữ liệu cũ chưa có cờ isCritical -> mảng rỗng).
+    P.exam.criticalWrong = evaluateExamResult(P.exam, getQuestionById).criticalWrong;
     saveState();
     render();
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -345,6 +384,17 @@ function submitExam() {
 // UI RENDERING MODULES
 // ----------------------------------------------------
 
+// Icon set dùng chung cho header & navigation (stroke kế thừa currentColor,
+// kích thước khóa cứng 20x20 => không biến dạng, không rớt chữ).
+const ICONS = {
+  db: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13"/><path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8"/></svg>',
+  home: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.6V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.6"/><path d="M9.5 21v-6h5v6"/></svg>',
+  book: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10.6 5.1 8.6 4.4 6 4.4c-1 0-1.9.1-2.7.3-.5.1-.8.5-.8 1v12.5c0 .6.5 1 1.1.9.8-.2 1.8-.3 2.9-.3 2.2 0 4.2.6 5.5 1.8Z"/><path d="M12 6.5C13.4 5.1 15.4 4.4 18 4.4c1 0 1.9.1 2.7.3.5.1.8.5.8 1v12.5c0 .6-.5 1-1.1.9-.8-.2-1.8-.3-2.9-.3-2.2 0-4.2.6-5.5 1.8Z"/></svg>',
+  clock: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12l3.2 2"/></svg>',
+  list: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><path d="M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>'
+};
+
 function renderTopBar() {
   return `
     <header class="topbar">
@@ -359,12 +409,12 @@ function renderTopBar() {
           </div>
         </div>
         <div class="top-actions">
-          <span class="badge" title="Bộ đề chuẩn hóa">600 câu chuẩn</span>
-          <button class="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium text-slate-700 bg-white border border-slate-200 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition-colors shadow-xs" onclick="openDataModal()" title="Quản lý tiến độ">
-            <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2 1.5 3 3.5 3h9c2 0 3.5-1 3.5-3V7M4 7c0-2 1.5-3 3.5-3h9c2 0 3.5 1 3.5 3M4 7h16m-16 5h16" />
-            </svg>
-            <span>Dữ liệu</span>
+          <span class="icon-pill" title="Bộ 600 câu đã chuẩn hóa" aria-label="Bộ 600 câu chuẩn hóa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-3.2-6.6"/><path d="M21.5 5 18 8.4l-2.2-2.2"/></svg>
+            <span>600</span>
+          </span>
+          <button class="icon-btn" onclick="openDataModal()" title="Quản lý &amp; đồng bộ dữ liệu" aria-label="Quản lý và đồng bộ dữ liệu tiến độ">
+            ${ICONS.db}
           </button>
         </div>
       </div>
@@ -373,25 +423,22 @@ function renderTopBar() {
 }
 
 function renderNavBar() {
+  const items = [
+    { key: 'home', label: 'Tổng quan', icon: ICONS.home, active: S.view === 'home', action: "setView('home')", aria: 'Tổng quan' },
+    { key: 'practice', label: 'Luyện tập', icon: ICONS.book, active: S.view === 'practice' && S.mode === 'all', action: "startPractice('all')", aria: 'Luyện tập 600 câu' },
+    { key: 'exam', label: 'Đề thi', icon: ICONS.clock, active: S.view === 'exam', action: 'openExamTab()', aria: 'Đề thi thử 35 câu' },
+    { key: 'review', label: '600 câu', icon: ICONS.list, active: S.view === 'review', action: "setView('review')", aria: 'Danh mục 600 câu' }
+  ];
+
+  const btns = items.map(it => `
+      <button class="bnav-item${it.active ? ' active' : ''}" onclick="${it.action}" aria-label="${it.aria}" aria-current="${it.active ? 'page' : 'false'}">
+        <span class="bnav-ic">${it.icon}</span>
+        <span class="bnav-label">${it.label}</span>
+      </button>`).join('');
+
   return `
-    <nav class="fixed bottom-4 inset-x-0 z-50 flex justify-center px-4 pointer-events-none pb-[env(safe-area-inset-bottom,0px)]" aria-label="Điều hướng chính">
-      <div class="pointer-events-auto flex items-center gap-1 p-1 bg-white/90 backdrop-blur-md border border-slate-200/80 rounded-2xl shadow-lg shadow-slate-200/50">
-        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'home' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="setView('home')" aria-label="Trang chủ">
-          <span class="text-sm leading-none">🏠</span>
-          <span>Tổng quan</span>
-        </button>
-        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'practice' && S.mode === 'all' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="startPractice('all')" aria-label="Luyện tập">
-          <span class="text-sm leading-none">📖</span>
-          <span>Luyện tập</span>
-        </button>
-        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'exam' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="openExamTab()" aria-label="Đề luyện 35 câu">
-          <span class="text-sm leading-none">⏱️</span>
-          <span>Đề luyện 35</span>
-        </button>
-        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'review' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="setView('review')" aria-label="Danh sách 600 câu">
-          <span class="text-sm leading-none">📑</span>
-          <span>600 câu</span>
-        </button>
+    <nav class="bnav" aria-label="Điều hướng chính">
+      <div class="bnav-inner">${btns}
       </div>
     </nav>
   `;
@@ -582,12 +629,14 @@ function renderPracticeView() {
   let feedbackHtml = '';
   if (S.answered) {
     const isOk = (S.selected === q.correctIndex);
+    const isCritWrong = !isOk && q.isCritical === true;
     feedbackHtml = `
       <div class="feedback-box ${isOk ? 'ok' : 'bad'}">
         <div class="feedback-title">
-          <span>${isOk ? '✓ Bạn đã chọn chính xác!' : '✗ Chưa chính xác!'}</span>
+          <span>${isOk ? '✓ Bạn đã chọn chính xác!' : (isCritWrong ? '✗ Sai câu điểm liệt!' : '✗ Chưa chính xác!')}</span>
           <span>Đáp án đúng là phương án ${LETTERS[q.correctIndex]}.</span>
         </div>
+        ${isCritWrong ? '<div class="crit-warn">⚠️ Đây là câu điểm liệt — trong bài thi sát hạch, sai câu này sẽ bị kết luận KHÔNG ĐẠT bất kể tổng điểm.</div>' : ''}
         ${q.explanation ? `<div class="feedback-explanation"><strong>Giải thích:</strong> ${escapeHtml(q.explanation)}</div>` : ''}
       </div>
     `;
@@ -616,6 +665,7 @@ function renderPracticeView() {
       <div class="q-header">
         <div class="q-title-group">
           <span class="q-num">Câu ${q.number}</span>
+          ${q.isCritical === true ? '<span class="crit-tag" title="Câu hỏi điểm liệt">Điểm liệt</span>' : ''}
           <span class="q-meta">${escapeHtml(q.group)}</span>
           <span class="q-meta source-badge">Trang: ${q.source ? q.source.page : 1}</span>
         </div>
@@ -666,7 +716,7 @@ function renderExamView() {
           Tạo ngẫu nhiên một đề gồm 35 câu hỏi từ bộ dữ liệu 600 câu. Dữ liệu đề thi và câu trả lời được lưu an toàn trên máy, không bị mất khi tải lại trang.
         </p>
         <div class="exam-banner" style="text-align: left; margin: 0 auto 24px; max-width: 520px;">
-          ℹ️ <strong>Cấu trúc đề luyện:</strong> 35 câu ngẫu nhiên không trùng lặp. Tiêu chuẩn tham khảo đạt: từ 32/35 câu trở lên.
+          ℹ️ <strong>Cấu trúc đề luyện:</strong> 35 câu ngẫu nhiên không trùng lặp. Tiêu chuẩn tham khảo đạt: từ ${EXAM_PASS_SCORE}/${EXAM_TOTAL} câu trở lên <strong>và không sai câu điểm liệt nào</strong>.
         </div>
         <button class="btn btn-primary" onclick="startNewExam()" style="padding: 12px 24px; font-size: 15px;">
           Bắt đầu làm đề 35 câu
@@ -679,7 +729,12 @@ function renderExamView() {
   if (P.exam.submitted) {
     const total = P.exam.questions.length;
     const score = P.exam.score;
-    const isPass = (score >= 32); // Reference B2 standard (32/35)
+    // Quy tắc điểm liệt: tính lại trực tiếp từ dữ liệu để không phụ thuộc bản ghi cũ.
+    const result = evaluateExamResult(P.exam, getQuestionById);
+    const criticalWrong = result.criticalWrong;
+    const hasCriticalWrong = result.hasCriticalWrong;
+    const meetsScore = score >= EXAM_PASS_SCORE;
+    const isPass = result.isPass;
 
     if (!S.examReviewMode) {
       return `
@@ -687,8 +742,19 @@ function renderExamView() {
           <div class="result-badge">${isPass ? '🎉' : '⚠️'}</div>
           <div class="result-score">${score} / ${total}</div>
           <div class="result-verdict ${isPass ? 'pass' : 'fail'}">
-            ${isPass ? 'ĐẠT KẾT QUẢ THAM KHẢO (≥ 32/35)' : 'CHƯA ĐẠT KẾT QUẢ THAM KHẢO (< 32/35)'}
+            ${isPass
+              ? `ĐẠT KẾT QUẢ THAM KHẢO (≥ ${EXAM_PASS_SCORE}/${EXAM_TOTAL})`
+              : (meetsScore && hasCriticalWrong)
+                ? `KHÔNG ĐẠT (Sai câu điểm liệt)`
+                : `CHƯA ĐẠT KẾT QUẢ THAM KHẢO (< ${EXAM_PASS_SCORE}/${EXAM_TOTAL})`}
           </div>
+
+          ${(meetsScore && hasCriticalWrong) ? `
+          <div class="critical-alert">
+            <strong>⚠️ Sai câu điểm liệt:</strong> Bạn làm sai ${criticalWrong.length} câu thuộc 60 câu điểm liệt
+            (Câu ${criticalWrong.slice(0, 8).join(', ')}${criticalWrong.length > 8 ? '…' : ''}).
+            Theo quy tắc sát hạch, chỉ cần sai 1 câu điểm liệt thì bài thi bị kết luận <strong>KHÔNG ĐẠT</strong> dù đủ điểm.
+          </div>` : ''}
           
           <div class="stats-grid" style="max-width: 500px; margin: 20px auto;">
             <div class="stat-box" style="background:#ffffff; border:1px solid var(--line); color:var(--text);">
@@ -699,10 +765,14 @@ function renderExamView() {
               <b style="color:var(--bad); font-size: 24px;">${total - score}</b>
               <span style="color: var(--text-muted);">Câu sai / chưa làm</span>
             </div>
+            <div class="stat-box" style="background:#ffffff; border:1px solid var(--line); color:var(--text);">
+              <b style="color:${hasCriticalWrong ? 'var(--bad)' : 'var(--accent)'}; font-size: 24px;">${criticalWrong.length}</b>
+              <span style="color: var(--text-muted);">Câu điểm liệt sai</span>
+            </div>
           </div>
 
           <div class="exam-banner" style="text-align: left; margin: 20px auto; max-width: 500px;">
-            ℹ️ Kết quả đánh giá theo tiêu chuẩn sát hạch lái xe B2 (đạt từ 32/35 câu). Hãy xem lại chi tiết bài làm để củng cố các câu chưa chính xác.
+            ℹ️ Kết quả đánh giá theo tiêu chuẩn sát hạch lái xe B2: đạt từ ${EXAM_PASS_SCORE}/${EXAM_TOTAL} câu và không sai câu điểm liệt nào. Hãy xem lại chi tiết bài làm để củng cố các câu chưa chính xác.
           </div>
 
           <div style="display: flex; justify-content: center; gap: 12px; margin-top: 24px; flex-wrap: wrap;">
@@ -728,17 +798,20 @@ function renderExamView() {
   const paletteChipsHtml = P.exam.questions.map((id, i) => {
     const isChosen = (P.exam.answers[id] !== undefined);
     const isCurr = (i === S.examIdx);
+    const isCrit = (getQuestionById(id) || {}).isCritical === true;
     let cls = 'palette-chip';
     if (isChosen) cls += ' answered';
     if (isCurr) cls += ' current';
+    if (isCrit) cls += ' critical';
     if (P.exam.submitted) {
       const questionItem = getQuestionById(id);
       const isCorrect = (P.exam.answers[id] === questionItem.correctIndex);
       cls += isCorrect ? ' done' : ' bad';
     }
     return `
-      <div class="${cls}" onclick="selectExamQuestion(${i})" role="button" tabindex="0">
+      <div class="${cls}" onclick="selectExamQuestion(${i})" role="button" tabindex="0"${isCrit ? ' title="Câu điểm liệt"' : ''}>
         ${i + 1}
+        ${isCrit ? '<span class="chip-crit-dot" aria-hidden="true"></span>' : ''}
       </div>
     `;
   }).join('');
@@ -833,14 +906,15 @@ function renderExamView() {
   }
 
   return `
-    <div class="flex items-center justify-between gap-3 p-3 bg-white border border-slate-200/80 rounded-2xl shadow-xs mb-4">
-      <div class="flex items-center gap-1.5">
+    <div class="exam-subhead flex items-center justify-between gap-3 p-3 bg-white border border-slate-200/80 rounded-2xl mb-4">
+      <div class="flex items-center gap-1.5 flex-shrink-0">
         <button class="w-9 h-9 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-colors disabled:opacity-35" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">
           ←
         </button>
         <button class="flex items-center gap-1.5 px-3 py-1.5 bg-slate-100 hover:bg-slate-200/80 rounded-full text-xs font-bold text-slate-800 transition-colors" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách câu hỏi" aria-label="Mở danh sách câu hỏi trong đề">
-          <span class="text-emerald-700">Câu ${S.examIdx + 1}/${totalExamCount}</span>
-          <span class="text-slate-400 font-normal text-[11px]">(#${q.number})</span>
+          <span class="text-emerald-700 nowrap">Câu ${S.examIdx + 1}/${totalExamCount}</span>
+          <span class="text-slate-400 font-normal text-[11px] nowrap">(#${q.number})</span>
+          ${q.isCritical === true ? '<span class="mini-crit nowrap" title="Câu điểm liệt">Liệt</span>' : ''}
           <span class="text-slate-500 text-[10px]">▾</span>
         </button>
         <button class="w-9 h-9 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-colors disabled:opacity-35" onclick="nextExamQuestion(1)" ${S.examIdx === totalExamCount - 1 ? 'disabled' : ''} aria-label="Câu tiếp" title="Câu tiếp">
@@ -848,20 +922,21 @@ function renderExamView() {
         </button>
       </div>
 
-      <div class="hidden sm:flex flex-col items-center gap-1">
-        <span class="text-[11px] font-semibold text-slate-500">Đã làm ${answeredCount}/${totalExamCount} câu</span>
+      <div class="hidden sm:flex flex-col items-center gap-1 flex-shrink-0">
+        <span class="text-[11px] font-semibold text-slate-500 nowrap">Đã làm ${answeredCount}/${totalExamCount} câu</span>
         <div class="w-28 h-1.5 bg-slate-100 rounded-full overflow-hidden">
           <div class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: ${(answeredCount/totalExamCount)*100}%"></div>
         </div>
       </div>
 
-      <div>
+      <div class="flex items-center gap-2 flex-shrink-0">
         ${P.exam.submitted ? `
-          <button class="px-3.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors" onclick="toggleExamReview(false)">← Điểm số</button>
+          <button class="px-3.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors nowrap" onclick="toggleExamReview(false)">← Điểm số</button>
         ` : `
-          <button class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-xl shadow-sm transition-all flex items-center gap-1.5" onclick="submitExam()">
-            <span>Nộp bài thi</span>
-            <span class="text-[11px] bg-emerald-700/60 px-1.5 py-0.5 rounded-md font-semibold">${answeredCount}/${totalExamCount}</span>
+          <span class="progress-badge nowrap" title="Số câu đã trả lời">${answeredCount}/${totalExamCount}</span>
+          <button class="submit-btn nowrap" onclick="submitExam()" aria-label="Nộp bài thi">
+            ${ICONS.check}
+            <span>Nộp bài</span>
           </button>
         `}
       </div>
@@ -962,6 +1037,7 @@ function renderReviewView() {
 
   const chipsHtml = filteredIds.map(id => {
     const ans = P.answers[id];
+    const isCrit = (getQuestionById(id) || {}).isCritical === true;
     let cls = 'qchip';
     if (ans) {
       cls += ans.correct ? ' done' : ' bad';
@@ -969,9 +1045,13 @@ function renderReviewView() {
     if (P.bookmarks.includes(id)) {
       cls += ' book';
     }
+    if (isCrit) {
+      cls += ' critical';
+    }
     return `
-      <button class="${cls}" onclick="startPractice('all', ${id})" aria-label="Câu ${id}">
+      <button class="${cls}" onclick="startPractice('all', ${id})" aria-label="Câu ${id}${isCrit ? ' (điểm liệt)' : ''}">
         ${id}
+        ${isCrit ? '<span class="chip-crit-dot" aria-hidden="true"></span>' : ''}
       </button>
     `;
   }).join('');
@@ -990,6 +1070,7 @@ function renderReviewView() {
         <span><span style="color:var(--ok); font-weight:bold;">●</span> Đã làm đúng</span>
         <span><span style="color:var(--bad); font-weight:bold;">●</span> Cần ôn lại (sai)</span>
         <span><span style="color:var(--accent); font-weight:bold;">●</span> Đã đánh dấu</span>
+        <span><span class="legend-crit-dot" aria-hidden="true"></span> Câu điểm liệt (60 câu)</span>
       </div>
     </div>
 
@@ -1453,6 +1534,7 @@ window.toggleBookmark = toggleBookmark;
 window.answerExamQuestion = answerExamQuestion;
 window.nextExamQuestion = nextExamQuestion;
 window.submitExam = submitExam;
+window.evaluateExamResult = evaluateExamResult;
 window.selectExamQuestion = selectExamQuestion;
 window.toggleExamGridDrawer = toggleExamGridDrawer;
 window.showExamWarningPopover = showExamWarningPopover;

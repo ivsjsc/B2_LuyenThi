@@ -15,6 +15,20 @@ const ALLOWED_GROUPS = new Set([
   'Sa hình & tình huống'
 ]);
 
+// Danh mục 60 câu điểm liệt đã xác minh (nguồn: scripts/mark-critical-questions.mjs,
+// dùng chung với scripts/audit-task1-integrity.mjs).
+const CRITICAL_60 = new Set([
+  19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+  30, 32, 34, 35, 47, 48, 52, 53, 55, 58,
+  63, 64, 65, 66, 67, 68, 70, 71, 72, 73, 74,
+  85, 86, 87, 88, 89, 90, 91, 92, 93,
+  97, 98, 102, 117, 163, 165, 167,
+  197, 198, 206, 215, 226, 234,
+  245, 246, 252, 253, 254, 255, 260
+]);
+
+const VISUAL_DIR_PREFIX = 'assets/question-images/';
+
 function runValidation() {
   const errors = [];
   const warnings = [];
@@ -46,6 +60,7 @@ function runValidation() {
   let missingVisualCount = 0;
   let brokenVisualCount = 0;
   let sourceScreenshotUsedAsVisual = 0;
+  let criticalFlaggedCount = 0;
 
   questions.forEach((q, idx) => {
     const expectedId = idx + 1;
@@ -183,6 +198,10 @@ function runValidation() {
           errors.push(`${qLabel}: Source question screenshot used directly as production visual`);
           sourceScreenshotUsedAsVisual++;
         }
+        // Production visuals must live in the real asset folder assets/question-images/
+        if (!q.visual.startsWith(VISUAL_DIR_PREFIX)) {
+          errors.push(`${qLabel}: Visual path must start with "${VISUAL_DIR_PREFIX}", found "${q.visual}"`);
+        }
         const fullVisualPath = path.join(rootDir, q.visual);
         if (!fs.existsSync(fullVisualPath)) {
           errors.push(`${qLabel}: Visual image missing physically at ${q.visual}`);
@@ -198,6 +217,15 @@ function runValidation() {
     // Group check
     if (!ALLOWED_GROUPS.has(q.group)) {
       errors.push(`${qLabel}: Invalid group "${q.group}". Allowed: ${Array.from(ALLOWED_GROUPS).join(', ')}`);
+    }
+
+    // Critical-question flag (điểm liệt): mọi record phải có boolean đúng danh mục 60 câu
+    if (typeof q.isCritical !== 'boolean') {
+      errors.push(`${qLabel}: Thiếu trường isCritical boolean (điểm liệt)`);
+    } else if (q.isCritical !== CRITICAL_60.has(q.id)) {
+      errors.push(`${qLabel}: isCritical=${q.isCritical} không khớp danh mục 60 câu điểm liệt`);
+    } else if (q.isCritical) {
+      criticalFlaggedCount++;
     }
 
     // Quality / review check
@@ -228,6 +256,7 @@ function runValidation() {
 | **Thiếu hình ảnh (Missing visual)** | ${missingVisualCount} | ${missingVisualCount === 0 ? '✅ 0' : '❌ ' + missingVisualCount} |
 | **Ảnh bị gãy liên kết (Broken visual)** | ${brokenVisualCount} | ${brokenVisualCount === 0 ? '✅ 0' : '❌ ' + brokenVisualCount} |
 | **Dùng ảnh nguyên PDF làm visual** | ${sourceScreenshotUsedAsVisual} | ${sourceScreenshotUsedAsVisual === 0 ? '✅ 0' : '❌ ' + sourceScreenshotUsedAsVisual} |
+| **Câu điểm liệt (isCritical = true)** | ${criticalFlaggedCount} / 60 | ${criticalFlaggedCount === 60 ? '✅ Đủ 60 câu' : '❌ Lệch danh mục 60 câu'} |
 | **Lỗi nghiêm trọng (ERROR P0)** | ${errors.length} | ${errors.length === 0 ? '✅ 0' : '❌ ' + errors.length} |
 | **Cảnh báo (WARNING)** | ${warnings.length} | ${warnings.length === 0 ? '✅ 0' : '⚠️ ' + warnings.length} |
 | **Cần rà soát (REVIEW)** | ${reviews.length} | ${reviews.length === 0 ? '✅ 0' : 'ℹ️ ' + reviews.length} |
@@ -243,6 +272,7 @@ ${reviews.length > 0 ? `## Danh Sách Câu Hỏi Cần Review\n\n${reviews.map(r
   console.log(`Report written to ${REPORT_FILE}`);
   console.log(`Validation result: ${errors.length} errors, ${warnings.length} warnings, ${reviews.length} reviews.`);
   console.log(`Visual statistics: requiresVisual=${requiresVisualCount}, available=${visualAvailableCount}, missing=${missingVisualCount}, broken=${brokenVisualCount}`);
+  console.log(`Critical (điểm liệt) flagged in dataset: ${criticalFlaggedCount} / ${CRITICAL_60.size}`);
 
   if (errors.length > 0) {
     console.error(`Validation failed with ${errors.length} errors.`);

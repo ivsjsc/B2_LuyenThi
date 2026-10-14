@@ -225,7 +225,71 @@ test('Flow & Visual Safety: Questions with visuals have valid image paths and do
 });
 
 
-// 5. PUBLIC BUILD & PRODUCTION INVARIANTS
+// 4b. CRITICAL QUESTIONS (ĐIỂM LIỆT) & PASS/FAIL RULE
+test('Data: Exactly 60 questions flagged isCritical, matching the canonical B2 list', () => {
+  const CRITICAL_60 = new Set([
+    19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 32, 34, 35, 47, 48, 52, 53, 55, 58,
+    63, 64, 65, 66, 67, 68, 70, 71, 72, 73, 74, 85, 86, 87, 88, 89, 90, 91, 92, 93,
+    97, 98, 102, 117, 163, 165, 167, 197, 198, 206, 215, 226, 234, 245, 246,
+    252, 253, 254, 255, 260
+  ]);
+  assert.equal(CRITICAL_60.size, 60, 'Canonical critical list must contain 60 ids');
+
+  const flagged = questions.filter(q => q.isCritical === true).map(q => q.id);
+  assert.equal(flagged.length, 60, 'Exactly 60 questions must be flagged isCritical:true');
+  assert.deepEqual([...flagged].sort((a, b) => a - b), [...CRITICAL_60].sort((a, b) => a - b), 'Flagged ids must match the canonical list');
+
+  questions.forEach(q => {
+    assert.equal(typeof q.isCritical, 'boolean', `Q${q.id} must have boolean isCritical`);
+    assert.equal(q.isCritical, CRITICAL_60.has(q.id), `Q${q.id} isCritical mismatch vs canonical list`);
+  });
+});
+
+test('Critical Scoring Rule: >=32/35 but any wrong critical question => NOT PASS', () => {
+  // Harness phản chiếu đúng evaluateExamResult() trong app.js
+  const EXAM_PASS_SCORE = 32;
+  const evaluate = (exam, getQ) => {
+    let score = 0;
+    const criticalWrong = [];
+    for (const id of exam.questions) {
+      const q = getQ(id);
+      const chosen = exam.answers[id];
+      if (chosen !== undefined && chosen === q.correctIndex) {
+        score++;
+      } else if (q.isCritical === true) {
+        criticalWrong.push(q.number || id);
+      }
+    }
+    return { score, criticalWrong, isPass: score >= EXAM_PASS_SCORE && criticalWrong.length === 0 };
+  };
+
+  const criticalId = questions.find(q => q.isCritical === true).id;
+  const safeId = questions.find(q => !q.isCritical).id;
+
+  // Đề 35 câu: 34 đúng (>=32) nhưng 1 câu điểm liệt trả lời sai => KHÔNG ĐẠT
+  const examIds = [];
+  for (let i = 0; i < 35; i++) examIds.push(questions[i].id);
+  if (!examIds.includes(criticalId)) examIds[34] = criticalId;
+  if (!examIds.includes(safeId)) examIds[33] = safeId;
+
+  const answers = {};
+  examIds.forEach(id => { answers[id] = qMap.get(id).correctIndex; });
+  // Làm sai đúng 1 câu điểm liệt
+  const cq = qMap.get(criticalId);
+  answers[criticalId] = (cq.correctIndex + 1) % cq.options.length;
+
+  const res = evaluate({ questions: examIds, answers }, id => qMap.get(id));
+  assert.equal(res.score, 34, 'Score should be 34/35 (>= pass threshold)');
+  assert.equal(res.criticalWrong.length, 1, 'One critical question answered wrong');
+  assert.equal(res.isPass, false, 'Must FAIL despite >=32 because of a critical question');
+
+  // Đối chứng: không sai câu điểm liệt nào => ĐẠT
+  answers[criticalId] = cq.correctIndex;
+  const res2 = evaluate({ questions: examIds, answers }, id => qMap.get(id));
+  assert.equal(res2.score, 35);
+  assert.equal(res2.isPass, true, 'Full score with no critical error must PASS');
+});
+
 test('Public Build: Production files exist and dataset is strictly byte-equivalent', () => {
   const requiredFiles = [
     'index.html',

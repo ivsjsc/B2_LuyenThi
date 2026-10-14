@@ -1,6 +1,6 @@
 # Báo Cáo Kiểm Tra Chất Lượng Dữ Liệu (Data Validation Report)
 
-- **Thời điểm kiểm tra:** 2026-10-14T21:27:48.316Z
+- **Thời điểm kiểm tra:** 2026-10-14T21:49:24.354Z
 - **Tổng số câu hỏi trong dataset:** 600 / 600
 - **Trạng thái:** ✅ ĐẠT YÊU CẦU (PASS)
 
@@ -13,6 +13,7 @@
 | **Thiếu hình ảnh (Missing visual)** | 0 | ✅ 0 |
 | **Ảnh bị gãy liên kết (Broken visual)** | 0 | ✅ 0 |
 | **Dùng ảnh nguyên PDF làm visual** | 0 | ✅ 0 |
+| **Câu điểm liệt (isCritical = true)** | 60 / 60 | ✅ Đủ 60 câu |
 | **Lỗi nghiêm trọng (ERROR P0)** | 0 | ✅ 0 |
 | **Cảnh báo (WARNING)** | 0 | ✅ 0 |
 | **Cần rà soát (REVIEW)** | 7 | ℹ️ 7 |

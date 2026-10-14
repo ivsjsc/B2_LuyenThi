@@ -1,0 +1,177 @@
+{
+  "generatedAt": "2026-10-14T21:26:59.020Z",
+  "scope": "question, options[], explanation của 600 câu",
+  "totals": {
+    "findings": 18,
+    "autoFixable": 0,
+    "reportOnly": 18
+  },
+  "byRule": {
+    "DIGIT_WORD_GLUE": 16,
+    "W_ANOMALY": 2
+  },
+  "findings": [
+    {
+      "id": 54,
+      "field": "question",
+      "originalText": "Người đủ bao nhiêu tuổi trở lên thì được điều khiển xe ô tô tải, máy kéo có trọng tải từ 3.500 kg trở lên; xe hạng B2 kéo rơ moóc (FB2)?",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"(FB2)?\"",
+      "suggestedText": null
+    },
+    {
+      "id": 69,
+      "field": "options[0]",
+      "originalText": "Xe kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc và được điều khiển các loại xe theo quy định cho giấy phép lái xe hạng B1, 82, C, D, FB2, FD.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"FB2,\"",
+      "suggestedText": null
+    },
+    {
+      "id": 69,
+      "field": "options[2]",
+      "originalText": "Xe kéo rơ moóc và được điều khiển các loại xe; ô tô chở khách nối toa và các loại xe quy định cho giấy phép lái xe hạng B1, 82, C, D, FB2, FD.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"FB2,\"",
+      "suggestedText": null
+    },
+    {
+      "id": 71,
+      "field": "options[0]",
+      "originalText": "Các loại xe được quy định tại giấy phép lái xe hạng E có kéo rơ moóc và được điều khiển các loại xe: ô B1,B2.C.D, FB2, FD.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"FB2,\"",
+      "suggestedText": null
+    },
+    {
+      "id": 326,
+      "field": "explanation",
+      "originalText": "Theo QCVN41:2019 thì Biển 2: I.410 \"Khu vực quay xe\" chỉ dẫn khu vực được phép quay đầu xe. Biển này thuộc nhóm biển chỉ dẫn nên KHÔNG cấm rẽ trái. Do đó, đáp án đúng là câu 2.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"QCVN41:2019\"",
+      "suggestedText": null
+    },
+    {
+      "id": 386,
+      "field": "explanation",
+      "originalText": "Biển 1: W207a \"Giao nhau với đường không ưu tiên\"; Biển 2: W.208 \"Giao nhau với đường ưu tiên\"; Biển 3: I.401 \"Bắt đầu đường ưu tiên\"",
+      "rule": "W_ANOMALY",
+      "confidence": "low",
+      "reason": "token chứa 'w': \"wa\" — kiểm tra OCR nhầm v/y",
+      "suggestedText": null
+    },
+    {
+      "id": 389,
+      "field": "explanation",
+      "originalText": "Biển 1: W.236 \"Hết đường đôi\"; Biển 2: W203b \"Đường bị hẹp về phía trái\"; Biển 3: W.203c \"Đường bị hẹp về phía phải\". Câu này hỏi về việc đường bị thu hẹp nên câu trả lời đúng là Biển 2 và Biển 3.",
+      "rule": "W_ANOMALY",
+      "confidence": "low",
+      "reason": "token chứa 'w': \"wb\" — kiểm tra OCR nhầm v/y",
+      "suggestedText": null
+    },
+    {
+      "id": 407,
+      "field": "explanation",
+      "originalText": "Biển 1: W.215a \"Kè, vực sâu phía trước\"; Biển 2: W.215b. \"Kè, vực sâu bên phía bên phải\"; Biển 3: W.21bc \"Kè, vực sâu bên phía bên trái\";",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"W.21bc\"",
+      "suggestedText": null
+    },
+    {
+      "id": 409,
+      "field": "explanation",
+      "originalText": "Biển 1: W.215a \"Kè, vực sâu phía trước\"; Biển 2: W.215b \"Kè, vực sâu bên phía bên phải\"; Biển 3: W.21bc \"Kè, vực sâu bên phía bên trái\";",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"W.21bc\"",
+      "suggestedText": null
+    },
+    {
+      "id": 439,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa”; Biển 2: DP135 \"Hết mọi lệnh cắm\"; Biển 3: R.307 \"Hết hạn chế tốc độ tối thiểu\". Nên Biển 1 là biển \"Hết hạn chế tốc độ tồi đa\". Chú ý câu này là hỏi ý nghĩa của biển.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP134\"",
+      "suggestedText": null
+    },
+    {
+      "id": 439,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa”; Biển 2: DP135 \"Hết mọi lệnh cắm\"; Biển 3: R.307 \"Hết hạn chế tốc độ tối thiểu\". Nên Biển 1 là biển \"Hết hạn chế tốc độ tồi đa\". Chú ý câu này là hỏi ý nghĩa của biển.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP135\"",
+      "suggestedText": null
+    },
+    {
+      "id": 440,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135. \"Hết mọi lệnh cắm\"; Biển 3: R.307 \"Hết hạn chế tốc độ tối thiểu\". Nên Biển 1 và Biển 2 là đều hết hạn chế tốc độ tối đa. Chú ý câu hỏi các biển hết hạn chế, không phải ý nghĩa của biển.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP134\"",
+      "suggestedText": null
+    },
+    {
+      "id": 440,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135. \"Hết mọi lệnh cắm\"; Biển 3: R.307 \"Hết hạn chế tốc độ tối thiểu\". Nên Biển 1 và Biển 2 là đều hết hạn chế tốc độ tối đa. Chú ý câu hỏi các biển hết hạn chế, không phải ý nghĩa của biển.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP135.\"",
+      "suggestedText": null
+    },
+    {
+      "id": 442,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135 \"Hết mọi lệnh cắm\"; Biển 3: DP.133 \"hết cắm vượt\"; Nên đáp án đúng là phải là Biển 2 và Biển 3.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP134\"",
+      "suggestedText": null
+    },
+    {
+      "id": 442,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135 \"Hết mọi lệnh cắm\"; Biển 3: DP.133 \"hết cắm vượt\"; Nên đáp án đúng là phải là Biển 2 và Biển 3.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP135\"",
+      "suggestedText": null
+    },
+    {
+      "id": 443,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135 \"Hết tất cả các lệnh cấm\"; Biển 307: R.307 \"hết hạn chế tốc độ tối thiểu\".",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP134\"",
+      "suggestedText": null
+    },
+    {
+      "id": 443,
+      "field": "explanation",
+      "originalText": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135 \"Hết tất cả các lệnh cấm\"; Biển 307: R.307 \"hết hạn chế tốc độ tối thiểu\".",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"DP135\"",
+      "suggestedText": null
+    },
+    {
+      "id": 521,
+      "field": "explanation",
+      "originalText": "Biển số R.301d \"chỉ được45 rẽ phải\" áp dụng với xe tải (biển phụ) nên hướng 3, 4 rẽ trái bị cắm. Hướng 2 có biển cắm xe tải đi vào. Nên xe tải chỉ có thể chạy theo hướng 1 là đáp án đúng.",
+      "rule": "DIGIT_WORD_GLUE",
+      "confidence": "low",
+      "reason": "số dính chữ trong token \"được45\"",
+      "suggestedText": null
+    }
+  ]
+}

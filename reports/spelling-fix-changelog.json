@@ -1,0 +1,172 @@
+{
+  "generatedAt": "2026-10-14T21:26:58.825Z",
+  "backup": "data/questions.json.bak",
+  "changedCount": 26,
+  "needsReviewFlagged": [
+    17,
+    407,
+    409,
+    411,
+    423,
+    521
+  ],
+  "zeroDriftVerified": true,
+  "changes": [
+    {
+      "id": 100,
+      "field": "options[2]",
+      "before": "4mét.",
+      "after": "4 mét."
+    },
+    {
+      "id": 124,
+      "field": "explanation",
+      "before": "Xe gắn máy tối đa 40kmih.",
+      "after": "Xe gắn máy tối đa 40km/h."
+    },
+    {
+      "id": 126,
+      "field": "explanation",
+      "before": "Trong khu vực đông dân cư, đường hai chiều; đường một chiều có một làn xe cơ giới: 50kmih.",
+      "after": "Trong khu vực đông dân cư, đường hai chiều; đường một chiều có một làn xe cơ giới: 50km/h."
+    },
+    {
+      "id": 127,
+      "field": "question",
+      "before": "Trên đường bộ (trừ đường cao tóc) trong khu vực đông dân cư, đường hai chiều hoặc đường một chiều có một làn xe cơ giới, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 50 kmíh?",
+      "after": "Trên đường bộ (trừ đường cao tóc) trong khu vực đông dân cư, đường hai chiều hoặc đường một chiều có một làn xe cơ giới, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 50 km/h?"
+    },
+    {
+      "id": 129,
+      "field": "question",
+      "before": "Trên đường bộ (trừ đường cao tốc) ngoài khu vực đông dân cư, đường đôi có dải phân cách giữa, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 90 kmíh?",
+      "after": "Trên đường bộ (trừ đường cao tốc) ngoài khu vực đông dân cư, đường đôi có dải phân cách giữa, loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 90 km/h?"
+    },
+    {
+      "id": 129,
+      "field": "explanation",
+      "before": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60kmih; mô tô, xe buýt, ô tô đầu kéo: 70kmih; xe trên 30 chỗ, xe tải trên 3,6 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h.",
+      "after": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60km/h; mô tô, xe buýt, ô tô đầu kéo: 70km/h; xe trên 30 chỗ, xe tải trên 3,6 tấn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 90km/h."
+    },
+    {
+      "id": 130,
+      "field": "explanation",
+      "before": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60kmih; mô tô, xe buýt, ô tô đầu kéo: 70km/h; xe trên 30 chỗ, xe tải trên 3,5 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h.",
+      "after": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60km/h; mô tô, xe buýt, ô tô đầu kéo: 70km/h; xe trên 30 chỗ, xe tải trên 3,5 tấn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 90km/h."
+    },
+    {
+      "id": 131,
+      "field": "explanation",
+      "before": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiêu có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60kmih; mô tô, xe buýt, ô tô đầu kéo: 70kmih; xe trên 30 chỗ, xe tải trên 3,5 tắn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 90km/h.",
+      "after": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiêu có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60km/h; mô tô, xe buýt, ô tô đầu kéo: 70km/h; xe trên 30 chỗ, xe tải trên 3,5 tấn: 80km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 90km/h."
+    },
+    {
+      "id": 132,
+      "field": "question",
+      "before": "Trên đường bộ ngoài khu vực đông dân cư, đường đôi có dài phân cách giữa (trừ đường cao tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 60 kmíh?",
+      "after": "Trên đường bộ ngoài khu vực đông dân cư, đường đôi có dài phân cách giữa (trừ đường cao tốc), loại xe nào tham gia giao thông với tốc độ tối đa cho phép là 60 km/h?"
+    },
+    {
+      "id": 132,
+      "field": "explanation",
+      "before": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60kmih; mô tô, xe buýt, ô tô đầu kéo: 70kmíh; xe trên 30 chỗ, xe tải trên 3,5 tân: 80km/h; xe con, xe đên 30 chô, tải dưới 3,5 tân: 90km/h.",
+      "after": "Đường có giải phân cách được xem là đường đôi. Ngoài khu vực dân cư; đường đôi; đường một chiều có hai làn xe cơ giới trở lên: ô tô kéo rơ moóc 60km/h; mô tô, xe buýt, ô tô đầu kéo: 70km/h; xe trên 30 chỗ, xe tải trên 3,5 tân: 80km/h; xe con, xe đên 30 chô, tải dưới 3,5 tân: 90km/h."
+    },
+    {
+      "id": 133,
+      "field": "explanation",
+      "before": "Ngoài khu vực dân cư; đường hai chiều; đưởng một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 kmíh; xe trên 30 chỗ, xe tải trên 3,5 tắn: 70 km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 80km/h.",
+      "after": "Ngoài khu vực dân cư; đường hai chiều; đưởng một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 km/h; xe trên 30 chỗ, xe tải trên 3,5 tấn: 70 km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 80km/h."
+    },
+    {
+      "id": 134,
+      "field": "explanation",
+      "before": "Ngoài khu vực dân cư; đường hai chiều; đường một chiều có một làn xe: ô tô kéo rơ moóc 50kmih; mô tô, xe buýt, ôtô đầu kéo: 60 kmih; xe trên 30 chỗ, xe tải trên 3,6 tắn: 70 km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 80km/h.",
+      "after": "Ngoài khu vực dân cư; đường hai chiều; đường một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 km/h; xe trên 30 chỗ, xe tải trên 3,6 tấn: 70 km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 80km/h."
+    },
+    {
+      "id": 135,
+      "field": "explanation",
+      "before": "Ngoài khu vực dân cư; đường hai chiều; đường một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 kmíh; xe trên 30 chỗ, xe tải trên 3,5 tắn: 70 kmih; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 80km/h.",
+      "after": "Ngoài khu vực dân cư; đường hai chiều; đường một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 km/h; xe trên 30 chỗ, xe tải trên 3,5 tấn: 70 km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 80km/h."
+    },
+    {
+      "id": 136,
+      "field": "explanation",
+      "before": "Ngoài khu vực dân cư; đường hai chiều; đường một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 km/h; xe trên 30 chỗ, xe tải trên 3,5 tắn: 70 kmih; xe con, xe đến 30 chỗ, tải dưới 3,5 tắn: 80kmih.",
+      "after": "Ngoài khu vực dân cư; đường hai chiều; đường một chiều có một làn xe: ô tô kéo rơ moóc 50km/h; mô tô, xe buýt, ôtô đầu kéo: 60 km/h; xe trên 30 chỗ, xe tải trên 3,5 tấn: 70 km/h; xe con, xe đến 30 chỗ, tải dưới 3,5 tấn: 80km/h."
+    },
+    {
+      "id": 137,
+      "field": "question",
+      "before": "Khi tham gia giao thông trên đoạn đường không có biển báo “Cự ly tối thiểu giữa hai xe”, với điều kiện mặt đường khô ráo, xe cơ giới đang chạy với tốc độ từ trên 60 kmih đến 80 kmih, người lái xe phải duy trì khoảng cách an toàn với xe đang chạy phía trước tối thiểu là bao nhiêu?",
+      "after": "Khi tham gia giao thông trên đoạn đường không có biển báo “Cự ly tối thiểu giữa hai xe”, với điều kiện mặt đường khô ráo, xe cơ giới đang chạy với tốc độ từ trên 60 km/h đến 80 km/h, người lái xe phải duy trì khoảng cách an toàn với xe đang chạy phía trước tối thiểu là bao nhiêu?"
+    },
+    {
+      "id": 137,
+      "field": "explanation",
+      "before": "Khoảng cách an toàn: 60kmíh: 35m; 60 đến 80kmih: 55m; 80 đến 100kmih: 70m; 100 đến 120km/h: 100m.",
+      "after": "Khoảng cách an toàn: 60km/h: 35m; 60 đến 80km/h: 55m; 80 đến 100km/h: 70m; 100 đến 120km/h: 100m."
+    },
+    {
+      "id": 138,
+      "field": "question",
+      "before": "Khi tham gia giao thông trên đoạn đường không có biển báo “Cự ly tối thiểu giữa hai xe”, với điều kiện mặt đường khô ráo, xe cơ giới đang chạy với tốc độ từ trên 80 kmíh đến 100 kmih, người lái ï duy trì khoảng cách an toàn với xe đang chạy phía trước tối thiểu là bao nhiêu?",
+      "after": "Khi tham gia giao thông trên đoạn đường không có biển báo “Cự ly tối thiểu giữa hai xe”, với điều kiện mặt đường khô ráo, xe cơ giới đang chạy với tốc độ từ trên 80 km/h đến 100 km/h, người lái xe duy trì khoảng cách an toàn với xe đang chạy phía trước tối thiểu là bao nhiêu?"
+    },
+    {
+      "id": 138,
+      "field": "explanation",
+      "before": "Khoảng cách an toàn: 60kmih: 35m; 60 đến 80kmih: 55m; 80 đến 100kmíh: 70m; 100 đến 120kmih: 100m.",
+      "after": "Khoảng cách an toàn: 60km/h: 35m; 60 đến 80km/h: 55m; 80 đến 100km/h: 70m; 100 đến 120km/h: 100m."
+    },
+    {
+      "id": 139,
+      "field": "question",
+      "before": "Khi tham gia giao thông trên đoạn đường không có biển báo “Cự ly tối thiểu giữa hai xe”, với điều kiện mặt đường khô ráo, xe cơ giới đang chạy với tốc độ từ trên 100 kmíh đến dưới 120 kmih, người lái xe phải duy trì khoảng cách an toàn với xe đang chạy phía trước tối thiểu là bao nhiêu?",
+      "after": "Khi tham gia giao thông trên đoạn đường không có biển báo “Cự ly tối thiểu giữa hai xe”, với điều kiện mặt đường khô ráo, xe cơ giới đang chạy với tốc độ từ trên 100 km/h đến dưới 120 km/h, người lái xe phải duy trì khoảng cách an toàn với xe đang chạy phía trước tối thiểu là bao nhiêu?"
+    },
+    {
+      "id": 139,
+      "field": "explanation",
+      "before": "Khoảng cách an toàn: 60km/h: 35m; 60 đến 80kmih: 55m; 80 đến 100kmih: 70m; 100 đến 120kmih: 100m.",
+      "after": "Khoảng cách an toàn: 60km/h: 35m; 60 đến 80km/h: 55m; 80 đến 100km/h: 70m; 100 đến 120km/h: 100m."
+    },
+    {
+      "id": 140,
+      "field": "question",
+      "before": "Khi điều khiển xe chạy với tốc độ dưới 60 kmih, người lái xe phải chủ động điều khiển xe như thế nào để đảm bảo an toàn giao thông?",
+      "after": "Khi điều khiển xe chạy với tốc độ dưới 60 km/h, người lái xe phải chủ động điều khiển xe như thế nào để đảm bảo an toàn giao thông?"
+    },
+    {
+      "id": 163,
+      "field": "options[0]",
+      "before": "5mét.",
+      "after": "5 mét."
+    },
+    {
+      "id": 276,
+      "field": "options[2]",
+      "before": "Không nhỏ hơn 70 dỡ (A), không lớn hơn 90 dB (A).",
+      "after": "Không nhỏ hơn 70 dB (A), không lớn hơn 90 dB (A)."
+    },
+    {
+      "id": 276,
+      "field": "explanation",
+      "before": "Âm lượng của còi là từ 90dB đến 115 dB.",
+      "after": "Âm lượng của còi là từ 90 dB đến 115 dB."
+    },
+    {
+      "id": 284,
+      "field": "options[0]",
+      "before": "5năm.",
+      "after": "5 năm."
+    },
+    {
+      "id": 335,
+      "field": "explanation",
+      "before": "Biển 1: P.106a \"Cấm xe tải\"; Biển 2: P.106b \"Cấm xe tải có khối lượng chuyên chở lớn hơn 2.5 tắn\"; P.106c: \"Cấm xe chở hàng nguy hiểm\"",
+      "after": "Biển 1: P.106a \"Cấm xe tải\"; Biển 2: P.106b \"Cấm xe tải có khối lượng chuyên chở lớn hơn 2.5 tấn\"; P.106c: \"Cấm xe chở hàng nguy hiểm\""
+    }
+  ]
+}

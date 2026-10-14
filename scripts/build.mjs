@@ -111,9 +111,10 @@ function runBuild() {
     }
   }
 
-  // Sync data directory
-  const dataCopied = syncDirectory(path.join(rootDir, 'data'), path.join(publicDir, 'data'));
-  console.log(`  -> Data directory synced: ${dataCopied} file(s) updated.`);
+  // Sync data directory, excluding local backup snapshots (*.bak) which must
+  // never ship to hosting.
+  const dataCopied = syncDirectory(path.join(rootDir, 'data'), path.join(publicDir, 'data'), new Set(['questions.json.bak']));
+  console.log(`  -> Data directory synced: ${dataCopied} file(s) updated (backups excluded).`);
 
   // Sync assets directory, excluding answer-key evidence crops (kept in repo only,
   // never shipped to production - Wave 1 T1.2). Stale copies in public/ are pruned

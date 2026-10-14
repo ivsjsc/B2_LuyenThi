@@ -1,0 +1,1056 @@
+{
+  "generatedAt": "2026-10-14T20:40:03.430Z",
+  "method": "row-band + column-cluster sign counting on production visuals of multi-sign questions",
+  "multiSignQuestionsChecked": 129,
+  "findingsCount": 13,
+  "findings": [
+    {
+      "id": 335,
+      "expectedSigns": 3,
+      "visualSize": "213x277",
+      "visualClusters": 1,
+      "question": "Biển nào là biển “cấm xe chở hàng nguy hiểm”?",
+      "sourceClusters": 3,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 3"
+    },
+    {
+      "id": 402,
+      "expectedSigns": 2,
+      "visualSize": "407x141",
+      "visualClusters": 1,
+      "question": "Biển nào báo hiệu \"Chú ý chướng ngại vật\"?",
+      "sourceClusters": 1,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 2 signs; source crop shows 1"
+    },
+    {
+      "id": 405,
+      "expectedSigns": 3,
+      "visualSize": "395x145",
+      "visualClusters": 1,
+      "question": "Biển nào dưới đây là biển “Cầu hẹp”?",
+      "sourceClusters": 3,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 3"
+    },
+    {
+      "id": 406,
+      "expectedSigns": 3,
+      "visualSize": "395x139",
+      "visualClusters": 1,
+      "question": "Biển nào dưới đây là biển “Cầu xoay - cầu cất\"?",
+      "sourceClusters": 3,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 3"
+    },
+    {
+      "id": 410,
+      "expectedSigns": 3,
+      "visualSize": "401x139",
+      "visualClusters": 1,
+      "question": "Biển nào sau đây là biển “Đường trơn”?",
+      "sourceClusters": 3,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 3"
+    },
+    {
+      "id": 414,
+      "expectedSigns": 3,
+      "visualSize": "407x143",
+      "visualClusters": 1,
+      "question": "Biển nào dưới đây báo hiệu đoạn đường hay xảy ra ùn tắc giao thông?",
+      "sourceClusters": 1,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 1"
+    },
+    {
+      "id": 418,
+      "expectedSigns": 2,
+      "visualSize": "309x275",
+      "visualClusters": 1,
+      "question": "Gặp biển nào dưới đây người tham gia giao thông cẩn phải điều chinh tốc độ xe ch",
+      "sourceClusters": 2,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 2 signs; source crop shows 2"
+    },
+    {
+      "id": 419,
+      "expectedSigns": 2,
+      "visualSize": "309x275",
+      "visualClusters": 1,
+      "question": "Biển nào sau đây là biển “Đốc xuống nguy hiểm”?",
+      "sourceClusters": 2,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 2 signs; source crop shows 2"
+    },
+    {
+      "id": 420,
+      "expectedSigns": 2,
+      "visualSize": "293x261",
+      "visualClusters": 1,
+      "question": "Biển nào sau đây là biển “Dốc lên nguy hiểm”?",
+      "sourceClusters": 2,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 2 signs; source crop shows 2"
+    },
+    {
+      "id": 454,
+      "expectedSigns": 2,
+      "visualSize": "540x330",
+      "visualClusters": 1,
+      "question": "Biển nào chỉ dẫn cho người đi bộ sử dụng cầu vượt qua đường?",
+      "sourceClusters": 1,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 2 signs; source crop shows 1"
+    },
+    {
+      "id": 479,
+      "expectedSigns": 3,
+      "visualSize": "820x79",
+      "visualClusters": 1,
+      "question": "Vạch kè đường nào dưới đây là vạch phân chia hai chiều xe chạy (vạch tìm đường),",
+      "sourceClusters": 1,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 1"
+    },
+    {
+      "id": 480,
+      "expectedSigns": 3,
+      "visualSize": "724x130",
+      "visualClusters": 1,
+      "question": "Vạch kẻ đường nào dưới đây là vạch phân chia hai chiều xe chạy (vạch tim đường)?",
+      "sourceClusters": 1,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 1"
+    },
+    {
+      "id": 483,
+      "expectedSigns": 3,
+      "visualSize": "620x284",
+      "visualClusters": 1,
+      "question": "Khi gặp vạch kẻ đường nào các xe được phép đè vạch?",
+      "sourceClusters": 3,
+      "type": "SIGN_COUNT_MISMATCH",
+      "detail": "visual shows 1 cluster(s) but options reference 3 signs; source crop shows 3"
+    }
+  ],
+  "all": [
+    {
+      "id": 305,
+      "expectedSigns": 2,
+      "visualSize": "382x142",
+      "visualClusters": 3,
+      "question": "Biển nào cấm các loại xe cơ giới đi vào, trừ xe gắn máy, mô tô hai bánh và các l"
+    },
+    {
+      "id": 306,
+      "expectedSigns": 2,
+      "visualSize": "579x157",
+      "visualClusters": 3,
+      "question": "Biển nào cấm ô tô tải?"
+    },
+    {
+      "id": 307,
+      "expectedSigns": 2,
+      "visualSize": "382x142",
+      "visualClusters": 3,
+      "question": "Biển nào cấm máy kéo?"
+    },
+    {
+      "id": 308,
+      "expectedSigns": 2,
+      "visualSize": "382x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu cấm xe mô tô ba bánh đi vào?"
+    },
+    {
+      "id": 309,
+      "expectedSigns": 2,
+      "visualSize": "281x157",
+      "visualClusters": 2,
+      "question": "Biển nào dưới đây xe gắn máy được phép đi vào?"
+    },
+    {
+      "id": 310,
+      "expectedSigns": 3,
+      "visualSize": "381x142",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu cấm xe mô tô hai bánh đi vào?"
+    },
+    {
+      "id": 311,
+      "expectedSigns": 2,
+      "visualSize": "381x142",
+      "visualClusters": 3,
+      "question": "Khi gặp biển nào thì xe mô tô hai bánh được đi vào?"
+    },
+    {
+      "id": 312,
+      "expectedSigns": 2,
+      "visualSize": "382x142",
+      "visualClusters": 3,
+      "question": "Biển nào cho phép ô tô con được vượt?"
+    },
+    {
+      "id": 313,
+      "expectedSigns": 3,
+      "visualSize": "382x142",
+      "visualClusters": 3,
+      "question": "Biển nào không cho phép ô tô con vượt?"
+    },
+    {
+      "id": 314,
+      "expectedSigns": 2,
+      "visualSize": "381x141",
+      "visualClusters": 3,
+      "question": "Biển nào cấm ô tô tải vượt?"
+    },
+    {
+      "id": 315,
+      "expectedSigns": 2,
+      "visualSize": "820x151",
+      "visualClusters": 2,
+      "question": "Biển nào cấm xe tải vượt?"
+    },
+    {
+      "id": 316,
+      "expectedSigns": 2,
+      "visualSize": "820x150",
+      "visualClusters": 2,
+      "question": "Biển nào xe ô tô con được phép vượt?"
+    },
+    {
+      "id": 317,
+      "expectedSigns": 2,
+      "visualSize": "745x271",
+      "visualClusters": 3,
+      "question": "Biển nào cấm quay xe?"
+    },
+    {
+      "id": 318,
+      "expectedSigns": 2,
+      "visualSize": "452x169",
+      "visualClusters": 2,
+      "question": "Biển nào cấm xe rẽ trái?"
+    },
+    {
+      "id": 319,
+      "expectedSigns": 2,
+      "visualSize": "286x161",
+      "visualClusters": 2,
+      "question": "Khi gặp biển nào xe được rẽ trái?"
+    },
+    {
+      "id": 320,
+      "expectedSigns": 2,
+      "visualSize": "284x158",
+      "visualClusters": 2,
+      "question": "Biển nào cấm ô tô rẽ trái?"
+    },
+    {
+      "id": 321,
+      "expectedSigns": 2,
+      "visualSize": "387x143",
+      "visualClusters": 3,
+      "question": "Biển nào cấm các phương tiện giao thông đường bộ rẽ phải?"
+    },
+    {
+      "id": 322,
+      "expectedSigns": 2,
+      "visualSize": "387x143",
+      "visualClusters": 3,
+      "question": "Biển nào cấm các phương tiện giao thông đường bộ rẽ trái?"
+    },
+    {
+      "id": 323,
+      "expectedSigns": 2,
+      "visualSize": "399x161",
+      "visualClusters": 3,
+      "question": "Biển nào cấm cấm ô tô quay đầu?"
+    },
+    {
+      "id": 324,
+      "expectedSigns": 3,
+      "visualSize": "389x150",
+      "visualClusters": 3,
+      "question": "Biển nào cấm ô tô rẽ phải và quay đầu xe?"
+    },
+    {
+      "id": 325,
+      "expectedSigns": 2,
+      "visualSize": "268x150",
+      "visualClusters": 2,
+      "question": "Biển nào cấm xe taxi mà không cấm các phương tiện khác?"
+    },
+    {
+      "id": 326,
+      "expectedSigns": 2,
+      "visualSize": "283x158",
+      "visualClusters": 2,
+      "question": "Biển nào cho phép xe rẽ trái?"
+    },
+    {
+      "id": 327,
+      "expectedSigns": 2,
+      "visualSize": "281x156",
+      "visualClusters": 2,
+      "question": "Biển nào xe quay đầu không bị cấm?"
+    },
+    {
+      "id": 328,
+      "expectedSigns": 2,
+      "visualSize": "281x157",
+      "visualClusters": 2,
+      "question": "Biển nào xe được phép quay đầu nhưng không được rẽ trái?"
+    },
+    {
+      "id": 329,
+      "expectedSigns": 2,
+      "visualSize": "386x144",
+      "visualClusters": 3,
+      "question": "Biển nào là biển “cấm đi ngược chiều”?"
+    },
+    {
+      "id": 330,
+      "expectedSigns": 2,
+      "visualSize": "385x143",
+      "visualClusters": 3,
+      "question": "Biển nào dưới đây các phương tiện không được phép đi vào?"
+    },
+    {
+      "id": 331,
+      "expectedSigns": 3,
+      "visualSize": "385x143",
+      "visualClusters": 3,
+      "question": "Gặp biển nào người lái xe không được đỗ xe vào ngày chẵn?"
+    },
+    {
+      "id": 332,
+      "expectedSigns": 3,
+      "visualSize": "385x144",
+      "visualClusters": 3,
+      "question": "Gặp biển nào người lái xe không được đỗ xe vào ngày lẻ?"
+    },
+    {
+      "id": 333,
+      "expectedSigns": 2,
+      "visualSize": "396x147",
+      "visualClusters": 3,
+      "question": "Khi gặp biển nào xe ưu tiên theo luật định vẫn phải dừng lại?"
+    },
+    {
+      "id": 334,
+      "expectedSigns": 2,
+      "visualSize": "820x130",
+      "visualClusters": 2,
+      "question": "Biển nào cấm tắt cả các loại xe cơ giới và thô sơ đi lại trên đường, trừ xe ưu t"
+    },
+    {
+      "id": 335,
+      "expectedSigns": 3,
+      "visualSize": "213x277",
+      "visualClusters": 1,
+      "question": "Biển nào là biển “cấm xe chở hàng nguy hiểm”?",
+      "sourceClusters": 3
+    },
+    {
+      "id": 336,
+      "expectedSigns": 3,
+      "visualSize": "394x165",
+      "visualClusters": 3,
+      "question": "Gặp biển nào xe xích lô được phép đi vào?"
+    },
+    {
+      "id": 337,
+      "expectedSigns": 3,
+      "visualSize": "394x156",
+      "visualClusters": 3,
+      "question": "Gặp biên nào xe lam, xe xích lô máy được phép đi vào?"
+    },
+    {
+      "id": 341,
+      "expectedSigns": 3,
+      "visualSize": "399x153",
+      "visualClusters": 3,
+      "question": "Biển nào hạn chế chiều cao của xe và hàng?"
+    },
+    {
+      "id": 344,
+      "expectedSigns": 2,
+      "visualSize": "283x158",
+      "visualClusters": 2,
+      "question": "Biển nào cấm máy kéo kéo theo rơ moóc?"
+    },
+    {
+      "id": 346,
+      "expectedSigns": 2,
+      "visualSize": "392x151",
+      "visualClusters": 3,
+      "question": "Biển nào không có hiệu lực đối với ô tô tải không kéo moóc?"
+    },
+    {
+      "id": 347,
+      "expectedSigns": 2,
+      "visualSize": "820x132",
+      "visualClusters": 3,
+      "question": "Biển nào cấm máy kéo?"
+    },
+    {
+      "id": 353,
+      "expectedSigns": 2,
+      "visualSize": "820x186",
+      "visualClusters": 3,
+      "question": "Biển nào xe mô tô hai bánh được đi vào?"
+    },
+    {
+      "id": 354,
+      "expectedSigns": 3,
+      "visualSize": "820x188",
+      "visualClusters": 3,
+      "question": "Biển nào xe mô tô hai bánh không được đi vào?"
+    },
+    {
+      "id": 356,
+      "expectedSigns": 2,
+      "visualSize": "820x184",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu chiều dài đoạn đường phải giữ cự ly tối thiểu giữa hai xe?"
+    },
+    {
+      "id": 357,
+      "expectedSigns": 2,
+      "visualSize": "820x183",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu khoảng cách thực tế từ nơi đặt biển đến nơi cần cự ly tối thiê"
+    },
+    {
+      "id": 364,
+      "expectedSigns": 2,
+      "visualSize": "820x159",
+      "visualClusters": 2,
+      "question": "Biển nào là biển “Tốc độ tối đa cho phép về ban đêm”?"
+    },
+    {
+      "id": 365,
+      "expectedSigns": 2,
+      "visualSize": "368x168",
+      "visualClusters": 2,
+      "question": "Biển báo nào báo hiệu bắt đầu đoạn đường vào phạm vi khu dân cư, các phương tiện"
+    },
+    {
+      "id": 366,
+      "expectedSigns": 2,
+      "visualSize": "380x140",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu hạn chế tốc độ của phương tiện không vượt quá trị số ghi trên "
+    },
+    {
+      "id": 367,
+      "expectedSigns": 3,
+      "visualSize": "397x155",
+      "visualClusters": 3,
+      "question": "Trong các biển báo dưới đây biển nào báo hiệu “Hết đường cao tốc”?"
+    },
+    {
+      "id": 369,
+      "expectedSigns": 2,
+      "visualSize": "255x141",
+      "visualClusters": 2,
+      "question": "Trong các biển báo dưới đây biển nào chỉ dẫn bắt đầu đường cao tốc?"
+    },
+    {
+      "id": 371,
+      "expectedSigns": 3,
+      "visualSize": "389x142",
+      "visualClusters": 3,
+      "question": "Gặp biển nào người lái xe phải nhường đường cho người đi bộ?"
+    },
+    {
+      "id": 372,
+      "expectedSigns": 2,
+      "visualSize": "389x134",
+      "visualClusters": 3,
+      "question": "Biển nào chỉ đường dành cho người đi bộ, các loại xe không được đi vào khi gặp b"
+    },
+    {
+      "id": 373,
+      "expectedSigns": 3,
+      "visualSize": "386x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường dành cho xe thô sơ”?"
+    },
+    {
+      "id": 374,
+      "expectedSigns": 2,
+      "visualSize": "395x143",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu sắp đến chỗ giao nhau nguy hiểm?"
+    },
+    {
+      "id": 375,
+      "expectedSigns": 3,
+      "visualSize": "396x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau với đường sắt có rào chắn”?"
+    },
+    {
+      "id": 376,
+      "expectedSigns": 3,
+      "visualSize": "794x277",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau có tín hiệu đèn\"?"
+    },
+    {
+      "id": 377,
+      "expectedSigns": 2,
+      "visualSize": "396x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu nguy hiểm giao nhau với đường sắt?"
+    },
+    {
+      "id": 378,
+      "expectedSigns": 2,
+      "visualSize": "397x142",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu Đường sắt giao nhau với đường bộ không có rào chắn?"
+    },
+    {
+      "id": 379,
+      "expectedSigns": 3,
+      "visualSize": "820x148",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu sắp đến chỗ giao nhau giữa đường bộ và đường sắt?"
+    },
+    {
+      "id": 380,
+      "expectedSigns": 2,
+      "visualSize": "396x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Cửa chui\"?"
+    },
+    {
+      "id": 382,
+      "expectedSigns": 3,
+      "visualSize": "394x142",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau với đường không ưu tiên”?"
+    },
+    {
+      "id": 384,
+      "expectedSigns": 3,
+      "visualSize": "388x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Hết đoạn đường ưu tiên”?"
+    },
+    {
+      "id": 385,
+      "expectedSigns": 2,
+      "visualSize": "749x154",
+      "visualClusters": 3,
+      "question": "Biển nào háo hiêu. chỉ dẫn xe đi trên đường nàv đươc quvền ưu tiên qua nơi diao "
+    },
+    {
+      "id": 386,
+      "expectedSigns": 3,
+      "visualSize": "388x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau với đường không ưu tiên\"?"
+    },
+    {
+      "id": 387,
+      "expectedSigns": 3,
+      "visualSize": "388x143",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau với đường ưu tiên”?"
+    },
+    {
+      "id": 388,
+      "expectedSigns": 2,
+      "visualSize": "394x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường bị thu hẹp”?"
+    },
+    {
+      "id": 389,
+      "expectedSigns": 2,
+      "visualSize": "783x279",
+      "visualClusters": 3,
+      "question": "Khi gặp biển nào, người lái xe phải giảm tốc độ, chú ý xe đi ngược chiều, xe đi "
+    },
+    {
+      "id": 390,
+      "expectedSigns": 3,
+      "visualSize": "394x144",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau với đường ưu tiên”?"
+    },
+    {
+      "id": 391,
+      "expectedSigns": 3,
+      "visualSize": "394x142",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường giao nhau” của các tuyến đường cùng cấp?"
+    },
+    {
+      "id": 392,
+      "expectedSigns": 3,
+      "visualSize": "820x140",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Nơi đường sắt giao vuông góc với đường bộ”?"
+    },
+    {
+      "id": 393,
+      "expectedSigns": 3,
+      "visualSize": "820x128",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường hai chiều”?"
+    },
+    {
+      "id": 394,
+      "expectedSigns": 3,
+      "visualSize": "820x127",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu phải giảm tốc độ, nhường đường cho xe cơ giới đi ngược chiều q"
+    },
+    {
+      "id": 395,
+      "expectedSigns": 3,
+      "visualSize": "388x143",
+      "visualClusters": 3,
+      "question": "Biển nào chỉ dẫn “Được ưu tiên qua đường hẹp”?"
+    },
+    {
+      "id": 396,
+      "expectedSigns": 3,
+      "visualSize": "382x140",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường đôi”?"
+    },
+    {
+      "id": 397,
+      "expectedSigns": 3,
+      "visualSize": "389x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường đôi”?"
+    },
+    {
+      "id": 398,
+      "expectedSigns": 3,
+      "visualSize": "389x139",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Kết thúc đường đôi\"?"
+    },
+    {
+      "id": 399,
+      "expectedSigns": 3,
+      "visualSize": "390x139",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau với đường hai chiều”?"
+    },
+    {
+      "id": 400,
+      "expectedSigns": 3,
+      "visualSize": "389x139",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường hai chiều”?"
+    },
+    {
+      "id": 401,
+      "expectedSigns": 3,
+      "visualSize": "389x140",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Giao nhau với đường hai chiều”?"
+    },
+    {
+      "id": 402,
+      "expectedSigns": 2,
+      "visualSize": "407x141",
+      "visualClusters": 1,
+      "question": "Biển nào báo hiệu \"Chú ý chướng ngại vật\"?",
+      "sourceClusters": 1
+    },
+    {
+      "id": 403,
+      "expectedSigns": 2,
+      "visualSize": "820x211",
+      "visualClusters": 2,
+      "question": "Biển nào chỉ dẫn cho người tham gia giao thông biết vị trí và khoảng cách có làn"
+    },
+    {
+      "id": 405,
+      "expectedSigns": 3,
+      "visualSize": "395x145",
+      "visualClusters": 1,
+      "question": "Biển nào dưới đây là biển “Cầu hẹp”?",
+      "sourceClusters": 3
+    },
+    {
+      "id": 406,
+      "expectedSigns": 3,
+      "visualSize": "395x139",
+      "visualClusters": 1,
+      "question": "Biển nào dưới đây là biển “Cầu xoay - cầu cất\"?",
+      "sourceClusters": 3
+    },
+    {
+      "id": 407,
+      "expectedSigns": 3,
+      "visualSize": "395x140",
+      "visualClusters": 3,
+      "question": "Biển nào dưới đây là biển “Kè, vực sâu phía trước”?"
+    },
+    {
+      "id": 408,
+      "expectedSigns": 3,
+      "visualSize": "395x139",
+      "visualClusters": 3,
+      "question": "Biển nào sau đây là biền “Kè, vực sâu bên đường phía bên trái”?"
+    },
+    {
+      "id": 409,
+      "expectedSigns": 3,
+      "visualSize": "851x328",
+      "visualClusters": 3,
+      "question": "Biển nào sau đây là biển “Kè, vực sâu bên đường phía bên phải”?"
+    },
+    {
+      "id": 410,
+      "expectedSigns": 3,
+      "visualSize": "401x139",
+      "visualClusters": 1,
+      "question": "Biển nào sau đây là biển “Đường trơn”?",
+      "sourceClusters": 3
+    },
+    {
+      "id": 411,
+      "expectedSigns": 3,
+      "visualSize": "397x143",
+      "visualClusters": 3,
+      "question": "Biển nào sau đây là biển “Lề đường nguy hiểm”?"
+    },
+    {
+      "id": 412,
+      "expectedSigns": 3,
+      "visualSize": "380x140",
+      "visualClusters": 3,
+      "question": "Biển nào sau đây báo trước gần tới đoạn đường đang tiến hành thi công?"
+    },
+    {
+      "id": 413,
+      "expectedSigns": 3,
+      "visualSize": "400x140",
+      "visualClusters": 3,
+      "question": "Biển nào dưới đây cảnh báo nguy hiểm đoạn đường thường xảy ra tai nạn?"
+    },
+    {
+      "id": 414,
+      "expectedSigns": 3,
+      "visualSize": "407x143",
+      "visualClusters": 1,
+      "question": "Biển nào dưới đây báo hiệu đoạn đường hay xảy ra ùn tắc giao thông?",
+      "sourceClusters": 1
+    },
+    {
+      "id": 415,
+      "expectedSigns": 2,
+      "visualSize": "372x168",
+      "visualClusters": 2,
+      "question": "Gặp biển nào người tham gia giao thông phải đi chậm và thận trọng đề phòng khả n"
+    },
+    {
+      "id": 416,
+      "expectedSigns": 3,
+      "visualSize": "820x112",
+      "visualClusters": 3,
+      "question": "Biển nào chỉ dẫn nơi bắt đầu đoạn đường dành cho người đi bộ?"
+    },
+    {
+      "id": 417,
+      "expectedSigns": 3,
+      "visualSize": "371x142",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu gần đến đoạn đường thường có trẻ em đi ngang qua?"
+    },
+    {
+      "id": 418,
+      "expectedSigns": 2,
+      "visualSize": "309x275",
+      "visualClusters": 1,
+      "question": "Gặp biển nào dưới đây người tham gia giao thông cẩn phải điều chinh tốc độ xe ch",
+      "sourceClusters": 2
+    },
+    {
+      "id": 419,
+      "expectedSigns": 2,
+      "visualSize": "309x275",
+      "visualClusters": 1,
+      "question": "Biển nào sau đây là biển “Đốc xuống nguy hiểm”?",
+      "sourceClusters": 2
+    },
+    {
+      "id": 420,
+      "expectedSigns": 2,
+      "visualSize": "293x261",
+      "visualClusters": 1,
+      "question": "Biển nào sau đây là biển “Dốc lên nguy hiểm”?",
+      "sourceClusters": 2
+    },
+    {
+      "id": 430,
+      "expectedSigns": 2,
+      "visualSize": "820x201",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu các phương tiện phải đi đúng làn đường quy định và tuân thủ tố"
+    },
+    {
+      "id": 431,
+      "expectedSigns": 2,
+      "visualSize": "820x201",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu các phương tiện phải tuân thủ tốc độ tối đa cho phép trên từng"
+    },
+    {
+      "id": 432,
+      "expectedSigns": 2,
+      "visualSize": "820x258",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu “Đường dành cho xe ô tô”?"
+    },
+    {
+      "id": 433,
+      "expectedSigns": 2,
+      "visualSize": "476x263",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu “Hết đường dành cho xe ô tô”?"
+    },
+    {
+      "id": 434,
+      "expectedSigns": 2,
+      "visualSize": "820x256",
+      "visualClusters": 2,
+      "question": "Khi gặp biển nào thì các phương tiện không được đi vào, trừ ô tô và mô tô?"
+    },
+    {
+      "id": 436,
+      "expectedSigns": 2,
+      "visualSize": "377x210",
+      "visualClusters": 2,
+      "question": "Biển nào (đặt trước ngã ba, ngã tư) cho phép xe được rẽ sang hướng khác?"
+    },
+    {
+      "id": 437,
+      "expectedSigns": 2,
+      "visualSize": "373x208",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu “Hướng đi thẳng phải theo”?"
+    },
+    {
+      "id": 438,
+      "expectedSigns": 2,
+      "visualSize": "820x204",
+      "visualClusters": 2,
+      "question": "Biển nào báo hiệu “Đường một chiều”?"
+    },
+    {
+      "id": 439,
+      "expectedSigns": 3,
+      "visualSize": "399x148",
+      "visualClusters": 3,
+      "question": "Trong các biển dưới đây biển nào là biển “Hết tốc độ tối đa cho phép”?"
+    },
+    {
+      "id": 440,
+      "expectedSigns": 3,
+      "visualSize": "399x157",
+      "visualClusters": 3,
+      "question": "Hiệu lực của biển “Tốc độ tối đa cho phép” hết tác dụng khi gặp biển nào dưới đâ"
+    },
+    {
+      "id": 441,
+      "expectedSigns": 3,
+      "visualSize": "524x154",
+      "visualClusters": 3,
+      "question": "Trong các biển dưới đây biển nào là biển “Hết tốc độ tối thiểu\"?"
+    },
+    {
+      "id": 442,
+      "expectedSigns": 3,
+      "visualSize": "399x149",
+      "visualClusters": 3,
+      "question": "Biển nào dưới đây báo hiệu hết cấm vượt?"
+    },
+    {
+      "id": 443,
+      "expectedSigns": 3,
+      "visualSize": "399x147",
+      "visualClusters": 3,
+      "question": "Trong các biển dưới đây biển nào là biển “Hết mọi lệnh cấm”?"
+    },
+    {
+      "id": 444,
+      "expectedSigns": 3,
+      "visualSize": "820x141",
+      "visualClusters": 3,
+      "question": "Biển nào cho phép được quay đầu xe đi theo hướng ngược lại khi đặt biến trước ng"
+    },
+    {
+      "id": 445,
+      "expectedSigns": 3,
+      "visualSize": "820x138",
+      "visualClusters": 3,
+      "question": "Biển nào không cho phép rẽ phải?"
+    },
+    {
+      "id": 446,
+      "expectedSigns": 2,
+      "visualSize": "820x137",
+      "visualClusters": 3,
+      "question": "Khi đến chỗ giao nhau, gặp biển nào thì người lái xe không được cho xe đi thẳng,"
+    },
+    {
+      "id": 447,
+      "expectedSigns": 2,
+      "visualSize": "820x207",
+      "visualClusters": 2,
+      "question": "Biển nào cho phép quay đầu xe?"
+    },
+    {
+      "id": 448,
+      "expectedSigns": 3,
+      "visualSize": "820x95",
+      "visualClusters": 3,
+      "question": "Biển nào chỉ dẫn tên đường trên các tuyến đường đối ngoại?"
+    },
+    {
+      "id": 451,
+      "expectedSigns": 3,
+      "visualSize": "820x135",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Đường phía trước có làn đường dành cho ô tô khách”?"
+    },
+    {
+      "id": 452,
+      "expectedSigns": 3,
+      "visualSize": "820x135",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Rẽ ra đường có làn đường dành cho ô tô khách\"?"
+    },
+    {
+      "id": 454,
+      "expectedSigns": 2,
+      "visualSize": "540x330",
+      "visualClusters": 1,
+      "question": "Biển nào chỉ dẫn cho người đi bộ sử dụng cầu vượt qua đường?",
+      "sourceClusters": 1
+    },
+    {
+      "id": 455,
+      "expectedSigns": 2,
+      "visualSize": "820x213",
+      "visualClusters": 2,
+      "question": "Biển nào chỉ dẫn cho người đi bộ sử dụng hằm chui qua đường?"
+    },
+    {
+      "id": 456,
+      "expectedSigns": 3,
+      "visualSize": "379x141",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu nơi đỗ xe cho người tàn tật?"
+    },
+    {
+      "id": 460,
+      "expectedSigns": 2,
+      "visualSize": "820x106",
+      "visualClusters": 3,
+      "question": "Biển nào chỉ dẫn địa giới hành chính giữa các thành phó, tỉnh, huyện?"
+    },
+    {
+      "id": 461,
+      "expectedSigns": 2,
+      "visualSize": "820x116",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Cầu vượt liên thông\"?"
+    },
+    {
+      "id": 463,
+      "expectedSigns": 2,
+      "visualSize": "391x149",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu “Tuyến đường cầu vượt cắt qua”?"
+    },
+    {
+      "id": 468,
+      "expectedSigns": 2,
+      "visualSize": "820x130",
+      "visualClusters": 3,
+      "question": "Biển nào báo hiệu kết thúc đường cao tốc?"
+    },
+    {
+      "id": 473,
+      "expectedSigns": 3,
+      "visualSize": "623x327",
+      "visualClusters": 3,
+      "question": "Khi di chuyển trên đường cao tốc, gặp biển nào thì người lái xe đi theo hướng bê"
+    },
+    {
+      "id": 474,
+      "expectedSigns": 3,
+      "visualSize": "820x323",
+      "visualClusters": 3,
+      "question": "Khi di chuyển trên đường cao tốc, gặp biển nào thì người lái xe đi theo hướng bê"
+    },
+    {
+      "id": 475,
+      "expectedSigns": 3,
+      "visualSize": "820x323",
+      "visualClusters": 3,
+      "question": "Khi di chuyển trên đường cao tốc, gặp biển nào thì người lái xe đi được cả hai h"
+    },
+    {
+      "id": 476,
+      "expectedSigns": 3,
+      "visualSize": "820x300",
+      "visualClusters": 3,
+      "question": "Khi di chuyên trên đường cao tốc, gặp biển nào người lái xe phải chú ý đổi hướng"
+    },
+    {
+      "id": 477,
+      "expectedSigns": 3,
+      "visualSize": "820x193",
+      "visualClusters": 3,
+      "question": "Vạch mũi tên chỉ hướng trên mặt đường nào dưới đây cho phép xe chỉ được đi thẳng"
+    },
+    {
+      "id": 478,
+      "expectedSigns": 3,
+      "visualSize": "820x81",
+      "visualClusters": 3,
+      "question": "Vạch kẻ đường nào dưới đây là vạch phân chia các làn xe cùng chiều?"
+    },
+    {
+      "id": 479,
+      "expectedSigns": 3,
+      "visualSize": "820x79",
+      "visualClusters": 1,
+      "question": "Vạch kè đường nào dưới đây là vạch phân chia hai chiều xe chạy (vạch tìm đường),",
+      "sourceClusters": 1
+    },
+    {
+      "id": 480,
+      "expectedSigns": 3,
+      "visualSize": "724x130",
+      "visualClusters": 1,
+      "question": "Vạch kẻ đường nào dưới đây là vạch phân chia hai chiều xe chạy (vạch tim đường)?",
+      "sourceClusters": 1
+    },
+    {
+      "id": 483,
+      "expectedSigns": 3,
+      "visualSize": "620x284",
+      "visualClusters": 1,
+      "question": "Khi gặp vạch kẻ đường nào các xe được phép đè vạch?",
+      "sourceClusters": 3
+    }
+  ]
+}

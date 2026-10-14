@@ -62,6 +62,8 @@ export const TYPO_MAP = [
   { re: /coc tiêu/g, fix: 'cọc tiêu', reason: 'OCR mất dấu (Q17)' },
   { re: /cùng cắp/g, fix: 'cùng cấp', reason: 'OCR sai dấu thuật ngữ "đường cùng cấp" (Q390, Q491, Q493, Q496, Q501, Q504)' },
   { re: /\bcâp\b/g, fix: 'cấp', reason: 'OCR thiếu dấu (Q506)' },
+  { re: /\bcắp\b/g, fix: 'cấp', reason: 'OCR sai dấu thanh thuật ngữ "cấp" (cấp phép / khẩn cấp / cấp cứu / cung cấp / sát hạch cấp GPLX) — 22 câu Q19,30,41,77,79,105,110,111,177,178,185,206,252,258,259,282,297,298,299,304,464,471; đối soát EXT id 250,276,291,292,296 + tiếng Việt chuẩn không có từ cắp trong các ngữ cảnh này' },
+  { re: /\bth[ắẳ]m\b(?=\s+quyền)/g, fix: 'thẩm', reason: 'OCR sai dấu thuật ngữ "thẩm quyền" (Q19 "thắm quyền", Q77 "thẳm quyền")' },
   { re: /ngược chiêu/g, fix: 'ngược chiều', reason: 'OCR nhầm (Q117, Q329, Q545)' },
   { re: /quay đâu/g, fix: 'quay đầu', reason: 'OCR sai dấu (Q41, Q323)' },
   { re: /Cám đổ/g, fix: 'Cấm đỗ', reason: 'OCR tên biển "Cấm đỗ xe" (Q557)' },

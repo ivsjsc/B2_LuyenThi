@@ -495,10 +495,10 @@
     "options": [
       "Diễn ra trên đường phố không có người qua lại.",
       "Được người dân ủng hộ.",
-      "Được cơ quan có thắm quyền cắp phép."
+      "Được cơ quan có thẩm quyền cấp phép."
     ],
     "correctIndex": 2,
-    "explanation": "Cuộc đua xe cần cắp phép.",
+    "explanation": "Cuộc đua xe cần cấp phép.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -796,7 +796,7 @@
       "Không bị nghiêm cấm.",
       "Không bị nghiêm cấm khi rắt vội.",
       "Bị nghiêm cấm.",
-      "Không bị nghiêm cấm khi khẩn cắp."
+      "Không bị nghiêm cấm khi khẩn cấp."
     ],
     "correctIndex": 2,
     "explanation": null,
@@ -1095,7 +1095,7 @@
     "question": "Bạn đang lái xe trong khu dân cư, có đông xe qua lại, néu muốn quay đầu xe bạn cần làm gì để tránh ùn tắc và đảm bảo an toàn giao thông?",
     "options": [
       "bi tiếp đến điểm giao cắt gần nhất hoặc nơi có biển bảo cho phép quay đầu xe.",
-      "Bắm đèn khẩn cắp và quay đầu xe từ từ bảo đảm an toàn.",
+      "Bắm đèn khẩn cấp và quay đầu xe từ từ bảo đảm an toàn.",
       "Bắm còi liên tục khi quay đầu xe để cảnh báo các xe khác.",
       "Nhờ một người ra hiệu giao thông trên đường chậm lại trước khi quay đầu."
     ],
@@ -2084,7 +2084,7 @@
     "number": 77,
     "question": "Khi dạy thực hành lái xe, giáo viên phải mang theo các loại giấy tờ gì dưới đây?",
     "options": [
-      "Phải mang theo phủ hiệu “Giáo viên dạy lái xe\", giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường còn hiệu lực, giầy phép xe tập lái do cơ quan có thẳm quyền cắp còn hiệu lực.",
+      "Phải mang theo phủ hiệu “Giáo viên dạy lái xe\", giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường còn hiệu lực, giầy phép xe tập lái do cơ quan có thẩm quyền cấp còn hiệu lực.",
       "Phải mang theo phù hiệu “học viên tập lái xe\" và kế hoạch học tập của khóa học.",
       "Phải mang theo giấy chứng nhận Giáo viên dạy thực hành lái xe, biên lai thu phí bảo trì đường bộ."
     ],
@@ -2136,7 +2136,7 @@
   {
     "id": 79,
     "number": 79,
-    "question": "Việc sát hạch cắp giấy phép lái xe ô tô phải thực hiện ở đâu và như thế nào?",
+    "question": "Việc sát hạch cấp giấy phép lái xe ô tô phải thực hiện ở đâu và như thế nào?",
     "options": [
       "Tại các cơ sở đảo tạo lái xe có đủ điều kiện và phải bảo đảm công khai, minh bạch.",
       "Tại sân tập lái của cơ sở đào tạo lái xe và phải đảm bảo công khai, minh bạch.",
@@ -2845,13 +2845,13 @@
     "number": 105,
     "question": "Xe quá tải trọng, quá khổ giới hạn tham gia giao thông cản tuân thủ quy định nào ghi ở dưới đây?",
     "options": [
-      "Phải được cơ quan quản lý đường bộ có thẩm quyền cắp phép và phải thực hiện các biện pháp bắt buộc để bảo vệ đường bộ, bảo đảm an toàn giao thông.",
+      "Phải được cơ quan quản lý đường bộ có thẩm quyền cấp phép và phải thực hiện các biện pháp bắt buộc để bảo vệ đường bộ, bảo đảm an toàn giao thông.",
       "Chủ phương tiện và lái xe chỉ cần thực hiện biện pháp để hạn chế việc gây hư hại đường bộ.",
       "Được tham gia giao thông trên đường rộng.",
       "Chỉ được tham gia giao thông vào ban đêm."
     ],
     "correctIndex": 0,
-    "explanation": "Xe quá tải trọng phải do cơ quan quản lý đường bộ cắp phép.",
+    "explanation": "Xe quá tải trọng phải do cơ quan quản lý đường bộ cấp phép.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -2981,7 +2981,7 @@
     "number": 110,
     "question": "Người điều khiển xe mô tô hai bánh, xe gắn máy được phép chờ tối đa 2 người trong những trường hợp nào?",
     "options": [
-      "Chở người bệnh đi cắp cứu; trẻ em dưới 14 tuổi.",
+      "Chở người bệnh đi cấp cứu; trẻ em dưới 14 tuổi.",
       "Áp giải người có hành vi vi phạm pháp luật.",
       "Cả ở 1 và ứ 2"
     ],
@@ -3009,7 +3009,7 @@
     "question": "Người điều khiển xe mô tô hai bánh, xe gắn máy không được thực hiện những hành vi nào dưới đây?",
     "options": [
       "Đi vào phân đường dành cho người đi bộ và phương tiện khác; sử dụng ô, điện thoại di động, thiết bị lâm thanh (trữ thiết bị trợ thính), đi xe dân hàng ngang.",
-      "Chở 02 người; trong đó, có người bệnh đi cắp cứu hoặc trẻ em dưới 14 tuổi hoặc áp giải người có hành vi vi phạm pháp luật.",
+      "Chở 02 người; trong đó, có người bệnh đi cấp cứu hoặc trẻ em dưới 14 tuổi hoặc áp giải người có hành vi vi phạm pháp luật.",
       "Điều khiển phương tiện tham gia giao thông trên đường tỉnh lộ hoặc quốc lộ."
     ],
     "correctIndex": 0,
@@ -4808,7 +4808,7 @@
     "number": 177,
     "question": "Người kinh doanh vận tải hàng hóa có các quyền gì ở dưới đây?",
     "options": [
-      "Yêu cầu người thuê vận tải cung cắp thông tin cần thiết vẻ hàng hóa để ghi vào giấy vận chuyển và có.",
+      "Yêu cầu người thuê vận tải cung cấp thông tin cần thiết vẻ hàng hóa để ghi vào giấy vận chuyển và có.",
       "Yêu cầu xếp hàng hóa vận chuyển trên xe vượt quá chiều cao quy định nhưng phải được chẳng buộc.",
       "Yêu cầu xếp hàng hóa vượt tải trọng 109%."
     ],
@@ -4835,7 +4835,7 @@
     "number": 178,
     "question": "Người kinh doanh vận tải hàng hóa có các nghĩa vụ gì dưới đây?",
     "options": [
-      "Cung cắp phương tiện và thực hiện thời gian, địa điểm giao hàng hóa cho người nhận hàng theo điều kiện của người kinh doanh vận tải; chịu trách nhiệm về hậu quả mà người làm công, người đại diện gây.",
+      "Cung cấp phương tiện và thực hiện thời gian, địa điểm giao hàng hóa cho người nhận hàng theo điều kiện của người kinh doanh vận tải; chịu trách nhiệm về hậu quả mà người làm công, người đại diện gây.",
       "Bồi thường thiệt hại cho người thuê vận tải do mắt mát, hư hỏng hàng hóa xảy ra trong quá trình vận tải từ lúc nhận hàng đến lúc giao hàng; bồi thường thiệt hại do người làm công, người đại diện gây ra.",
       "Cả ý 1 và ý2."
     ],
@@ -5024,7 +5024,7 @@
     "number": 185,
     "question": "Xe vận chuyến hàng nguy hiểm phải chấp hành những quy định nào dưới đây?",
     "options": [
-      "Phải có giấy phép do cơ quan có thẩm quyền cắp, xe vận chuyển hàng nguy hiểm không được dừng.",
+      "Phải có giấy phép do cơ quan có thẩm quyền cấp, xe vận chuyển hàng nguy hiểm không được dừng.",
       "Phải được chuyên chở trên xe chuyên dùng để vận chuyển hàng nguy hiểm; xe vận chuyển hàng nguy.",
       "Cả ý 1 và ý 2."
     ],
@@ -5586,7 +5586,7 @@
     "number": 206,
     "question": "Khi xảy ra tai nạn giao thông, người lái xe và người có mặt tại hiện trường vụ tai nạn phải thực hiện các công việc gì dưới đây?",
     "options": [
-      "Đặt các biển cảnh báo hoặc vật báo hiệu ở phía trước và phía sau hiện trường xảy ra tai nạn để cảnh báo: kiểm tra khả năng xảy ra hỏa hoan do nhiên liêu bị rò rỉ; bảo về hiên trường vu tai nan và cắp cửu.",
+      "Đặt các biển cảnh báo hoặc vật báo hiệu ở phía trước và phía sau hiện trường xảy ra tai nạn để cảnh báo: kiểm tra khả năng xảy ra hỏa hoan do nhiên liêu bị rò rỉ; bảo về hiên trường vu tai nan và cấp cửu.",
       "Đặt các biển cảnh báo hoặc vật báo hiệu ở phía trên nóc xe xảy ra tai nạn để cảnh báo; kiểm tra khả người bị thương.",
       "Cả ý 1 và ý2."
     ],
@@ -6823,7 +6823,7 @@
     "number": 252,
     "question": "Khi điều khiển ô tô gặp mưa to hoặc sương mù, người lái xe phải làm gì để đảm bảo an toàn?",
     "options": [
-      "Bật đèn chiều gần và đèn vàng, điều khiển gạt nước điều khiển ô tô đi với tốc độ chậm để có thể quan sát được; tìm chỗ an toàn dừng xe, bật đèn dừng khẩn cắp báo hiệu cho các xe khác biết.",
+      "Bật đèn chiều gần và đèn vàng, điều khiển gạt nước điều khiển ô tô đi với tốc độ chậm để có thể quan sát được; tìm chỗ an toàn dừng xe, bật đèn dừng khẩn cấp báo hiệu cho các xe khác biết.",
       "Bật đèn chiếu xa và đèn vàng, điều khiển gạt nước, tăng tốc độ, điều khiển ô tô qua khỏi khu vực mưa.",
       "Tăng tốc độ, bật đèn pha vượt qua xe chạy phía trước."
     ],
@@ -6982,14 +6982,14 @@
   {
     "id": 258,
     "number": 258,
-    "question": "Người lái xe được dừng xe, đỗ xe trên làn dừng khẩn cắp của đường cao tốc trong trường hợp nào dưới đây?",
+    "question": "Người lái xe được dừng xe, đỗ xe trên làn dừng khẩn cấp của đường cao tốc trong trường hợp nào dưới đây?",
     "options": [
-      "Xe gặp sự có, tai nạn, hoặc trường hợp khẩn cắp không thể di chuyển bình thường.",
+      "Xe gặp sự có, tai nạn, hoặc trường hợp khẩn cấp không thể di chuyển bình thường.",
       "Đổ nghĩ ngơi, đi vệ sinh, chụp ảnh, làm việc riêng...",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 0,
-    "explanation": "Trên cao tốc chỉ được dừng xe ở làn khẩn cắp khi xe gặp sự cố.",
+    "explanation": "Trên cao tốc chỉ được dừng xe ở làn khẩn cấp khi xe gặp sự cố.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -7009,7 +7009,7 @@
   {
     "id": 259,
     "number": 259,
-    "question": "Trong trường hợp bắt khả kháng, khi dừng xe, đỗ xe trên làn dừng khẩn cắp của đường cao tốc người lái xe phải xử lý như thế nào dưới đây là đúng quy tắc giao thông?",
+    "question": "Trong trường hợp bắt khả kháng, khi dừng xe, đỗ xe trên làn dừng khẩn cấp của đường cao tốc người lái xe phải xử lý như thế nào dưới đây là đúng quy tắc giao thông?",
     "options": [
       "Bật đèn cảnh báo sự cố, di chuyển phương tiện đến vị trí sát lề đường.",
       "Sử dụng các thiết bị cảnh báo như chóp nón, biển báo, đèn chớp... đặt phía sau xe để cảnh báo các phương tiện.",
@@ -7635,8 +7635,8 @@
     "number": 282,
     "question": "Công dụng của hệ thống bôi trơn đối với động cơ ô tô?",
     "options": [
-      "Cung cắp một lượng dầu bôi trơn đủ và sạch dưới áp suất nhất định đi bôi trơn cho các chỉ tiết của động cơ đề giảm ma sát, giảm mài mòn, làm kín, làm sạch, làm mát và chồng gỉ.",
-      "Cung cắp một lượng nhiên liệu đầy đủ và sạch để cho động cơ ô tô hoạt động.",
+      "Cung cấp một lượng dầu bôi trơn đủ và sạch dưới áp suất nhất định đi bôi trơn cho các chỉ tiết của động cơ đề giảm ma sát, giảm mài mòn, làm kín, làm sạch, làm mát và chồng gỉ.",
+      "Cung cấp một lượng nhiên liệu đầy đủ và sạch để cho động cơ ô tô hoạt động.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 0,
@@ -8047,7 +8047,7 @@
       "Giúp người lái xe kịp thời tạo xung lực tối đa lên hệ thống phanh trong khoảnh khắc đầu tiên của tình huồng khẳn cấp.",
       "Ôn định chuyển động của xe ô tô khi đi vào đường vòng.",
       "Hỗ trợ người lái xe khởi hành ngang dốc.",
-      "Đả tích trữ điện năng, cung cắp cho các phụ tải khi máy phát chưa làm việc."
+      "Đả tích trữ điện năng, cung cấp cho các phụ tải khi máy phát chưa làm việc."
     ],
     "correctIndex": 3,
     "explanation": "Ắc quy để tích trữ điện năng,",
@@ -8072,10 +8072,10 @@
     "number": 298,
     "question": "Máy phát điện được trang bị trên xe ô tô có tác dụng gì?",
     "options": [
-      "Để phát điện năng cung cắp cho các phụ tải làm việc và nạp điện cho ắc quy.",
+      "Để phát điện năng cung cấp cho các phụ tải làm việc và nạp điện cho ắc quy.",
       "Ôn định chuyển động của xe ô tô khi đi vào đường vòng.",
       "Hỗ trợ người lái xe khởi hành ngang dốc.",
-      "Để tích trữ điện năng và cung cắp điện cho các phụ tải làm việc."
+      "Để tích trữ điện năng và cung cấp điện cho các phụ tải làm việc."
     ],
     "correctIndex": 0,
     "explanation": "Máy phát điện để phát điện năng.",
@@ -8101,7 +8101,7 @@
     "question": "Dây đai an toàn được trang bị trên xe ô tô có tác dụng gì dưới đây?",
     "options": [
       "Giữ chặt người lái và hành khách trên ghế ngồi khi xe ô tô đột ngột dừng lại",
-      "Để tích trữ điện năng và cung cắp điện cho các phụ tải làm việc."
+      "Để tích trữ điện năng và cung cấp điện cho các phụ tải làm việc."
     ],
     "correctIndex": 0,
     "explanation": "Dây đai giữ chặt người lái và hành khách trên ghế ngồi",
@@ -8240,7 +8240,7 @@
     "options": [
       "Thay lốp xe.",
       "Chữa cháy trong các trường hợp hỏa hoạn.",
-      "Phả cửa kính xe ô tô trong các trường hợp khẩn cắp.",
+      "Phả cửa kính xe ô tô trong các trường hợp khẩn cấp.",
       "Cảm máu cho người bị nạn."
     ],
     "correctIndex": 1,
@@ -12576,7 +12576,7 @@
     "number": 464,
     "question": "Biển báo dưới đây có ý nghĩa gì?",
     "options": [
-      "Chỉ dẫn khoảng cách đến làn đường cứu nạn (làn thoát xe khẩn cắp).",
+      "Chỉ dẫn khoảng cách đến làn đường cứu nạn (làn thoát xe khẩn cấp).",
       "Báo hiệu đường cụt phía trước.",
       "Báo hiệu nút giao gần nhất phía trước",
       "Bảo hiệu trạm dừng nghỉ phía trước."
@@ -12765,7 +12765,7 @@
     "options": [
       "Xăng dâu, ăn uống, thông tin, sửa chữa xe.",
       "Xăng dầu, ăn uống, nhà nghỉ, sửa chữa xe.",
-      "Xăng dầu, ăn uống, cắp cứu, sửa chữa xe."
+      "Xăng dầu, ăn uống, cấp cứu, sửa chữa xe."
     ],
     "correctIndex": 0,
     "explanation": null,

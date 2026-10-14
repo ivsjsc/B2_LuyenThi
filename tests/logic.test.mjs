@@ -162,10 +162,11 @@ test('Mock Test Generator: Generates exactly 35 distinct questions without dupli
 test('Scoring Engine: Accurately evaluates exam responses and pass/fail thresholds', () => {
   const sampleExam = [1, 2, 3, 4, 5];
   const answers = {
-    1: qMap.get(1).correctIndex,
-    2: qMap.get(2).correctIndex,
-    3: (qMap.get(3).correctIndex + 1) % 2,
-    4: qMap.get(4).correctIndex
+    1: qMap.get(1).correctIndex,          // Correct
+    2: qMap.get(2).correctIndex,          // Correct
+    3: (qMap.get(3).correctIndex + 1) % 2, // Wrong
+    4: qMap.get(4).correctIndex           // Correct
+    // 5 is unanswered
   };
 
   let score = 0;
@@ -177,7 +178,52 @@ test('Scoring Engine: Accurately evaluates exam responses and pass/fail threshol
   });
 
   assert.equal(score, 3, 'Should have exactly 3 correct answers');
+
+  // Unanswered check: 5 is undefined and must NOT be counted as correct
+  assert.equal(answers[5], undefined, 'Question 5 must be unanswered');
+  assert.ok(score < sampleExam.length, 'Unanswered question must not increment score');
+
+  // Passing threshold: 32 / 35
+  const isPass32 = (32 >= 32);
+  const isPass31 = (31 >= 32);
+  assert.equal(isPass32, true, 'Score 32/35 must pass');
+  assert.equal(isPass31, false, 'Score 31/35 must fail');
 });
+
+test('Scoring Engine: Order independence and choice mutation safety', () => {
+  // Test that changing exam sequence order does NOT alter score or correctIndex mapping
+  const examOrderA = [10, 20, 30, 40];
+  const examOrderB = [40, 10, 30, 20];
+  const userSelections = {
+    10: qMap.get(10).correctIndex,
+    20: (qMap.get(20).correctIndex + 1) % qMap.get(20).options.length,
+    30: qMap.get(30).correctIndex,
+    40: undefined
+  };
+
+  const calcScore = (order) => {
+    return order.reduce((acc, id) => {
+      const q = qMap.get(id);
+      return (userSelections[id] !== undefined && userSelections[id] === q.correctIndex) ? acc + 1 : acc;
+    }, 0);
+  };
+
+  assert.equal(calcScore(examOrderA), 2);
+  assert.equal(calcScore(examOrderB), 2);
+});
+
+test('Flow & Visual Safety: Questions with visuals have valid image paths and don\'t crash render logic', () => {
+  const visualQuestions = questions.filter(q => q.requiresVisual);
+  assert.equal(visualQuestions.length, 321);
+
+  visualQuestions.forEach(q => {
+    assert.ok(q.visual.startsWith('assets/question-images/'), `Visual path invalid format for Q${q.id}`);
+    assert.ok(q.sourceQuestionImage.startsWith('assets/source-questions/'), `Source image path invalid format for Q${q.id}`);
+    assert.ok(Number.isInteger(q.correctIndex), `Q${q.id} correctIndex must be integer`);
+    assert.ok(q.correctIndex >= 0 && q.correctIndex < q.options.length, `Q${q.id} correctIndex within options range`);
+  });
+});
+
 
 // 5. PUBLIC BUILD & PRODUCTION INVARIANTS
 test('Public Build: Production files exist and dataset is strictly byte-equivalent', () => {

@@ -950,26 +950,160 @@ function onSearchChange(val) {
 // ----------------------------------------------------
 // LIGHTBOX & MODALS
 // ----------------------------------------------------
+// Fullscreen image viewer: pinch / wheel / double-tap / +- buttons to zoom, drag to pan,
+// tap background, ✕, Esc or Back button to close.
+const LB = { scale: 1, x: 0, y: 0, min: 1, max: 6, img: null, stage: null, pushed: false, keyHandler: null };
+
+function lbApply(animate) {
+  if (!LB.img) return;
+  // Clamp pan so image doesn't drift off-screen
+  if (LB.scale <= 1) { LB.x = 0; LB.y = 0; }
+  else if (LB.stage) {
+    const r = LB.stage.getBoundingClientRect();
+    const w = LB.img.offsetWidth * LB.scale, h = LB.img.offsetHeight * LB.scale;
+    const mx = Math.max(0, (w - r.width) / 2), my = Math.max(0, (h - r.height) / 2);
+    LB.x = Math.min(mx, Math.max(-mx, LB.x));
+    LB.y = Math.min(my, Math.max(-my, LB.y));
+  }
+  LB.img.style.transition = animate ? 'transform 0.2s ease' : 'none';
+  LB.img.style.transform = `translate(${LB.x}px, ${LB.y}px) scale(${LB.scale})`;
+  const lbl = document.getElementById('lb-zoom-label');
+  if (lbl) lbl.textContent = Math.round(LB.scale * 100) + '%';
+}
+
+function lbZoomTo(newScale, cx, cy, animate) {
+  newScale = Math.min(LB.max, Math.max(LB.min, newScale));
+  if (cx !== undefined && LB.stage) {
+    // Keep point (cx, cy) fixed while zooming
+    const r = LB.stage.getBoundingClientRect();
+    const px = cx - (r.left + r.width / 2), py = cy - (r.top + r.height / 2);
+    const k = newScale / LB.scale;
+    LB.x = px - (px - LB.x) * k;
+    LB.y = py - (py - LB.y) * k;
+  }
+  LB.scale = newScale;
+  lbApply(animate);
+}
+
+function lightboxZoom(dir) {
+  if (dir === 0) { LB.scale = 1; lbApply(true); return; }
+  lbZoomTo(LB.scale * (dir > 0 ? 1.5 : 1 / 1.5), undefined, undefined, true);
+}
+
+function lbBindGestures(stage) {
+  const pts = new Map();
+  let startDist = 0, startScale = 1, startMid = null, lastPan = null, moved = false, lastTap = 0;
+
+  stage.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('.lb-toolbar, .lightbox-close')) return;
+    stage.setPointerCapture(e.pointerId);
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    moved = false;
+    if (pts.size === 2) {
+      const [a, b] = [...pts.values()];
+      startDist = Math.hypot(a.x - b.x, a.y - b.y);
+      startScale = LB.scale;
+      startMid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+    } else {
+      lastPan = { x: e.clientX, y: e.clientY };
+    }
+  });
+
+  stage.addEventListener('pointermove', (e) => {
+    if (!pts.has(e.pointerId)) return;
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pts.size === 2) {
+      const [a, b] = [...pts.values()];
+      const d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (startDist > 0) lbZoomTo(startScale * (d / startDist), startMid.x, startMid.y, false);
+      moved = true;
+    } else if (pts.size === 1 && lastPan) {
+      const dx = e.clientX - lastPan.x, dy = e.clientY - lastPan.y;
+      if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+      if (LB.scale > 1) { LB.x += dx; LB.y += dy; lbApply(false); }
+      lastPan = { x: e.clientX, y: e.clientY };
+    }
+  });
+
+  const end = (e) => {
+    if (!pts.has(e.pointerId)) return;
+    pts.delete(e.pointerId);
+    if (pts.size === 1) { lastPan = { ...[...pts.values()][0] }; startDist = 0; return; }
+    if (pts.size > 0 || moved || e.type === 'pointercancel') return;
+    // Tap handling
+    const now = Date.now();
+    if (now - lastTap < 300) {
+      lastTap = 0;
+      if (LB.scale > 1) { LB.scale = 1; lbApply(true); } else lbZoomTo(2.5, e.clientX, e.clientY, true);
+      return;
+    }
+    lastTap = now;
+    setTimeout(() => {
+      // Single tap (not part of a double-tap) at 100% closes viewer
+      if (lastTap === now && LB.scale <= 1) closeLightbox();
+    }, 300);
+  };
+  stage.addEventListener('pointerup', end);
+  stage.addEventListener('pointercancel', end);
+
+  stage.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    lbZoomTo(LB.scale * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX, e.clientY, false);
+  }, { passive: false });
+}
+
 function openLightbox(imgSrc) {
   const container = document.getElementById('modal-container');
   if (!container) return;
 
   container.innerHTML = `
-    <div class="modal-overlay" onclick="closeLightbox(event)">
-      <div class="lightbox-content">
-        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Đóng">✕</button>
-        <img class="lightbox-img" src="${escapeHtml(imgSrc)}" alt="Phóng to hình ảnh">
+    <div class="lb-overlay" role="dialog" aria-modal="true" aria-label="Xem ảnh toàn màn hình">
+      <div class="lb-stage" id="lb-stage">
+        <img class="lb-img" id="lb-img" src="${escapeHtml(imgSrc)}" alt="Phóng to hình ảnh" draggable="false">
       </div>
+      <button class="lightbox-close" id="lb-close" onclick="closeLightbox()" aria-label="Đóng">✕</button>
+      <div class="lb-toolbar">
+        <button class="lb-btn" id="lb-zoom-out" onclick="lightboxZoom(-1)" aria-label="Thu nhỏ">−</button>
+        <button class="lb-btn lb-label" id="lb-zoom-label" onclick="lightboxZoom(0)" aria-label="Về 100%">100%</button>
+        <button class="lb-btn" id="lb-zoom-in" onclick="lightboxZoom(1)" aria-label="Phóng to">+</button>
+      </div>
+      <div class="lb-hint">Chụm 2 ngón / chạm đúp để zoom • Chạm 1 lần hoặc ✕ để thoát</div>
     </div>
   `;
+
+  LB.scale = 1; LB.x = 0; LB.y = 0;
+  LB.img = document.getElementById('lb-img');
+  LB.stage = document.getElementById('lb-stage');
+  document.body.style.overflow = 'hidden';
+  lbBindGestures(LB.stage);
+  lbApply(false);
+
+  LB.keyHandler = (e) => {
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === '+' || e.key === '=') lightboxZoom(1);
+    else if (e.key === '-') lightboxZoom(-1);
+  };
+  document.addEventListener('keydown', LB.keyHandler);
+
+  // Android/browser Back button closes viewer
+  try { history.pushState({ lightbox: true }, ''); LB.pushed = true; } catch (_) { LB.pushed = false; }
+  window.addEventListener('popstate', lbOnPop);
 }
 
-function closeLightbox(e) {
-  if (e && e.target && !e.target.classList.contains('modal-overlay') && !e.target.classList.contains('lightbox-close')) {
-    return;
-  }
+function lbOnPop() {
+  LB.pushed = false;
+  closeLightbox();
+}
+
+function closeLightbox() {
   const container = document.getElementById('modal-container');
+  if (!LB.img) return;
   if (container) container.innerHTML = '';
+  LB.img = null; LB.stage = null;
+  document.body.style.overflow = '';
+  if (LB.keyHandler) document.removeEventListener('keydown', LB.keyHandler);
+  window.removeEventListener('popstate', lbOnPop);
+  if (LB.pushed) { LB.pushed = false; history.back(); }
 }
 
 // Data Management Modal (Export, Import, Reset)
@@ -1266,6 +1400,7 @@ window.setFilterTab = setFilterTab;
 window.onSearchChange = onSearchChange;
 window.openLightbox = openLightbox;
 window.closeLightbox = closeLightbox;
+window.lightboxZoom = lightboxZoom;
 window.openDataModal = openDataModal;
 window.closeDataModal = closeDataModal;
 window.openConfirmModal = openConfirmModal;

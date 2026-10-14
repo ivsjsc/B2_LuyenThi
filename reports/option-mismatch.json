@@ -1,0 +1,5652 @@
+[
+  {
+    "n": 1,
+    "curCov": 0.88,
+    "best": "ext#1",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 2,
+    "curCov": 0.99,
+    "best": "baseline",
+    "bestCov": 0.99,
+    "status": "OK"
+  },
+  {
+    "n": 3,
+    "curCov": 0.87,
+    "best": "ext#3",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 4,
+    "curCov": 0.99,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 5,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 6,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Là người điều khiển xe cơ giới.",
+      "Là người điều khiển xe thô sơ.",
+      "Là người điều khiển xe máy chuyên dùng tham gia giao thông đường bộ."
+    ],
+    "to": [
+      "Là người điều khiển xe cơ giới",
+      "Là người điều khiển xe thô sơ.",
+      "Là người điều khiển xe có súc vật kéo."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 7,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 8,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 9,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 10,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 11,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 12,
+    "curCov": 0.43,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "FIXED",
+    "from": [
+      "Người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ.",
+      "Người điều khiển, dẫn dắt súc vật; người đi bộ trên đường bộ.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Người điều khiển xe cơ giới, người điều khiển xe thô sơ.",
+      "Người điều khiển xe máy chuyên dùng tham gia giao thông đường bộ.",
+      "Cảý 1 vàý2"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 13,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 14,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 15,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "OK"
+  },
+  {
+    "n": 16,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 17,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 18,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 19,
+    "curCov": 0.94,
+    "best": "ext#21",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 20,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 21,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 22,
+    "curCov": 0.81,
+    "best": "ext#24",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 23,
+    "curCov": 0.99,
+    "best": "baseline",
+    "bestCov": 0.99,
+    "status": "OK"
+  },
+  {
+    "n": 24,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 25,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 26,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 27,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 28,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "FIXED",
+    "from": [
+      "Được phép.",
+      "Nếu phương tiện được kéo, đẩy có khối lượng nhỏ hơn phương tiện của mình.",
+      "Tùy trường hợp.",
+      "Không được phép."
+    ],
+    "to": [
+      "bi về phía bên trái.",
+      "Đi về phía bên phải.",
+      "Đi ở giữa."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 29,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 30,
+    "curCov": 0.68,
+    "best": "baseline",
+    "bestCov": 0.68,
+    "status": "OK"
+  },
+  {
+    "n": 31,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 32,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 33,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 34,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 35,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 36,
+    "curCov": 0.99,
+    "best": "baseline",
+    "bestCov": 0.99,
+    "status": "OK"
+  },
+  {
+    "n": 37,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 38,
+    "curCov": 0.3,
+    "best": "baseline",
+    "bestCov": 0.99,
+    "status": "FIXED",
+    "from": [
+      "Chỉ được quay đầu xe ở nơi đường giao nhau và nơi có biển báo cho phép quay đầu xe.",
+      "Chưa được quay đầu xe ở nơi đường hẹp.",
+      "Không được quay đầu xe tại nơi đường hẹp, trên cầu, gầm cầu vượt, trong hầm đường bộ, trên đoạn đường bộ giao nhau cùng mức với đường sắt.",
+      "Cả ý 1 và ý 3."
+    ],
+    "to": [
+      "Không được vượt.",
+      "Được vượt khi đang đi trên cầu.",
+      "Được phép vượt khi đi qua nơi giao nhau có ít phương tiện cùng tham gia giao thông.",
+      "Được vượt khi đảm bảo an toàn."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 39,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 40,
+    "curCov": 0.73,
+    "best": "ext#55",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 41,
+    "curCov": 0.63,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "FIXED",
+    "from": [
+      "Đi tiếp đến điểm giao cắt gần nhất hoặc nơi có biển báo cho phép quay đầu xe.",
+      "Bấm còi cảnh báo các xe phía sau rồi quay đầu xe.",
+      "Quan sát an toàn rồi lùi xe quay đầu."
+    ],
+    "to": [
+      "bi tiếp đến điểm giao cắt gần nhất hoặc nơi có biển bảo cho phép quay đầu xe.",
+      "Bắm đèn khẩn cắp và quay đầu xe từ từ bảo đảm an toàn.",
+      "Bắm còi liên tục khi quay đầu xe để cảnh báo các xe khác.",
+      "Nhờ một người ra hiệu giao thông trên đường chậm lại trước khi quay đầu."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 42,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "OK"
+  },
+  {
+    "n": 43,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 44,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 45,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 46,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 47,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 48,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 49,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 50,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 51,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 52,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 53,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 54,
+    "curCov": 0.69,
+    "best": "baseline",
+    "bestCov": 0.69,
+    "status": "OK"
+  },
+  {
+    "n": 55,
+    "curCov": 0.5,
+    "best": "baseline",
+    "bestCov": 0.5,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O 16 tuổi.",
+      "® 18Oắi",
+      "O17 tuổi."
+    ],
+    "current": [
+      "16 tuổi.",
+      "18 tuổi.",
+      "17uuổi."
+    ]
+  },
+  {
+    "n": 56,
+    "curCov": 0.54,
+    "best": "baseline",
+    "bestCov": 0.54,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O23 tuổi.",
+      "O 24 tuổi.",
+      "®27O4äi.",
+      "“Na nuin"
+    ],
+    "current": [
+      "23 tuổi.",
+      "24 tuổi.",
+      "27 tuổi.",
+      "30 tuổi."
+    ]
+  },
+  {
+    "n": 57,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 58,
+    "curCov": 0.56,
+    "best": "baseline",
+    "bestCov": 0.56,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O23 tuổi.",
+      "®243i.",
+      "O22 tuổi.",
+      "O 18 tuổi."
+    ],
+    "current": [
+      "23 tuổi.",
+      "24 tuổi.",
+      "22 tuổi.",
+      "18 tuổi."
+    ]
+  },
+  {
+    "n": 59,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 60,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 61,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0.71,
+    "status": "FIXED",
+    "from": [
+      "Được phép.",
+      "Chỉ được kéo trên đoạn đường vắng.",
+      "Không được phép."
+    ],
+    "to": [
+      "Xe mô tô có dung tích xi-lanh từ 50 cm3 đến dưới 175 cm3.",
+      "Xe mô tô ba bánh dành cho người khuyết tật.",
+      "Cả ý 1 và ÿ 2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 62,
+    "curCov": 0.7,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "FIXED",
+    "from": [
+      "Xe mô tô ba bánh.",
+      "Khi cơ quan có thẩm quyền cấp giấy phép lái xe phát hiện người lái xe có hành vi gian dối để được cấp giấy phép lái xe.",
+      "Các loại máy kéo nhỏ có trọng tải đến 1.000 kg."
+    ],
+    "to": [
+      "Xe mô tô ba bánh.",
+      "Xe mô tô hai bánh có dung tích xi lanh từ 175 cm3 trở lên và các loại xe quy định cho giấy phép lái xe",
+      "Các loại máy kéo nhỏ có trọng tải đến 1.000 kg."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 63,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 64,
+    "curCov": 0.22,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "FIXED",
+    "from": [
+      "Xe mô tô có dung tích xi-lanh 125 cm3.",
+      "Xe mô tô có dung tích xi-lanh từ 175 cm3 trở lên.",
+      "Xe mô tô có dung tích xi-lanh 100 cm3."
+    ],
+    "to": [
+      "tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải",
+      "tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải",
+      "tô chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 65,
+    "curCov": 0.43,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "FIXED",
+    "from": [
+      "Xe mô tô hai bánh có dung tích xi-lanh từ 50 cm3 đến dưới 175 cm3.",
+      "Xe mô tô ba bánh dùng cho người khuyết tật.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "tô chở người đến 9 chỗ ngồi, kể cả chỗ ngôi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có",
+      "tô chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải chuyên dùng có",
+      "tô số tự động chở người đến 9 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; ô tô tải, kể cả ô tô tải"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 66,
+    "curCov": 1,
+    "best": "baseline",
+    "bestCov": 1,
+    "status": "OK"
+  },
+  {
+    "n": 67,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 68,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 69,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 70,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 71,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 72,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 73,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 74,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 75,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 76,
+    "curCov": 0.23,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "FIXED",
+    "from": [
+      "Tín hiệu xanh.",
+      "Tín hiệu đỏ.",
+      "Tín hiệu vàng.",
+      "Cả ba màu trên."
+    ],
+    "to": [
+      "Phải thực hành lái xe trên xe tập lái và có giáo viên bảo trợ tay lái.",
+      "Phải mang theo phù hiệu \"học viên tập lái xe\".",
+      "Phải mang theo giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường còn hiệu lực, giấy",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 77,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 78,
+    "curCov": 0.24,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "FIXED",
+    "from": [
+      "Tín hiệu vàng.",
+      "Tín hiệu đỏ.",
+      "Tín hiệu xanh."
+    ],
+    "to": [
+      "Gắn 02 biển “TẬP LÁI\" trước và sau xe, có hệ thống phanh phụ được lắp đặt bảo đảm hiệu quả phanh.",
+      "Xe tập lái loại tải thùng có mui che mưa, che nắng, ghế ngôi cho học viên, có giấy chứng nhận kiểm",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 79,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 80,
+    "curCov": 0.27,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "FIXED",
+    "from": [
+      "Được phép.",
+      "Không được phép.",
+      "Chỉ được bấm còi khi vượt xe."
+    ],
+    "to": [
+      "Giấy chứng nhận tốt nghiệp khóa đào tạo của hạng xe đang điều khiển, đăng ký xe, giấy phép lưu",
+      "Giấy phép lái xe phù hợp với loại xe đó; lệnh vận chuyển, đăng ký xe, giấy chứng nhận kiểm tra chất",
+      "Giấy phép lái xe phủ hợp với loại xe đỏ, đăng kỷ xe, giấy chứng nhận kiểm định kỹ thuật và bảo vệ môi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 81,
+    "curCov": 0.71,
+    "best": "baseline",
+    "bestCov": 0.71,
+    "status": "OK"
+  },
+  {
+    "n": 82,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 83,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 84,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 85,
+    "curCov": 0.81,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 86,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 87,
+    "curCov": 1,
+    "best": "baseline",
+    "bestCov": 1,
+    "status": "OK"
+  },
+  {
+    "n": 88,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 89,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 90,
+    "curCov": 0.26,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "FIXED",
+    "from": [
+      "Bật tín hiệu còi liên tục để xin vượt; khi xe phía trước nhường đường thì đạp ga tăng tốc cho xe chạy vượt qua.",
+      "Phải báo hiệu bằng đèn hoặc còi (trong đô thị và khu đông dân cư từ 22 giờ đến 5 giờ chỉ được báo hiệu bằng đèn); chỉ được vượt khi không có chướng ngại vật phía trước, không có xe chạy ngược chiều trong đoạn đường định vượt, xe chạy trước không có tín hiệu vượt xe khác và đã tránh về bên phải.",
+      "Đánh lái sang trái cho xe vượt qua ngay lập tức."
+    ],
+    "to": [
+      "Ở nơi đường giao nhau và nơi có biển báo cho phép quay đầu xe.",
+      "Ở rơi có đường rộng để cho các loại xe chạy một chiều.",
+      "Ở bắt kỳ nơi nào."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 91,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 92,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 93,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 94,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Phải giảm tốc độ và nhường đường cho xe đi từ bên phải đến.",
+      "Phải giảm tốc độ và nhường đường cho xe đi từ bên trái đến.",
+      "Phải nhường đường cho xe đi từ bên phải đến.",
+      "Xe nào đến trước được đi trước."
+    ],
+    "to": [
+      "Đang phanh.",
+      "Đang bật đèn sương mù.",
+      "Đang chuẩn bi lùi hoặc đang lùi.",
+      "Đang bị hỏng động cơ."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 95,
+    "curCov": 0.44,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "FIXED",
+    "from": [
+      "Nhường đường cho xe đi từ bên phải đến.",
+      "Nhường đường cho xe đi từ bên trái đến.",
+      "Xe phát tín hiệu còi trước được đi trước."
+    ],
+    "to": [
+      "Nơi đường hẹp chỉ đủ cho một xe chạy và có chỗ tránh xe thì xe nào ở gần chỗ tránh hơn phải vào vị",
+      "Xe xuống dốc phải nhường đường cho xe đang lên dốc; xe nào có chướng ngại vật phía trước phải",
+      "Xe lên đốc phải nhường đường cho xe xuống dc; xe nào không có chướng ngại vật phía trước phải",
+      "Cả ý 1 và ý 2. ải thích đáp án: Tránh xe ngược chiều thì nhường đường qua đường hẹp và"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 96,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 97,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 98,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 99,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 100,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "®50x",
+      "O3mét.",
+      "O4mét."
+    ],
+    "current": [
+      "5 mét.",
+      "3 mét.",
+      "4mét."
+    ]
+  },
+  {
+    "n": 101,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 102,
+    "curCov": 0.41,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "FIXED",
+    "from": [
+      "Được phép.",
+      "Không được phép.",
+      "Tùy từng trường hợp."
+    ],
+    "to": [
+      "Không được dừng xe, đỗ xe hoặc chỉ được dừng xe, đỗ xe ở nơi đường rộng, nếu dừng, đỗ xe ở nơi",
+      "Chỉ được dừng xe, đỗ xe ở nơi quy định, trường hợp buộc phải dừng xe, đỗ xe không đúng nơi quy.",
+      "Chỉ được dừng xe, đỗ xe ở nơi đường rộng; trường hợp dừng xe, đỗ xe tại nơi đường hẹp phải đặt các."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 103,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 104,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 105,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 106,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 107,
+    "curCov": 0.07,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Chở người bệnh đi cấp cứu; áp giải người có hành vi vi phạm pháp luật.",
+      "Công nhân làm nhiệm vụ duy tu, bảo dưỡng đường bộ; người tham gia phòng, chống thiên tai hoặc thực hiện nhiệm vụ khẩn cấp; cán bộ, chiến sĩ công an nhân dân, quân đội nhân dân đi làm nhiệm vụ; cán bộ, công chức làm nhiệm vụ kiểm tra, tuần tra bảo vệ môi trường.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Phải có tổng trọng lượng lớn hơn tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có hiệu lực",
+      "Phải có tổng trọng lượng tương đương tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có",
+      "Phải được lắp phanh phụ theo quy định để đảm bảo an toàn."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 108,
+    "curCov": 0.34,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "FIXED",
+    "from": [
+      "Phải kéo còi liên tục để cảnh báo các phương tiện cùng tham gia giao thông.",
+      "Phải có tín hiệu ưu tiên theo quy định; đi vào đường dành riêng cho xe ưu tiên; tuân thủ hiệu lệnh của người điều khiển giao thông.",
+      "Phải có tín hiệu ưu tiên theo quy định; không bị hạn chế tốc độ; được phép đi vào đường ngược chiều và các đường khác có thể đi được, kể cả khi có tín hiệu đèn đỏ và chỉ phải tuân theo chỉ dẫn của người điều khiển giao thông."
+    ],
+    "to": [
+      "Được kéo theo một xe ô tô hoặc xe máy chuyên dùng khác khi xe này không tự chạy được và phải",
+      "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và phải đảm",
+      "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và hệ thống"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 109,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 110,
+    "curCov": 0.08,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "FIXED",
+    "from": [
+      "Được ưu tiên đi trước.",
+      "Phải giảm tốc độ, đi sát về bên phải phần đường xe chạy để nhường đường.",
+      "Cả ở 1 và ứ 2."
+    ],
+    "to": [
+      "Chở người bệnh đi cắp cứu; trẻ em dưới 14 tuổi.",
+      "Áp giải người có hành vi vi phạm pháp luật.",
+      "Cả ở 1 và ứ 2"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 111,
+    "curCov": 0.24,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Xe quân sự, xe công an đi làm nhiệm vụ khẩn cấp, đoàn xe có xe cảnh sát dẫn đường.",
+      "Xe cứu thương đang thực hiện nhiệm vụ cấp cứu.",
+      "Xe chữa cháy đi làm nhiệm vụ."
+    ],
+    "to": [
+      "Đi vào phân đường dành cho người đi bộ và phương tiện khác; sử dụng ô, điện thoại di động, thiết bị",
+      "Chở 02 người; trong đó, có người bệnh đi cắp cứu hoặc trẻ em dưới 14 tuổi hoặc áp giải người có",
+      "Điều khiển phương tiện tham gia giao thông trên đường tỉnh lộ hoặc quốc lộ."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 112,
+    "curCov": 0.06,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "FIXED",
+    "from": [
+      "Xe chữa cháy đi làm nhiệm vụ.",
+      "Xe quân sự, xe công an đi làm nhiệm vụ khẩn cấp, đoàn xe có xe cảnh sát dẫn đường.",
+      "Xe cứu thương đang thực hiện nhiệm vụ cấp cứu."
+    ],
+    "to": [
+      "Được phép nhưng phải đảm bảo an toàn.",
+      "Không được phép.",
+      "Được phép tùy từng hoàn cảnh, điều kiện cụ thể."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 113,
+    "curCov": 0.21,
+    "best": "baseline",
+    "bestCov": 0.66,
+    "status": "FIXED",
+    "from": [
+      "Xe cứu thương đang thực hiện nhiệm vụ cấp cứu.",
+      "Xe hộ đê, xe đi làm nhiệm vụ khắc phục sự cố thiên tai, dịch bệnh hoặc xe đi làm nhiệm vụ trong tình trạng khẩn cấp theo quy định của pháp luật.",
+      "Xe cảnh sát dẫn đường.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Khi có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường; khi chuyển hướng xe chạy",
+      "Khi qua cầu, cống hẹp; khi lên gần đỉnh dóc, khi xuống dốc, khi qua trường học, khu đông dân cư, khu",
+      "Khi điều khiển xe vượt xe khác trên đường quốc lộ, đường cao tốc.",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 114,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 115,
+    "curCov": 0.24,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "FIXED",
+    "from": [
+      "Xe chữa cháy, xe quân sự, xe công an, xe cứu thương, xe hộ đê.",
+      "Xe hộ đê, xe cứu thương, xe quân sự, xe công an, xe chữa cháy.",
+      "Xe chữa cháy, xe hộ đê, xe công an, xe quân sự, xe cứu thương."
+    ],
+    "to": [
+      "Nhường đường cho người đi bộ đang đi trên phần đường dành cho người đi bộ sang đường; nhường",
+      "Nhường đường cho người đi bộ đang đứng chờ đi qua phẳn đường dành cho người đi bộ sang đường;",
+      "Không phải nhường đường."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 116,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 117,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 118,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 119,
+    "curCov": 0.04,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "FIXED",
+    "from": [
+      "Bật đèn chiếu xa.",
+      "Bật đèn tín hiệu khẩn cấp.",
+      "Phải chuyển từ đèn chiếu xa sang đèn chiếu gần."
+    ],
+    "to": [
+      "Quay xe, chạy trên lề đường bên phải và rẽ khỏi đường cao tốc.",
+      "Lùi xe sát lề đường bên phải và rẽ khỏi đường cao tốc.",
+      "Tiếp tục chạy đến lối ra tiếp theo."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 120,
+    "curCov": 0.43,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "FIXED",
+    "from": [
+      "Tại nơi có báo hiệu đường sắt, người lái xe phải quan sát an toàn; khi có báo hiệu tàu hỏa tới thì phải dừng lại.",
+      "Phải dừng lại về bên phải đường của mình và trước vạch dừng xe.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Nếu đủ điều kiện an toàn, người lái xe phải giảm tốc độ, đi sát về bên phải của phần đường xe chạy",
+      "Lái xe vào lề đường bên trái và giảm tốc độ để xe phía sau vượt qua, không được gây trở ngại đối với",
+      "Nếu đủ điều kiện an toàn, người lái xe phải tăng tốc độ, đi sát về bên phải của phần đường xe chạy"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 121,
+    "curCov": 0.42,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "FIXED",
+    "from": [
+      "Chỉ được điều khiển xe chạy với tốc độ tối đa cho phép vào ban ngày.",
+      "Phải nghiêm chỉnh chấp hành quy định về tốc độ, khoảng cách an toàn tối thiểu giữa hai xe và phải có báo hiệu an toàn.",
+      "Không hạn chế tốc độ và khoảng cách an toàn tối thiểu giữa hai xe."
+    ],
+    "to": [
+      "Nhanh chóng đặt báo hiệu trên đường sắt cách tối thiểu 500 mét vẻ hai phía để báo cho người điều",
+      "Nhanh chóng đặt biển cảnh báo nguy hiểm tại vị trí xe ô tô bị hỏng để đoàn tàu dừng lại.",
+      "Liên hệ ngay với đơn vị cứu hộ để đưa ô tô hỏng ra khỏi phạm vi an toàn đường sắt."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 122,
+    "curCov": 0.4,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "FIXED",
+    "from": [
+      "Đoạn đường bộ nằm trong khu vực nội thành phố, nội thị xã, nội thị trấn và những đoạn đường bộ được xác định từ vị trí biển báo hiệu “Bắt đầu khu đông dân cư” đến vị trí biển báo hiệu “Hết khu đông dân cư”.",
+      "Đoạn đường bộ nằm ở ngoài khu vực nội thành phố, có đông người tham gia giao thông.",
+      "Phải đội mũ bảo hiểm khi cảm thấy mắt an toàn giao thông hoặc khi chuẩn bị di chuyển quãng đường."
+    ],
+    "to": [
+      "Phải đội mũ bảo hiểm đạt chuẩn, có cài quai đúng quy cách, mặc quản áo gọn gàng; không sử dụng ô.",
+      "Phải đội mũ bảo hiểm khi trời mưa gió hoặc trời quá nắng; có thể sử dụng ô, điện thoại di động, thiết bị",
+      "Phải đội mũ bảo hiểm khi cảm thấy mắt an toàn giao thông hoặc khi chuẩn bị di chuyển quãng đường."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 123,
+    "curCov": 0.33,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "FIXED",
+    "from": [
+      "Được phép.",
+      "Không được phép.",
+      "Chỉ được phép khi vắng người."
+    ],
+    "to": [
+      "Là đoạn đường nằm trong khu công nghiệp có đông người và phương tiện tham gia giao thông và",
+      "Là đoạn đường bộ nằm trong khu vực nội thành phố, nội thị xã, nội thị trắn và những đoạn đường có.",
+      "Là đoạn đường nằm ngoài khu vực nội thành phố, nội thị xã có đông người và phương tiện tham gia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 124,
+    "curCov": 0.35,
+    "best": "baseline",
+    "bestCov": 0.35,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O 50 kmfh.",
+      "®40Cmn.",
+      "O 60 kmíh."
+    ],
+    "current": [
+      "50 kmih.",
+      "40 kmih.",
+      "60 kmih."
+    ]
+  },
+  {
+    "n": 125,
+    "curCov": 0.38,
+    "best": "ext#145",
+    "bestCov": 0.81,
+    "status": "FIXED",
+    "from": [
+      "60 kmih.",
+      "50 kmih.",
+      "40 kmih."
+    ],
+    "to": [
+      "60 km/h.",
+      "50 km/h.",
+      "40 km/h."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 126,
+    "curCov": 0.38,
+    "best": "baseline",
+    "bestCov": 0.38,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O 60 kmfh,",
+      "® 50Cình.",
+      "O 40 kmfh."
+    ],
+    "current": [
+      "60 kmih.",
+      "50 kmih.",
+      "40 kmih."
+    ]
+  },
+  {
+    "n": 127,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 128,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 129,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 130,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 131,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 132,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 133,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 1,
+    "status": "OK"
+  },
+  {
+    "n": 134,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 135,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 136,
+    "curCov": 1,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 137,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O35m.",
+      "®55Q.",
+      "O70m."
+    ],
+    "current": [
+      "35m.",
+      "55m.",
+      "70m."
+    ]
+  },
+  {
+    "n": 138,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O35m.",
+      "O55m.",
+      "®70Q."
+    ],
+    "current": [
+      "35m.",
+      "85m.",
+      "70m."
+    ]
+  },
+  {
+    "n": 139,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O55m.",
+      "O70m.",
+      "® 10Cm."
+    ],
+    "current": [
+      "85m.",
+      "70m.",
+      "100m."
+    ]
+  },
+  {
+    "n": 140,
+    "curCov": 0.1,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "FIXED",
+    "from": [
+      "Xe máy chuyên dùng có tốc độ thiết kế nhỏ hơn tốc độ tối đa cho phép.",
+      "Người đi bộ, xe thô sơ, xe gắn máy, xe mô tô và máy kéo; xe máy chuyên dùng có tốc độ thiết kế nhỏ hơn 70 km/h.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Chủ động giữ khoảng cách an toàn phù hợp với xe chạy liền trước xe của mình.",
+      "Đảm bảo khoảng cách an toàn theo mật độ phương tiện, tình hình giao thông thực tế.",
+      "Cả ý 1 và ý2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 141,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 142,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 143,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 144,
+    "curCov": 0.18,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "FIXED",
+    "from": [
+      "Chỉ được chuyển làn đường ở những nơi cho phép; khi chuyển làn phải có tín hiệu báo trước và phải bảo đảm an toàn.",
+      "Chỉ được dừng xe, đỗ xe ở nơi quy định; trường hợp buộc phải dừng xe, đỗ xe không đúng nơi quy định thì người lái xe phải đưa xe ra khỏi phần đường xe chạy, nếu không thể được thì phải báo hiệu để người lái xe khác biết.",
+      "Không được cho xe chạy quá tốc độ tối đa và dưới tốc độ tối thiểu ghi trên biển báo hiệu, sơn kẻ trên mặt đường.",
+      "Tất cả các ý trên."
+    ],
+    "to": [
+      "Hiệu lệnh của nhân viên gác chắn.",
+      "Đèn đỏ sáng nháy, cờ đỏ, biển đỏ.",
+      "Còi, chuông kêu, chắn đã đóng.",
+      "Tắt cả các ý trên."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 145,
+    "curCov": 0.58,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "FIXED",
+    "from": [
+      "Quan sát phía sau qua gương chiếu hậu, giảm tốc độ và phát tín hiệu báo rẽ; khi thấy đủ điều kiện an toàn mới cho xe chuyển làn.",
+      "Quan sát phía trước để tìm biển báo chỉ dẫn lối ra khỏi đường cao tốc; kiểm tra tình trạng giao thông phía sau và bên phải, nếu bảo đảm an toàn thì phát tín hiệu và điều khiển xe chuyển dần sang làn đường giảm tốc và ra khỏi đường cao tốc.",
+      "Được phép tùy từng hoàn cảnh và điều kiện cụ thể."
+    ],
+    "to": [
+      "Không được phép.",
+      "Được phép nhưng phải đảm bảo an toàn.",
+      "Được phép tùy từng hoàn cảnh và điều kiện cụ thể."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 146,
+    "curCov": 0.33,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Được phép lùi xe trên làn dừng khẩn cấp.",
+      "Không được quay đầu xe, lùi xe.",
+      "Được phép quay đầu xe ở những đoạn mở dải phân cách.",
+      "Đả các loại phương tiện khác dễ quan sát."
+    ],
+    "to": [
+      "Để làm đẹp.",
+      "Đả tránh mưa nắng.",
+      "Để giảm thiểu chắn thương vùng đầu.",
+      "Đả các loại phương tiện khác dễ quan sát."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 147,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 148,
+    "curCov": 0.12,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "FIXED",
+    "from": [
+      "Phải dùng thanh kéo khóa nối chắc chắn; nếu hệ thống phanh của xe được kéo không còn hiệu lực thì phải kéo bằng dây cáp có độ dài phù hợp.",
+      "Phải dùng thanh kéo khóa nối chắc chắn; nếu hệ thống phanh của xe được kéo không còn hiệu lực thì xe kéo nhau phải dùng thanh nối cứng.",
+      "Cả hai cách kéo nêu trên đều đúng."
+    ],
+    "to": [
+      "Xe chữa cháy, xe quân sự, xe công an, xe cứu thương, xe hộ đê sau khi thực hiện nhiệm vụ khẩn cấp.",
+      "Xe chữa cháy, xe quân sự, xe công an, xe cứu thương, xe hộ đê đi làm nhiệm vụ khẩn cấp có tín hiệu",
+      "Xe ô tô, xe máy, đoàn xe đang diễu hành có tổ chức có báo tín hiệu xin vượt bằng còi và đèn."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 149,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 150,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 151,
+    "curCov": 0.26,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "FIXED",
+    "from": [
+      "Chiều dài thanh nối cứng phải đủ dài từ 4 mét đến 6 mét để bảo đảm khoảng cách an toàn giữa hai xe.",
+      "Hệ thống phanh của xe được kéo phải còn hiệu lực hoặc xe kéo phải dùng thanh nối cứng.",
+      "Người điều khiển xe được kéo phải có giấy phép lái xe phù hợp."
+    ],
+    "to": [
+      "Đi đúng làn đường, đúng tốc độ quy định, không được vượt xe khác.",
+      "Bi sang làn đường của xe ngược chiều để mở rộng tầm nhìn và vượt xe khác.",
+      "Cho xe đi sát bên phải làn đường, bật tín hiệu báo hiệu để vượt bên phải xe khác."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 152,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 153,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 154,
+    "curCov": 0.2,
+    "best": "baseline",
+    "bestCov": 0.63,
+    "status": "FIXED",
+    "from": [
+      "Phải kiểm tra an toàn hệ thống phanh, lái của cả hai xe trước khi kéo.",
+      "Phải có người điều khiển xe được kéo và hệ thống lái của xe đó phải còn hiệu lực (trừ trường hợp xe kéo nhau bằng thanh nối cứng có khớp nối chuyên dùng).",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Khi có người đi bộ, xe lăn của người khuyết tật qua đường; đến gần bến xe buýt, điểm dừng đỗ xe có",
+      "Khi điều khiển phương tiện đi qua khu vực trạm kiểm soát tải trọng xe, trạm cảnh sát giao thông, trạm",
+      "Cả ý 1 và ý2"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 155,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 156,
+    "curCov": 0.29,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "FIXED",
+    "from": [
+      "Phải tuân thủ quy định về tải trọng, khổ giới hạn của đường bộ; khi vận chuyển hàng siêu trường, siêu trọng phải có giấy phép lưu hành đặc biệt.",
+      "Phải chạy xe với tốc độ thật nhanh để giải phóng đường.",
+      "Chỉ cần báo trước cho các trạm thu phí."
+    ],
+    "to": [
+      "Tuân thủ tốc độ tối đa, tốc độ tối thiểu ghi trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn",
+      "Tuân thủ tốc độ tối đa, tốc đô tối thiểu ghỉ trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn",
+      "Tuân thủ tốc độ tối đa, tốc độ tối thiểu ghỉ trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 157,
+    "curCov": 0.61,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Hàng có kích thước vượt quá chiều rộng của thùng xe tải nhưng vẫn nằm trong giới hạn cho phép.",
+      "Là hàng không thể tháo rời ra được, khi xếp lên phương tiện vận chuyển có kích thước bao ngoài hoặc trọng lượng vượt quá giới hạn quy định.",
+      "Vàng - Xanh dương - Xanh lá.",
+      "Đỏ - Cam - Xanh."
+    ],
+    "to": [
+      "Đỏ - Vàng - Xanh",
+      "Cam - Vàng - Xanh.",
+      "Vàng - Xanh dương - Xanh lá.",
+      "Đỏ - Cam - Xanh."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 158,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 159,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 160,
+    "curCov": 0.09,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "FIXED",
+    "from": [
+      "Chở người ngồi trên xe kéo rơ moóc; chở hàng vượt quá tải trọng hoặc khổ giới hạn của xe.",
+      "Chở hàng rời không có bạt che đậy; kéo rơ moóc không có phanh an toàn.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Được dùng, đỗ.",
+      "Không được dừng, đỗ.",
+      "Được dừng, đỗ nhưng phải đảm bảo an toàn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 161,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 162,
+    "curCov": 0.66,
+    "best": "ext#60",
+    "bestCov": 0.69,
+    "status": "OK"
+  },
+  {
+    "n": 163,
+    "curCov": 0.62,
+    "best": "ext#61",
+    "bestCov": 0.7,
+    "status": "OK"
+  },
+  {
+    "n": 164,
+    "curCov": 0.18,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "FIXED",
+    "from": [
+      "Chỉ được kéo thêm một rơ moóc hoặc một xe khác khi xe kéo có đủ công suất và hệ thống phanh an toàn.",
+      "Không được kéo theo xe khác khi hệ thống phanh của xe đó không còn hiệu lực.",
+      "Được kéo theo nhiều xe nếu nối bằng dây cáp chắc chắn."
+    ],
+    "to": [
+      "Được phép",
+      "Không được phép",
+      "Chỉ được phép dừng, đỗ khi đường vắng"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 165,
+    "curCov": 0.2,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Bật đèn tín hiệu khẩn cấp, dừng xe ngay lập tức trên làn đường xe chạy.",
+      "Bật đèn tín hiệu khẩn cấp, cho xe chạy chậm trên làn dừng khẩn cấp.",
+      "Bật đèn tín hiệu khẩn cấp, khi đủ điều kiện an toàn nhanh chóng đưa xe vào làn dừng đỗ khẩn cấp, đặt biển báo hiệu nguy hiểm để cảnh báo cho các xe khác.",
+      "Tất cả các ý nêu trên."
+    ],
+    "to": [
+      "Đường ướt, đường có sỏi cát trên nền đường.",
+      "Đường hẹp có nhiều điểm giao cắt từ hai phía.",
+      "Đường đèo dốc, vòng liên tục",
+      "Tắt cả các ý nêu trên."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 166,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 167,
+    "curCov": 0.16,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "FIXED",
+    "from": [
+      "Không hạn chế thời gian làm việc của người lái xe.",
+      "Không được lái xe liên tục quá 4 giờ và không được làm việc quá 10 giờ trong một ngày."
+    ],
+    "to": [
+      "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện nghiêm biểu đồ xe chạy được phân công; thực hiện",
+      "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện linh hoạt biểu đồ xe chạy được phân công để tiết"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 168,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 169,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 170,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 171,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 172,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 173,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 174,
+    "curCov": 0.15,
+    "best": "baseline",
+    "bestCov": 0.58,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O Tự ý thay đổi vị trí đón, trả khách theo hợp đồng vận chuyển hoặc đón thêm người ngoài danh sách",
+      "hành khách đã ký.",
+      "® Từ hồi vận chuyển trước khi phương tiện rời bến, rời vị trí đón trả khách theo hợp đồng vận chuyển",
+      "“những người đã có vé hoặc người trong danh sách hợp đồng có hành vi gây rồi trật tự công cộng, gây",
+      "cản trở công việc kinh doanh vận tải, ảnh hưởng đến sức khỏe, tài sản của người khác, gian lận vé hoặc",
+      "hành khách đang bị dịch bệnh nguy hiểm.",
+      "OCảý1vàý2."
+    ],
+    "current": [
+      "Không được vận chuyển chất cấm, chất độc hại, chất dễ cháy nổ trên xe chở hành khách.",
+      "Được vận chuyển động vật hoang dã nếu nhốt cẩn thận trong lồng.",
+      "Được chở hàng có mùi hôi thối nếu để dưới hầm hàng."
+    ]
+  },
+  {
+    "n": 175,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 176,
+    "curCov": 0.79,
+    "best": "baseline",
+    "bestCov": 0.71,
+    "status": "OK"
+  },
+  {
+    "n": 177,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 178,
+    "curCov": 0.33,
+    "best": "baseline",
+    "bestCov": 0.69,
+    "status": "FIXED",
+    "from": [
+      "Thu tiền cước và phụ phí vận chuyển đúng quy định.",
+      "Từ chối vận chuyển hàng hóa nếu hàng hóa đó cấm lưu thông hoặc không đúng hợp đồng.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Cung cắp phương tiện và thực hiện thời gian, địa điểm giao hàng hóa cho người nhận hàng theo điều",
+      "Bồi thường thiệt hại cho người thuê vận tải do mắt mát, hư hỏng hàng hóa xảy ra trong quá trình vận",
+      "Cả ý 1 và ý2."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 179,
+    "curCov": 0.61,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "FIXED",
+    "from": [
+      "Bồi thường thiệt hại cho người thuê vận tải do mất mát, hư hỏng hàng hóa xảy ra trong quá trình vận chuyển từ lúc nhận hàng đến lúc giao hàng, trừ trường hợp được miễn bồi thường.",
+      "Giao hàng hóa cho người nhận đúng thời hạn, địa điểm đã thỏa thuận trong hợp đồng."
+    ],
+    "to": [
+      "Từ chối xếp hàng lên phương tiện mà phương tiện đó không đúng thỏa thuận trong hợp đồng; yêu cầu",
+      "Từ chối xếp hàng hóa lên phương tiện khi thấy phương tiện đó không phủ hợp với yêu cầu; yêu cầu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 180,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.68,
+    "status": "OK"
+  },
+  {
+    "n": 181,
+    "curCov": 0.54,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "FIXED",
+    "from": [
+      "Yêu cầu người kinh doanh vận tải bồi thường thiệt hại do mất mát, hư hỏng hàng hóa.",
+      "Yêu cầu giám định hàng hóa khi cần thiết.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Nhận và kiểm tra hàng hóa nhận được theo giấy vận chuyển hoặc chứng từ tương đương khác; yêu",
+      "Yêu cầu hoặc thông báo cho người thuê vận tải để yêu cầu người lái xe bồi thường thiệt hại do mắt",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 182,
+    "curCov": 0.68,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 183,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 184,
+    "curCov": 0.14,
+    "best": "baseline",
+    "bestCov": 0.64,
+    "status": "FIXED",
+    "from": [
+      "Vận chuyển hàng nguy hiểm phải có giấy phép do cơ quan có thẩm quyền cấp, phải tuân thủ nghiêm ngặt quy định về phòng chống cháy nổ, bảo vệ môi trường.",
+      "Chỉ cần che đậy bạt cẩn thận là được phép vận chuyển.",
+      "Được phép vận chuyển tự do trên mọi tuyến đường."
+    ],
+    "to": [
+      "Tùy theo loại động vật sống, người kinh doanh vận tải yêu câu người thuê vận tải áp tải để chăm sóc",
+      "Người thuê vận tải chịu trách nhiệm về việc xếp dỡ động vật sống theo hướng dẫn của người kinh",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 185,
+    "curCov": 0.62,
+    "best": "baseline",
+    "bestCov": 0.62,
+    "status": "OK"
+  },
+  {
+    "n": 186,
+    "curCov": 0.18,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "FIXED",
+    "from": [
+      "Chở hàng dễ vỡ phải chèn lót cẩn thận, không để va đập, xếp hàng đúng chiều chỉ dẫn.",
+      "Chở chất lỏng phải chứa trong thùng chuyên dùng kín, không rò rỉ."
+    ],
+    "to": [
+      "Người lái xe buýt phải chạy đúng tuyến, đúng lịch trình và dừng đỗ đúng nơi quy định; người lái xe chở",
+      "Người lái xe buýt, xe chở hàng đón, trả khách, hàng hóa theo thỏa thuận giữa hành khách, chủ hàng"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 187,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 188,
+    "curCov": 0.54,
+    "best": "baseline",
+    "bestCov": 0.54,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "ST z Kế â",
+      "—O-",
+      "Hình 1 Hình 2 Hình 3",
+      "2 Hình 1.",
+      "®HiO2.",
+      "O Hình 3."
+    ],
+    "current": [
+      "Hinh 1.",
+      "Hình 2.",
+      "Hình 3."
+    ]
+  },
+  {
+    "n": 189,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 190,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "FIXED",
+    "from": [
+      "Tránh ánh nắng mặt trời chiếu trực tiếp.",
+      "Bảo vệ tránh mưa ẩm ướt."
+    ],
+    "to": [
+      "Hình 1",
+      "Hình 2"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 191,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 192,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "Innh 1 Tình 2",
+      "OHim1.",
+      "®HI22."
+    ],
+    "current": [
+      "Hình 1.",
+      "Hình 2."
+    ]
+  },
+  {
+    "n": 193,
+    "curCov": 0.86,
+    "best": "ext#181",
+    "bestCov": 0.54,
+    "status": "OK"
+  },
+  {
+    "n": 194,
+    "curCov": 0.22,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "FIXED",
+    "from": [
+      "Thường xuyên tu dưỡng, rèn luyện đạo đức nghề nghiệp, thực hiện lối sống văn hóa, chấp hành nghiêm pháp luật về giao thông.",
+      "Có tinh thần trách nhiệm cao, tận tụy với công việc, giữ gìn phương tiện tốt, lái xe an toàn."
+    ],
+    "to": [
+      "Thực hiện nghiêm chỉnh những nội dung hợp đồng giữa chủ phương tiện với chủ hàng trong việc vận",
+      "Thực hiện nghiêm chỉnh những nội dung hợp đồng giữa chủ hàng với khách hàng trong việc vận"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 195,
+    "curCov": 0.43,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "FIXED",
+    "from": [
+      "Tự giác chấp hành quy định của pháp luật về trật tự, an toàn giao thông; có trách nhiệm với bản thân và cộng đồng.",
+      "Tôn trọng, nhường nhịn và giúp đỡ người tham gia giao thông khác, đặc biệt là người già, trẻ em, phụ nữ có thai và người khuyết tật.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Phải yêu quý xe, quản lý và sử dụng xe tốt; bảo dưỡng xe đúng định kỳ; thực hành tiết kiệm vật tư.",
+      "Nắm vững các quy định của pháp luật, tự giác chấp hành pháp luật, lái xe an toàn; coi hành khách như:",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 196,
+    "curCov": 0.26,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "FIXED",
+    "from": [
+      "Luôn chú ý quan sát, làm chủ tốc độ, giữ khoảng cách an toàn, nhường đường cho người đi bộ qua đường.",
+      "Kiên nhẫn chờ đợi, không luồn lách, lấn làn khi gặp đường ùn tắc.",
+      "Cả ý 1 và ý 2.",
+      "Cả ý 2 và ý 3."
+    ],
+    "to": [
+      "Kiểm tra các điều kiện bảo đảm an toàn của xe sau khi khởi hành; có trách nhiệm lái xe thật nhanh khi",
+      "Kiểm tra các điều kiện bảo đảm an toàn của xe trước khi khởi hành; có thái độ văn minh, lịch sự.",
+      "Có biện pháp bảo vệ tính mạng, sức khỏe, tài sản của hành khách đi xe, giữ gìn trật tự, vệ sinh trong",
+      "Cả ý 2 và ý 3."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 197,
+    "curCov": 0.21,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "FIXED",
+    "from": [
+      "Có biểu hiện chống đối, không chấp hành hiệu lệnh kiểm tra của lực lượng chức năng.",
+      "Nghiêm chỉnh chấp hành hiệu lệnh dừng xe, kiểm tra nồng độ cồn và chất kích thích của người thi hành công vụ.",
+      "Nhờ người can thiệp hoặc bỏ trốn khỏi hiện trường."
+    ],
+    "to": [
+      "Là sự hiểu biết và chấp hành nghiêm chỉnh pháp luật về giao thông; là ý thức trách nhiệm với cộng",
+      "Là ứng xử có văn hóa, có tình yêu thương con người trong các tình huống không may xảy ra khi tham",
+      "Cảý 1 và ý 2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 198,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 199,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 200,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 201,
+    "curCov": 0.17,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "FIXED",
+    "from": [
+      "Bật đèn khẩn cấp, đưa xe vào sát lề đường hoặc làn dừng khẩn cấp, đặt biển cảnh báo nguy hiểm.",
+      "Kiểm tra sơ cứu người bị thương (nếu có), báo cho cơ quan công an hoặc cơ sở y tế gần nhất.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Có trách nhiệm với bản thân và với cộng đồng; tôn trọng, nhường nhịn người khác.",
+      "Tận tình giúp đỡ người tham gia giao thông gặp hoạn nạn; giúp đỡ người khuyết tật, trẻ em và người",
+      "Cả ý 1 và ý2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 202,
+    "curCov": 0.67,
+    "best": "ext#191",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 203,
+    "curCov": 0.99,
+    "best": "ext#191",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 204,
+    "curCov": 0.99,
+    "best": "ext#192",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 205,
+    "curCov": 0.25,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "FIXED",
+    "from": [
+      "Nhanh chóng tắt khóa điện, đưa người và hàng hóa nguy hiểm ra khỏi xe, sử dụng bình chữa cháy chuyên dùng để dập lửa.",
+      "Gọi lực lượng Cảnh sát phòng cháy chữa cháy (114).",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Có giấy phép lái xe phù hợp với loại xe được phép điều khiển; xe cơ giới đảm bảo các quy định về chất",
+      "Có giầy chứng nhận bảo hiểm trách nhiệm dân sự của chủ xe cơ giới còn hiệu lực; nộp phí sử dụng",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 206,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.67,
+    "status": "OK"
+  },
+  {
+    "n": 207,
+    "curCov": 0.18,
+    "best": "baseline",
+    "bestCov": 0.79,
+    "status": "FIXED",
+    "from": [
+      "Đặt nạn nhân nằm ngửa, đầu hơi nghiêng, dùng gạc hoặc khăn sạch băng ép trực tiếp lên vết thương để cầm máu.",
+      "Nâng cao chi bị chảy máu (nếu không có gãy xương) để giảm áp lực máu dồn về vết thương.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Thực hiên sơ cứu ban đầu trong trường hơp khẩn cấp: thông báo vu tai nan đến cơ quan thi hành pháp",
+      "Nhanh chóng lái xe gây tai nạn hoặc đi nhờ xe khác ra khỏi hiện trường vụ tai nạn.",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 208,
+    "curCov": 0.7,
+    "best": "ext#196",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Đặt nạn nhân nằm ngửa, khai thông đường thở của nạn nhân.",
+      "Thực hiện các biện pháp hô hấp nhân tạo.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Đặt nạn nhân nằm ngửa, khai thông đường thở của nạn nhân; thực hiện các biện pháp hô hấp nhân tạo.",
+      "Thực hiện các biện pháp hô hấp nhân tạo."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 209,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 210,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 211,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.7,
+    "status": "OK"
+  },
+  {
+    "n": 212,
+    "curCov": 0.89,
+    "best": "ext#200",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 213,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 214,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 215,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 216,
+    "curCov": 0.11,
+    "best": "ext#208",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Phải về số thấp (về số 1 hoặc 2 đối với xe số sàn, về số L hoặc D1, D2 đối với xe số tự động), kết hợp phanh chân để khống chế tốc độ an toàn.",
+      "Về số mo (số 0) và rà phanh liên tục để giảm tốc độ.",
+      "Tắt máy xe để trôi dốc tự do nhầm tiết kiệm nhiên liệu."
+    ],
+    "to": [
+      "Dùng lực tay phải kéo cần phanh tay về phía sau hết hành trình; nếu khóa hãm bị kẹt cứng phải đẩy mạnh phanh tay về phía trước, sau đó bóp khóa hãm.",
+      "Dùng lực tay phải bóp khóa hãm đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt cứng phải kéo cần phanh tay về phía sau đồng thời bóp khóa hãm.",
+      "Dùng lực tay phải đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt cứng phải đẩy mạnh phanh tay về phía trước, sau đó bóp khóa hãm."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 217,
+    "curCov": 0.26,
+    "best": "ext#209",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Tắt đèn xe để tránh làm chói mắt các xe ngược chiều.",
+      "Bật đèn chiếu gần (cốt), chú ý quan sát vạch kẻ đường và cọc tiêu phản quang, làm chủ tốc độ, giữ khoảng cách an toàn với xe phía trước."
+    ],
+    "to": [
+      "Kiểm tra an toàn xung quanh xe ô tô; nhả từ từ đến 1/2 hành trình bàn đạp ly hợp (côn) và giữ trong khoảng 3 giây; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát, sau đó vừa tăng ga vừa nhả hết côn để cho xe ô tô chuyển động.",
+      "Kiểm tra an toàn xung quanh xe ô tô; đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát; nhả từ từ đến 1/2 hành trình bàn đạp côn và giữ trong khoảng 3 giây, sau đó vừa tăng ga vừa nhả hết côn để cho xe ô tô chuyển động."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 218,
+    "curCov": 0.95,
+    "best": "ext#210",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 219,
+    "curCov": 0.21,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "FIXED",
+    "from": [
+      "Giảm tốc độ, đi sát về bên phải phần đường xe chạy, chú ý quan sát biển báo hiệu và cọc tiêu cảnh báo.",
+      "Tăng tốc độ thật nhanh để vượt qua đoạn đường cong nguy hiểm.",
+      "Bấm còi liên tục và chạy lấn sang làn đường ngược chiều.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Không nên đi cố vào đường hẹp; xe đi ở phía sườn núi nên dừng lại trước để nhường đường; khi dừng",
+      "Trong khi tránh nhau không nên đổi số; khi tránh nhau ban đêm, phải tắt đèn pha bật đèn cốt.",
+      "Khi tránh nhau ban đêm, phải thường xuyên bật đèn pha tắt đèn cốt.",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 220,
+    "curCov": 0.29,
+    "best": "ext#212",
+    "bestCov": 0.94,
+    "status": "FIXED",
+    "from": [
+      "Đi đúng phần đường, làn đường quy định; quan sát biển báo hiệu giao thông đường sắt; khi có tín hiệu chuông reo hoặc đèn đỏ sáng phải dừng lại trước vạch dừng.",
+      "Nếu không thấy tàu đến thì có thể cố vượt qua thật nhanh."
+    ],
+    "to": [
+      "Tăng lên số cao từ chân dốc, điều chỉnh ga cho xe nhanh lên dốc; đến gần đỉnh dốc phải tăng ga để xe nhanh chóng qua dốc; về số thấp, đi sát về phía bên phải đường, có tín hiệu (còi, đèn) để báo cho người lái xe đi ngược chiều biết.",
+      "Về số thấp từ chân dốc, điều chỉnh ga cho xe từ từ lên dốc; đến gần đỉnh dốc phải đi chậm, đi sát về phía bên phải đường, có tín hiệu (còi, đèn) để báo cho người lái xe đi ngược chiều biết."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 221,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 222,
+    "curCov": 0.43,
+    "best": "ext#214",
+    "bestCov": 0.88,
+    "status": "FIXED",
+    "from": [
+      "Về số thấp, nhả bàn đạp ga, điều khiển tay lái chắc chắn, không đánh lái gấp và không phanh gấp để tránh xe bị trượt lật.",
+      "Đạp mạnh phanh chân và đánh lái gấp sang phía ngược lại."
+    ],
+    "to": [
+      "Có tín hiệu rẽ phải, điều khiển xe sát vào lề đường bên phải; đạp phanh sớm và mạnh hơn lúc dừng xe trên đường bằng để xe đi với tốc độ chậm đến mức dễ dàng dừng lại được; về số 1, đạp 1/2 ly hợp (côn) cho xe đến chỗ dừng; khi xe đã dừng, về số không (N), đạp phanh chân, sử dụng phanh đỗ.",
+      "Có tín hiệu rẽ phải, điều khiển xe sát vào lề đường bên trái; đạp hết hành trình ly hợp (côn) và nhả bàn đạp ga để xe đi với tốc độ chậm đến mức dễ dàng dừng lại được tại chỗ dừng; khi xe đã dừng, đạp và giữ phanh chân.",
+      "Có tín hiệu rẽ trái, điều khiển xe sát vào lề đường bên phải; đạp phanh sớm và mạnh hơn lúc dừng xe trên đường bằng để xe đi với tốc độ chậm đến mức dễ dàng dừng lại được; về số không (N) để xe đi đến chỗ dừng, khi xe đã dừng, sử dụng phanh đỗ."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 223,
+    "curCov": 0.22,
+    "best": "ext#215",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Quan sát khoảng nước ngập, ước tính độ sâu; nếu mức nước ngập sâu quá cổ hút gió hoặc nửa bánh xe thì không nên cho xe đi qua.",
+      "Nếu đủ điều kiện đi qua: về số thấp (số 1), giữ đều ga, không tăng ga đột ngột và không dừng xe giữa vũng nước ngập."
+    ],
+    "to": [
+      "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng coi, đèn; giảm tốc độ tới mức cần thiết, về số thấp và thực hiện quay vòng với tốc độ phù hợp với bán kính cong của đường vòng.",
+      "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng còi, đèn; tăng tốc để nhanh chóng qua đường vòng và giảm tốc độ sau khi qua đường vòng."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 224,
+    "curCov": 0.29,
+    "best": "ext#216",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Quan sát gương chiếu hậu, bật đèn tín hiệu lùi, chú ý điểm mù phía sau xe; lùi với tốc độ chậm, sẵn sàng đạp phanh dừng xe.",
+      "Lùi thật nhanh để không cản trở các phương tiện khác.",
+      "Chỉ cần quan sát một bên gương chiếu hậu là đủ."
+    ],
+    "to": [
+      "Có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe sang làn đường bên trái; giảm tốc độ và quan sát an toàn phía bên phải để điều khiển xe qua chỗ đường giao nhau.",
+      "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ phải; giảm tốc độ, quan sát an toàn phía trước, sau, bên phải và điều khiển xe từ từ rẽ phải.",
+      "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe bám sát vào phía phải đường; tăng tốc độ và quan sát an toàn phía bên trái để điều khiển xe qua chỗ đường giao nhau."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 225,
+    "curCov": 0.34,
+    "best": "ext#217",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Chỉ quay đầu xe ở những nơi được phép quay đầu; bật đèn tín hiệu báo rẽ trước khi quay đầu; quan sát kỹ giao thông xung quanh.",
+      "Nhường đường cho các phương tiện đến từ phía trước và phía bên phải."
+    ],
+    "to": [
+      "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ trái; giảm tốc độ, quan sát an toàn xung quanh đặc biệt là bên trái; đổi sang làn đường bên trái và điều khiển xe từ từ rẽ trái.",
+      "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ trái, tăng tốc độ để xe nhanh chóng qua chỗ đường giao nhau; có tín hiệu xin đổi làn đường; quan sát an toàn xung quanh đặc biệt là bên trái; đổi làn đường sang phải để mở rộng vòng cua."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 226,
+    "curCov": 0.96,
+    "best": "ext#218",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 227,
+    "curCov": 0.6,
+    "best": "ext#219",
+    "bestCov": 0.68,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O Khi có chuông báo hoặc thanh chắn đã hạ xuống, người lái xe phải dừng xe tạm thời đúng khoảng",
+      "cách an toàn, kéo phanh tay nều đường dốc hoặc phải chờ lâu.",
+      "O Khi không có chuồng báo hoặc thanh chắn không hạ xuống, người lái xe phải quan sát nếu thầy đủ",
+      "điều kiện an toàn thì về số thắp, tăng ga nhẹ đề tránh động cơ chết máy cho xe vượt qua.",
+      "®Cä2 1vàý 2."
+    ],
+    "current": [
+      "Khi có chuông báo hoặc thanh chắn đã hạ xuống, người lái xe phải dừng xe tạm thời đúng khoảng.",
+      "Khi không có chuông báo hoặc thanh chắn không hạ xuống, người lái xe phải quan sát nếu thầy đủ.",
+      "Cả ý 1 và ý 2."
+    ]
+  },
+  {
+    "n": 228,
+    "curCov": 0.29,
+    "best": "ext#220",
+    "bestCov": 0.94,
+    "status": "FIXED",
+    "from": [
+      "Phải đi đúng làn đường quy định, tuân thủ tốc độ tối đa cho phép; giữ khoảng cách an toàn đối với xe chạy phía trước.",
+      "Chỉ được chuyển làn ở nơi có vạch kẻ nét đứt và phải có tín hiệu báo trước an toàn.",
+      "Cả ý 1 và ý 2.",
+      "Cả ý 1 và ý 3."
+    ],
+    "to": [
+      "Khi chạy trên đường xấu, nhiều ổ gà nên chạy chậm để thùng xe không bị lắc mạnh, không gây hiện tượng lệch \"ben\"; khi chạy vào đường vòng, cần giảm tốc độ, không lấy lái gấp và không phanh gấp.",
+      "Khi chạy trên đường quốc lộ, đường bằng phẳng không cần hạ hết thùng xe xuống.",
+      "Khi đổ hàng phải chọn vị trí có nền đường cứng và phẳng, dừng hẳn xe, kéo hết phanh đỗ; sau đó mới điều khiển cơ cấu nâng \"ben\" để đổ hàng, đổ xong hàng mới hạ thùng xuống.",
+      "Ý 1 và ý 3."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 229,
+    "curCov": 0.15,
+    "best": "ext#221",
+    "bestCov": 0.92,
+    "status": "FIXED",
+    "from": [
+      "Phải giảm tốc độ, chuyển sang đèn chiếu gần khi gặp xe đi ngược chiều vào ban đêm.",
+      "Không nhìn thẳng vào đèn của xe ngược chiều mà nhìn chếch về phía lề đường bên phải."
+    ],
+    "to": [
+      "Không được nhìn xuống buồng lái, cần phải tăng thứ tự từ thấp đến cao, phối hợp các động tác phải nhịp nhàng, chính xác.",
+      "Nhìn xuống buồng lái để biết chính xác vị trí các tay số, cần phải tăng thứ tự từ thấp đến cao, phối hợp các động tác phải nhịp nhàng, vù ga phải phù hợp với tốc độ."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 230,
+    "curCov": 0.89,
+    "best": "ext#222",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 231,
+    "curCov": 0.91,
+    "best": "ext#223",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 232,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 233,
+    "curCov": 0.12,
+    "best": "ext#225",
+    "bestCov": 0.93,
+    "status": "FIXED",
+    "from": [
+      "Kiểm tra gương chiếu hậu, đạp bàn đạp phanh chân, kéo phanh tay, đưa cần số về vị trí P (đối với xe số tự động) hoặc số N (đối với xe số sàn).",
+      "Tắt máy, rút khóa điện, quan sát an toàn phía sau trước khi mở hé cửa xe bước xuống.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Chuyển từ đèn chiếu xa sang đèn chiếu gần; không nhìn thẳng vào đèn của xe chạy ngược chiều mà nhìn chếch sang phía phải theo chiều chuyển động của xe mình.",
+      "Chuyển từ đèn chiếu gần sang đèn chiếu xa; không nhìn thẳng vào đèn của xe chạy ngược chiều mà nhìn chếch sang phía phải theo chiều chuyển động của xe mình.",
+      "Chuyển từ đèn chiếu xa sang đèn chiếu gần; nhìn thẳng vào đèn của xe chạy ngược chiều để tránh xe bảo đảm an toàn."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 234,
+    "curCov": 0.2,
+    "best": "ext#226",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Đạp bàn đạp phanh chân kết hợp dùng phanh tay hợp lý, dồn về số thấp để phanh động cơ, đưa xe vào gờ giảm tốc hoặc taluy bên phải để dừng xe an toàn.",
+      "Tắt máy ngay lập tức và nhảy ra khỏi xe."
+    ],
+    "to": [
+      "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thấp đi chậm, giữ đều ga, đánh lái ngoặt và phanh gấp khi cần thiết.",
+      "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thấp đi chậm, gài cầu (nếu có), giữ đều ga, không lấy nhiều lái, không đánh lái ngoặt và phanh gấp."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 235,
+    "curCov": 0.81,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 236,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 237,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 238,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 239,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 240,
+    "curCov": 0.79,
+    "best": "ext#232",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 241,
+    "curCov": 0.27,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "FIXED",
+    "from": [
+      "Quan sát các phương tiện đi lại trên đường chính, phát tín hiệu xin nhập làn, nhường đường cho xe đang chạy trên đường chính; cho xe chạy trên làn tăng tốc đến khi đạt tốc độ an toàn mới hòa vào dòng xe.",
+      "Lập tức hòa ngay vào dòng xe trên đường chính không cần tăng tốc.",
+      "Bấm còi to để các xe trên đường chính phải phanh lại nhường đường."
+    ],
+    "to": [
+      "Bảo dưỡng xe theo định kỳ và có kế hoạch lộ trình trước khi chạy xe.",
+      "Kiểm tra áp suất lốp theo quy định và chạy xe với tốc độ phủ hợp với tình trạng mặt đường và mật độ",
+      "Cảý 1và2"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 242,
+    "curCov": 0.51,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "FIXED",
+    "from": [
+      "Mở cửa và bước xuống xe ngay lập tức.",
+      "Quan sát gương chiếu hậu hoặc quay đầu quan sát phía sau để phát hiện các phương tiện đang di chuyển tới, khi đủ điều kiện an toàn mới mở hé cánh cửa và mở rộng ở mức cần thiết để xuống xe ô tô."
+    ],
+    "to": [
+      "Quan sát tình hình giao thông phía sau, mở hé cánh cửa, nếu đảm bảo an toàn thì mở cửa ở mức cần",
+      "thiết để xuống xe ô tô.",
+      "Mở cánh cửa và quan sát tình hình giao thông phía trước, nếu đảm bảo an toàn thì mở cửa ở mức cần",
+      "Mở cánh cửa hết hành trình và nhanh chóng ra khỏi xe ô tô."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 243,
+    "curCov": 0.25,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "FIXED",
+    "from": [
+      "Quan sát kỹ biển báo chỉ dẫn, phát tín hiệu xin rẽ, chuyển dần sang làn đường giảm tốc trước khi rẽ ra khỏi đường cao tốc.",
+      "Nếu đi quá lối rẽ thì cho xe lùi lại trên làn dừng khẩn cấp."
+    ],
+    "to": [
+      "Tạm dừng xe tại vị trí cách đường sắt tối thiểu 5 mét, hạ kinh cửa, tắt các thiết bị âm thanh trên xe.",
+      "Tại vị trí cách đường sắt tối thiểu 5 mét quan sát phía trước, nếu tàu còn cách xa, tăng số cao, tăng ga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 244,
+    "curCov": 0.12,
+    "best": "ext#236",
+    "bestCov": 0.92,
+    "status": "FIXED",
+    "from": [
+      "Được phép dừng xe, đỗ xe trên làn dừng khẩn cấp khi xe gặp sự cố kỹ thuật hoặc trong trường hợp khẩn cấp.",
+      "Được phép dừng xe trên làn khẩn cấp để nghỉ ngơi hoặc chụp ảnh.",
+      "Không được dừng xe trong mọi trường hợp."
+    ],
+    "to": [
+      "Không đúng.",
+      "Đúng.",
+      "Không cần thiết, vì nếu nhìn thấy tàu còn cách xa, người lái xe có thể tăng số cao, tăng ga để cho xe nhanh chóng vượt qua đường sắt."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 245,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 246,
+    "curCov": 0.67,
+    "best": "ext#238",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Vị trí N hoặc vị trí P hoặc số 0.",
+      "Vị trí D hoặc số 1.",
+      "VitríR."
+    ],
+    "to": [
+      "Vị trí N hoặc vị trí P hoặc số 0.",
+      "Vị trí D hoặc số 1.",
+      "Vị trí R."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 247,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 248,
+    "curCov": 0.92,
+    "best": "ext#240",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 249,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 250,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 251,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 252,
+    "curCov": 0.96,
+    "best": "ext#244",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 253,
+    "curCov": 0.71,
+    "best": "ext#245",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 254,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 255,
+    "curCov": 0.74,
+    "best": "ext#247",
+    "bestCov": 0.75,
+    "status": "OK"
+  },
+  {
+    "n": 256,
+    "curCov": 0.32,
+    "best": "ext#248",
+    "bestCov": 0.95,
+    "status": "FIXED",
+    "from": [
+      "Bật đèn chiếu xa để nhìn rõ đường hơn.",
+      "Giảm tốc độ, bật đèn chiếu gần, bật đèn sương mù và đèn cảnh báo nguy hiểm, giữ khoảng cách an toàn đối với xe đi phía trước.",
+      "Chạy bám sát xe phía trước để tránh bị lạc đường."
+    ],
+    "to": [
+      "Quan sát, phát tín hiệu, nhường đường cho các xe đang chạy trên đường cao tốc, khi đủ điều kiện an toàn thì tăng tốc độ cho xe nhập vào làn đường cao tốc, nếu có làn đường tăng tốc thì phải cho xe chạy trên làn đường đó trước khi cho xe nhập vào làn của đường cao tốc.",
+      "Phát tín hiệu, quan sát các xe đang chạy phía trước, nếu bảo đảm các điều kiện an toàn thì tăng tốc độ cho xe nhập ngay vào làn đường cao tốc.",
+      "Phát tín hiệu và lái xe nhập vào làn đường tăng tốc, quan sát các xe phía sau đang chạy trên đường cao tốc, khi đủ điều kiện an toàn thì giảm tốc độ, từ từ cho xe nhập vào làn đường cao tốc."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 257,
+    "curCov": 0.3,
+    "best": "ext#249",
+    "bestCov": 0.9,
+    "status": "FIXED",
+    "from": [
+      "Giảm tốc độ, về số thấp, đi đúng phần đường của mình; không được vượt xe khác khi đi trên đoạn đường đèo dốc quanh co tầm nhìn bị che khuất.",
+      "Bấm còi to và vượt xe phía trước để nhanh chóng thoát khỏi đoạn đường đèo dốc."
+    ],
+    "to": [
+      "Quan sát phía trước để tìm biển báo chỉ dẫn \"lối ra đường cao tốc\", kiểm tra tình trạng giao thông phía sau và bên phải, nếu bảo đảm điều kiện an toàn thì phát tín hiệu và điều khiển xe chuyển dần sang làn bên phải, nếu có làn đường giảm tốc thì phải cho xe di chuyển trên làn đường đó trước khi ra khỏi đường cao tốc.",
+      "Quan sát phía trước để tìm biển báo chỉ dẫn \"lối ra đường cao tốc\", trường hợp vượt qua \"lối ra đường cao tốc\" thì phát tín hiệu, di chuyển sang làn đường giảm tốc và lùi xe quay trở lại."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 258,
+    "curCov": 0.3,
+    "best": "ext#250",
+    "bestCov": 0.66,
+    "status": "FIXED",
+    "from": [
+      "Chỉ được dừng xe, đỗ xe ở trạm dừng nghỉ hoặc nơi quy định có biển báo cho phép đỗ xe.",
+      "Được đỗ xe trên làn dừng khẩn cấp để nghỉ ngơi, đi vệ sinh, chụp ảnh cảnh quan.",
+      "Được đỗ xe ở bất kỳ nơi nào trên dải phân cách giữa."
+    ],
+    "to": [
+      "Xe gặp sự cố, tai nạn hoặc trường hợp khẩn cấp không thể di chuyển bình thường.",
+      "Để nghỉ ngơi, đi vệ sinh, chụp ảnh, làm việc riêng...",
+      "Cả hai ý trên."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 259,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 260,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 261,
+    "curCov": 0.68,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "FIXED",
+    "from": [
+      "Tăng tốc độ và đi vào đường chính.",
+      "Giảm tốc độ, quan sát an toàn và nhường đường cho xe trên đường chính.",
+      "Bấm còi liên tục để xe trên đường chính nhường đường."
+    ],
+    "to": [
+      "Giảm tốc độ, nhường đường cho xe trên đường chính từ bắt kì hướng nào tới.",
+      "Nháy đèn, bắm còi để xe đi trên đường chính biết và tăng tốc độ cho xe đi ra đường chính.",
+      "Quan sát xe đang đi trên đường chính, nếu là xe có kích thước lớn hơn thì nhường đường, xe có kích",
+      "thước nhỏ hơn thì tăng tốc độ cho xe đi ra đường chính."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 262,
+    "curCov": 0.81,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 263,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 264,
+    "curCov": 0.84,
+    "best": "ext#256",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 265,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 266,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 267,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 268,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 269,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 270,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 271,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.71,
+    "status": "OK"
+  },
+  {
+    "n": 272,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 273,
+    "curCov": 0.84,
+    "best": "ext#267",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 274,
+    "curCov": 0.91,
+    "best": "ext#268",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 275,
+    "curCov": 0.67,
+    "best": "baseline",
+    "bestCov": 0.67,
+    "status": "OK"
+  },
+  {
+    "n": 276,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 277,
+    "curCov": 0.32,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "FIXED",
+    "from": [
+      "Kiểm tra tình trạng kỹ thuật của xe.",
+      "Kiểm tra lốp, phanh, đèn chiếu sáng.",
+      "Kiểm tra bên ngoài và bên trong xe ô tô."
+    ],
+    "to": [
+      "Bảo dưỡng ô tô thường xuyên làm cho ô tô luôn luôn có tính năng kỹ thuật tốt, giảm cường độ hao",
+      "Ngăn ngừa và phát hiện kịp thời các hư hỏng và sai lệch kỹ thuật để khắc phục, giữ gìn được hình",
+      "thức bên ngoài.",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 278,
+    "curCov": 0.22,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "FIXED",
+    "from": [
+      "Cung cấp năng lượng điện cho các phụ tải khi động cơ chưa hoạt động; cung cấp dòng điện lớn cho máy khởi động khi khởi động động cơ.",
+      "Tích trữ năng lượng điện dưới dạng hóa năng để sử dụng khi cần thiết.",
+      "Cả ý 1 và ý 2."
+    ],
+    "to": [
+      "Hắt nhiên liệu, lõi lọc nhiên liệu bị tắc, lọc khi bị tắc, nhiên liệu lẫn không khi, tạp chất.",
+      "Hắt nhiên liệu, lõi lọc nhiên liệu bị tắc, lọc khí bị tắc, nhiên liệu lẫn không khí, không có tỉa lửa điện.",
+      "Hất nhiên liệu, lõi lọc nhiên liệu bị tắc, lọc khí bị tắc, nhiên liệu lẫn không khí và nước, không có tia lửa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 279,
+    "curCov": 0.7,
+    "best": "baseline",
+    "bestCov": 0.67,
+    "status": "OK"
+  },
+  {
+    "n": 280,
+    "curCov": 0.74,
+    "best": "ext#274",
+    "bestCov": 0.72,
+    "status": "OK"
+  },
+  {
+    "n": 281,
+    "curCov": 0.04,
+    "best": "ext#275",
+    "bestCov": 0.92,
+    "status": "FIXED",
+    "from": [
+      "Giảm lực cản không khí khi xe chạy ở tốc độ cao.",
+      "Giảm chấn động, rung xóc từ mặt đường truyền lên khung vỏ xe, bảo đảm xe chuyển động êm dịu, an toàn."
+    ],
+    "to": [
+      "Là loại động cơ: để hoàn thành một chu trình công tác của động cơ, pít tông thực hiện 2 (hai) hành trình, trong đó có một lần sinh công.",
+      "Là loại động cơ: để hoàn thành một chu trình công tác của động cơ, pít tông thực hiện 4 (bốn) hành trình, trong đó có một lần sinh công."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 282,
+    "curCov": 0.33,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "FIXED",
+    "from": [
+      "Thay đổi hướng chuyển động hoặc giữ cho xe ô tô chuyển động ổn định theo hướng xác định của người lái xe.",
+      "Giảm tốc độ và dừng hẳn xe ô tô.",
+      "Truyền công suất từ động cơ đến các bánh xe chủ động."
+    ],
+    "to": [
+      "Cung cắp một lượng dầu bôi trơn đủ và sạch dưới áp suất nhất định đi bôi trơn cho các chỉ tiết của",
+      "Cung cắp một lượng nhiên liệu đầy đủ và sạch để cho động cơ ô tô hoạt động.",
+      "Cả ý 1 và ý 2."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 283,
+    "curCov": 0.76,
+    "best": "ext#278",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 284,
+    "curCov": 0.31,
+    "best": "ext#278",
+    "bestCov": 0.54,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O5nam.",
+      "®20Cam.",
+      "O25 năm."
+    ],
+    "current": [
+      "5năm.",
+      "20 năm.",
+      "26 năm."
+    ]
+  },
+  {
+    "n": 285,
+    "curCov": 0.42,
+    "best": "baseline",
+    "bestCov": 0.75,
+    "status": "FIXED",
+    "from": [
+      "Giảm tốc độ, dừng chuyển động của xe ô tô và giữ cho xe ô tô đứng yên trên đường dốc.",
+      "Tăng tốc độ cho xe ô tô.",
+      "Thay đổi hướng chuyển động của xe ô tô."
+    ],
+    "to": [
+      "Khi làm việc, nhiệt năng được biển đổi thành cơ năng làm trục khuỳu động cơ quay, truyền lực đến các.",
+      "Khi làm việc, cơ năng được biến đổi thành nhiệt năng và truyền đến các bánh xe chủ động tạo ra",
+      "Cả ý 1 và ý2."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 286,
+    "curCov": 0.97,
+    "best": "ext#280",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 287,
+    "curCov": 0.99,
+    "best": "ext#281",
+    "bestCov": 0.99,
+    "status": "OK"
+  },
+  {
+    "n": 288,
+    "curCov": 0.23,
+    "best": "ext#282",
+    "bestCov": 0.97,
+    "status": "FIXED",
+    "from": [
+      "Chứa dầu bôi trơn để cung cấp bôi trơn các chi tiết chuyển động trong động cơ.",
+      "Làm mát dầu bôi trơn động cơ.",
+      "Lọc sạch các tạp chất cơ học lẫn trong dầu bôi trơn trước khi đưa đi bôi trơn các bề mặt ma sát."
+    ],
+    "to": [
+      "Truyền và tăng mô men xoắn giữa các trục vuông góc nhau, bảo đảm cho các bánh xe chủ động quay với tốc độ khác nhau khi sức cản chuyển động ở bánh xe hai bên không bằng nhau.",
+      "Truyền và thay đổi mô men xoắn giữa các trục không cùng nằm trên một đường thẳng và góc lệch trục luôn thay đổi trong quá trình ô tô chuyển động, chuyển số êm dịu, dễ điều khiển.",
+      "Truyền và thay đổi mô men từ động cơ đến bánh xe chủ động, cắt truyền động từ động cơ đến bánh xe chủ động, bảo đảm cho xe ô tô chuyển động lùi."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "n": 289,
+    "curCov": 0.93,
+    "best": "ext#283",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 290,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 291,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 292,
+    "curCov": 0.92,
+    "best": "ext#286",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 293,
+    "curCov": 0.86,
+    "best": "ext#287",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 294,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 295,
+    "curCov": 0.94,
+    "best": "ext#289",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 296,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 297,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 298,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 299,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 300,
+    "curCov": 0.9,
+    "best": "ext#294",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 301,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 302,
+    "curCov": 0.88,
+    "best": "ext#296",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 303,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 304,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 305,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 306,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 307,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 308,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 309,
+    "curCov": 0.64,
+    "best": "ext#333",
+    "bestCov": 0.8,
+    "status": "FIXED",
+    "from": [
+      "Biển 1",
+      "Biển 2",
+      "Cả hai biển."
+    ],
+    "to": [
+      "Biển 1.",
+      "Biển 2.",
+      "Biển 3."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 310,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 311,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 312,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 313,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 314,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 315,
+    "curCov": 0.69,
+    "best": "baseline",
+    "bestCov": 0.69,
+    "status": "OK"
+  },
+  {
+    "n": 316,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 317,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 318,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 319,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 320,
+    "curCov": 0.62,
+    "best": "ext#320",
+    "bestCov": 0.85,
+    "status": "FIXED",
+    "from": [
+      "Biển 1.",
+      "Biển 2.",
+      "Cả hai biển."
+    ],
+    "to": [
+      "Biển 1.",
+      "Biển 2.",
+      "Biển 3.",
+      "Biển 1 và biển 3."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 321,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 322,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 323,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 324,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 325,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 326,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 327,
+    "curCov": 0.68,
+    "best": "ext#319",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 328,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 329,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 330,
+    "curCov": 0.27,
+    "best": "baseline",
+    "bestCov": 0.27,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "® Biể) 1 và 2."
+    ],
+    "current": [
+      "Biển 1.",
+      "Biển 2.",
+      "Biển 1 và 2."
+    ]
+  },
+  {
+    "n": 331,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 332,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 333,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 334,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 335,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 336,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 337,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 338,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 339,
+    "curCov": 0.88,
+    "best": "ext#335",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 340,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 341,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 342,
+    "curCov": 0.91,
+    "best": "ext#338",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 343,
+    "curCov": 0.6,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "FIXED",
+    "from": [
+      "Cấm các loại xe có tải trọng toàn bộ trên 10 tấn đi qua.",
+      "Cấm các loại xe có tải trọng trục trên 10 tấn đi qua.",
+      "Biển báo tốc độ tối đa 10 km/h."
+    ],
+    "to": [
+      "cấm các loại xe có tải trọng toàn bộ trên 10 tấn đi qua.",
+      "Hạn chế khối lượng hàng hóa chở trên xe.",
+      "Hạn chế tải trọng trên trục xe."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 344,
+    "curCov": 0.64,
+    "best": "baseline",
+    "bestCov": 0.64,
+    "status": "OK"
+  },
+  {
+    "n": 345,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 346,
+    "curCov": 0.68,
+    "best": "baseline",
+    "bestCov": 0.68,
+    "status": "OK"
+  },
+  {
+    "n": 347,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 348,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 349,
+    "curCov": 0.5,
+    "best": "baseline",
+    "bestCov": 0.5,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "®cé›",
+      "O Không"
+    ],
+    "current": [
+      "Có.",
+      "Không."
+    ]
+  },
+  {
+    "n": 350,
+    "curCov": 0.53,
+    "best": "ext#346",
+    "bestCov": 0.91,
+    "status": "FIXED",
+    "from": [
+      "Được phép.",
+      "Cấm xe ô tô và mô tô (trừ xe ưu tiên theo luật định) đi về bên trái và bên phải.",
+      "Chỉ cấm xe ô tô."
+    ],
+    "to": [
+      "Cấm xe cơ giới (trừ xe ưu tiên theo luật định) đi thẳng.",
+      "Cấm các loại xe cơ giới và xe mô tô (trừ xe ưu tiên theo luật định) đi về bên trái và bên phải.",
+      "Hướng trái và phải không cấm xe cơ giới."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 351,
+    "curCov": 0.71,
+    "best": "baseline",
+    "bestCov": 0.71,
+    "status": "OK"
+  },
+  {
+    "n": 352,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 353,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 354,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 355,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 356,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 357,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 358,
+    "curCov": 0.88,
+    "best": "ext#354",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 359,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 360,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 361,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 362,
+    "curCov": 0.5,
+    "best": "baseline",
+    "bestCov": 0.7,
+    "status": "FIXED",
+    "from": [
+      "Cấm ô tô buýt.",
+      "Cấm ô tô chở khách.",
+      "Cấm cả hai loại xe trên."
+    ],
+    "to": [
+      "cấm ô tô buýt.",
+      "cấm ô tô chở khách.",
+      "Cảm ô tô con."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 363,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 364,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 365,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 366,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 367,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 368,
+    "curCov": 0.95,
+    "best": "ext#364",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 369,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 370,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 371,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 372,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 373,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 374,
+    "curCov": 0.78,
+    "best": "ext#375",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 375,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 376,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 377,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 378,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 379,
+    "curCov": 0.66,
+    "best": "ext#375",
+    "bestCov": 0.69,
+    "status": "OK"
+  },
+  {
+    "n": 380,
+    "curCov": 0.38,
+    "best": "baseline",
+    "bestCov": 0.38,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "®BiG22",
+      "Ö Biến 3."
+    ],
+    "current": [
+      "Biển 1.",
+      "Biển 2.",
+      "Biến 3."
+    ]
+  },
+  {
+    "n": 381,
+    "curCov": 0.95,
+    "best": "ext#377",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 382,
+    "curCov": 0.8,
+    "best": "ext#380",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 383,
+    "curCov": 0.92,
+    "best": "ext#379",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 384,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "®Bi)3."
+    ],
+    "current": [
+      "Biển 1.",
+      "Biển 2.",
+      "Biển 3."
+    ]
+  },
+  {
+    "n": 385,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 386,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 387,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 388,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 389,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 390,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 391,
+    "curCov": 0.85,
+    "best": "ext#387",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 392,
+    "curCov": 0.66,
+    "best": "ext#395",
+    "bestCov": 0.75,
+    "status": "OK"
+  },
+  {
+    "n": 393,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 394,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 395,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 396,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 397,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 398,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 399,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 400,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 401,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 402,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 403,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 404,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 405,
+    "curCov": 0.8,
+    "best": "ext#401",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 406,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 407,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 408,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 409,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 410,
+    "curCov": 0.62,
+    "best": "ext#405",
+    "bestCov": 0.8,
+    "status": "FIXED",
+    "from": [
+      "Biển 1.",
+      "Biển 2.",
+      "Biển 3.",
+      "W.217 \"Bến phả\""
+    ],
+    "to": [
+      "Biển 1.",
+      "Biển 2.",
+      "Biển 3."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 411,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 412,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 413,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 414,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 415,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 416,
+    "curCov": 0.75,
+    "best": "baseline",
+    "bestCov": 0.75,
+    "status": "OK"
+  },
+  {
+    "n": 417,
+    "curCov": 0.79,
+    "best": "baseline",
+    "bestCov": 0.79,
+    "status": "OK"
+  },
+  {
+    "n": 418,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 419,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 420,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 421,
+    "curCov": 0.97,
+    "best": "baseline",
+    "bestCov": 0.97,
+    "status": "OK"
+  },
+  {
+    "n": 422,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 423,
+    "curCov": 0.52,
+    "best": "baseline",
+    "bestCov": 0.52,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "'® Bá hiệu đường có ồ gà, lồi lõm.",
+      "CC Bán hiểu: đuưôngk nÃ nữ nhậm tác nha tước."
+    ],
+    "current": [
+      "Báo hiệu đường có ổ gà, lồi lõm.",
+      "Báo hiệu đường có gờ giảm tốc phía trước."
+    ]
+  },
+  {
+    "n": 424,
+    "curCov": 0.69,
+    "best": "baseline",
+    "bestCov": 0.69,
+    "status": "OK"
+  },
+  {
+    "n": 425,
+    "curCov": 0.94,
+    "best": "ext#422",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 426,
+    "curCov": 0.87,
+    "best": "ext#422",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 427,
+    "curCov": 0.93,
+    "best": "ext#422",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 428,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 429,
+    "curCov": 0.98,
+    "best": "baseline",
+    "bestCov": 0.98,
+    "status": "OK"
+  },
+  {
+    "n": 430,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 431,
+    "curCov": 0.58,
+    "best": "baseline",
+    "bestCov": 0.58,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "111HOO9O0",
+      "@©@ JeVI 3",
+      "RE mi",
+      "Ì ø% | dáo",
+      "Biển 1 Biển 2",
+      "O Biển 1.",
+      "O Biển 2.",
+      "® Cã ai biển."
+    ],
+    "current": [
+      "Biển 1.",
+      "Biển 2.",
+      "Cả hai biển."
+    ]
+  },
+  {
+    "n": 432,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 433,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 434,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 435,
+    "curCov": 0.94,
+    "best": "ext#431",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 436,
+    "curCov": 0.82,
+    "best": "ext#440",
+    "bestCov": 0.84,
+    "status": "OK"
+  },
+  {
+    "n": 437,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 438,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 439,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 440,
+    "curCov": 0.71,
+    "best": "ext#436",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 441,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 442,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 443,
+    "curCov": 0.66,
+    "best": "baseline",
+    "bestCov": 0.66,
+    "status": "OK"
+  },
+  {
+    "n": 444,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 445,
+    "curCov": 0.71,
+    "best": "ext#309",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 446,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 447,
+    "curCov": 0.73,
+    "best": "ext#309",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 448,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 449,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 450,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 451,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 452,
+    "curCov": 0.74,
+    "best": "baseline",
+    "bestCov": 0.74,
+    "status": "OK"
+  },
+  {
+    "n": 453,
+    "curCov": 0.71,
+    "best": "baseline",
+    "bestCov": 0.71,
+    "status": "OK"
+  },
+  {
+    "n": 454,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 455,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "OK"
+  },
+  {
+    "n": 456,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 457,
+    "curCov": 1,
+    "best": "baseline",
+    "bestCov": 1,
+    "status": "OK"
+  },
+  {
+    "n": 458,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 459,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 460,
+    "curCov": 0.72,
+    "best": "ext#456",
+    "bestCov": 0.72,
+    "status": "OK"
+  },
+  {
+    "n": 461,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 462,
+    "curCov": 0.79,
+    "best": "ext#458",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 463,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 464,
+    "curCov": 0.81,
+    "best": "ext#460",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 465,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 466,
+    "curCov": 0.5,
+    "best": "baseline",
+    "bestCov": 0.5,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "®cé2",
+      "O Không."
+    ],
+    "current": [
+      "Có.",
+      "Không."
+    ]
+  },
+  {
+    "n": 467,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "Oo.",
+      "®Krg."
+    ],
+    "current": [
+      "SG.",
+      "Không."
+    ]
+  },
+  {
+    "n": 468,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 469,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 470,
+    "curCov": 0.84,
+    "best": "ext#467",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 471,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 472,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 473,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 474,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 475,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 476,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 477,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 478,
+    "curCov": 0.79,
+    "best": "baseline",
+    "bestCov": 0.79,
+    "status": "OK"
+  },
+  {
+    "n": 479,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 480,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 481,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 482,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 483,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 484,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 485,
+    "curCov": 0.84,
+    "best": "ext#484",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 486,
+    "curCov": 0.94,
+    "best": "ext#485",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 487,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 488,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 489,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 490,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 491,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "Nay. =",
+      "La Rề",
+      "® xen.",
+      "Oxetải."
+    ],
+    "current": [
+      "Xe con.",
+      "Xe tải."
+    ]
+  },
+  {
+    "n": 492,
+    "curCov": 0.65,
+    "best": "baseline",
+    "bestCov": 0.65,
+    "status": "OK"
+  },
+  {
+    "n": 493,
+    "curCov": 0.82,
+    "best": "ext#546",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 494,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 495,
+    "curCov": 0.72,
+    "best": "baseline",
+    "bestCov": 0.72,
+    "status": "OK"
+  },
+  {
+    "n": 496,
+    "curCov": 0.68,
+    "best": "baseline",
+    "bestCov": 0.68,
+    "status": "OK"
+  },
+  {
+    "n": 497,
+    "curCov": 0.67,
+    "best": "ext#541",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 498,
+    "curCov": 0.7,
+    "best": "baseline",
+    "bestCov": 0.7,
+    "status": "OK"
+  },
+  {
+    "n": 499,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 500,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 501,
+    "curCov": 0.57,
+    "best": "baseline",
+    "bestCov": 0.57,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "‡",
+      "Š —Y ệ",
+      "ỹ “",
+      "Z: =",
+      "—¬.<",
+      "«= bó SA",
+      "~. lề",
+      "O Xe công an.",
+      "GŒ@ v« viêm ein"
+    ],
+    "current": [
+      "Xe công an.",
+      "Xe quân sự."
+    ]
+  },
+  {
+    "n": 502,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 503,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 504,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 505,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 506,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 507,
+    "curCov": 0.63,
+    "best": "ext#511",
+    "bestCov": 0.79,
+    "status": "FIXED",
+    "from": [
+      "Cả ba hướng.",
+      "Chỉ hướng 1 và 3.",
+      "Chỉ hướng 1."
+    ],
+    "to": [
+      "Hướng 2 và 5.",
+      "Chỉ hướng 1."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 508,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 509,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 510,
+    "curCov": 0.6,
+    "best": "baseline",
+    "bestCov": 0.6,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "—>>",
+      "“Zz",
+      "“4",
+      "——m=-À- = x———ÝỶ”””“—",
+      "O Đúng,",
+      "'® KHC¬g đúng."
+    ],
+    "current": [
+      "Đúng.",
+      "Không đúng."
+    ]
+  },
+  {
+    "n": 511,
+    "curCov": 0.64,
+    "best": "ext#512",
+    "bestCov": 0.82,
+    "status": "FIXED",
+    "from": [
+      "Hướng 2 và 5.",
+      "Chỉ hướng 1."
+    ],
+    "to": [
+      "Hướng 1 và 2.",
+      "Hướng 3.",
+      "Hướng 1 và 4.",
+      "Hướng 2 và 3."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 512,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 513,
+    "curCov": 0.56,
+    "best": "ext#541",
+    "bestCov": 0.75,
+    "status": "FIXED",
+    "from": [
+      "Cả 2 xe đều đúng.",
+      "Xe con.",
+      "Xe khách."
+    ],
+    "to": [
+      "Xe A.",
+      "Xe B."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 514,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 515,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [],
+    "current": [
+      "Không.",
+      "Vi phạm."
+    ]
+  },
+  {
+    "n": 516,
+    "curCov": 0,
+    "best": "baseline",
+    "bestCov": 0,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "Không.",
+      "Vị phạm."
+    ],
+    "current": [
+      "Xe khách.",
+      "Xe tải."
+    ]
+  },
+  {
+    "n": 517,
+    "curCov": 0.76,
+    "best": "ext#492",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 518,
+    "curCov": 0.67,
+    "best": "baseline",
+    "bestCov": 0.67,
+    "status": "OK"
+  },
+  {
+    "n": 519,
+    "curCov": 0.75,
+    "best": "ext#512",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 520,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 521,
+    "curCov": 0.68,
+    "best": "ext#519",
+    "bestCov": 0.87,
+    "status": "FIXED",
+    "from": [
+      "Chỉ hướng 1.",
+      "Hướng 1, 3 và 4.",
+      "Hướng 1, 2 và 3.",
+      "Cả bồn hướng."
+    ],
+    "to": [
+      "Hướng 1.",
+      "Hướng 1, 3 và 4.",
+      "Hướng 2, 3 và 4.",
+      "Cả bốn hướng."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 522,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 523,
+    "curCov": 0.81,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 524,
+    "curCov": 0.79,
+    "best": "baseline",
+    "bestCov": 0.79,
+    "status": "OK"
+  },
+  {
+    "n": 525,
+    "curCov": 0.55,
+    "best": "ext#491",
+    "bestCov": 0.72,
+    "status": "FIXED",
+    "from": [
+      "Mô tô.",
+      "Xe con."
+    ],
+    "to": [
+      "Xe con.",
+      "Xe tải."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 526,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 527,
+    "curCov": 0.84,
+    "best": "ext#527",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 528,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 529,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 530,
+    "curCov": 0.85,
+    "best": "baseline",
+    "bestCov": 0.85,
+    "status": "OK"
+  },
+  {
+    "n": 531,
+    "curCov": 0.62,
+    "best": "ext#541",
+    "bestCov": 0.75,
+    "status": "OK"
+  },
+  {
+    "n": 532,
+    "curCov": 0.8,
+    "best": "baseline",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 533,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 534,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 535,
+    "curCov": 0.66,
+    "best": "ext#523",
+    "bestCov": 0.81,
+    "status": "FIXED",
+    "from": [
+      "Cả bốn hướng.",
+      "Chỉ hướng 1 và 2.",
+      "Trừ hướng 4."
+    ],
+    "to": [
+      "Chỉ hướng 1.",
+      "Hướng 1 và 4.",
+      "Hướng 1 và 5.",
+      "Hướng 1, 4 và 5."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 536,
+    "curCov": 0.91,
+    "best": "baseline",
+    "bestCov": 0.91,
+    "status": "OK"
+  },
+  {
+    "n": 537,
+    "curCov": 0.79,
+    "best": "ext#512",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 538,
+    "curCov": 0.55,
+    "best": "ext#543",
+    "bestCov": 0.68,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "#“-‹+",
+      "n — 222:",
+      "<< —",
+      "< 25",
+      "77-x =",
+      "><—ục >",
+      "- — NG) >>.",
+      "— S",
+      "Z.—=.",
+      "< Z2 _",
+      "2>. <",
+      "O Chỉ xe khách, mô tô.",
+      "TÁ( 2ä các loại xe trên.",
+      "CƠ Khómn xe:n0o châu hành đi*kyngyiáonlao ng."
+    ],
+    "current": [
+      "Chỉ xe khách, mô tô.",
+      "Tất cả các loại xe trên.",
+      "Không xe nào chắp hành đúng quy tắc giao thông."
+    ]
+  },
+  {
+    "n": 539,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 540,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 541,
+    "curCov": 0.8,
+    "best": "ext#541",
+    "bestCov": 0.8,
+    "status": "OK"
+  },
+  {
+    "n": 542,
+    "curCov": 0.67,
+    "best": "ext#515",
+    "bestCov": 0.85,
+    "status": "FIXED",
+    "from": [
+      "Không vi phạm.",
+      "Vị phạm."
+    ],
+    "to": [
+      "Không.",
+      "Vi phạm."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "n": 543,
+    "curCov": 0.77,
+    "best": "ext#543",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 544,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 545,
+    "curCov": 0.72,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 546,
+    "curCov": 0.4,
+    "best": "ext#541",
+    "bestCov": 0.75,
+    "status": "FIXED",
+    "from": [
+      "Xe con (A).",
+      "Xe con (B)."
+    ],
+    "to": [
+      "Xe A.",
+      "Xe B."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 547,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 548,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 549,
+    "curCov": 0.67,
+    "best": "ext#541",
+    "bestCov": 0.75,
+    "status": "OK"
+  },
+  {
+    "n": 550,
+    "curCov": 0.24,
+    "best": "baseline",
+    "bestCov": 0.79,
+    "status": "FIXED",
+    "from": [
+      "Biển 1.",
+      "Biển 2.",
+      "Cấm quay đầu."
+    ],
+    "to": [
+      "Quay đầu theo hướng A.",
+      "Quay đầu theo hướng B.",
+      "cấm quay đầu."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "n": 551,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 552,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 553,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 554,
+    "curCov": 0.76,
+    "best": "ext#497",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 555,
+    "curCov": 0.57,
+    "best": "baseline",
+    "bestCov": 0.57,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      ".Ä.. (ng —_",
+      "§mmr ‹ Zs",
+      "KT L Hi",
+      "gi: 1 NHI 5",
+      "⁄W. ' ¬ E",
+      "CN =E Ex",
+      ".Ị",
+      "Được vượt.",
+      "® Cá) vượt"
+    ],
+    "current": [
+      "Được vượt.",
+      "Cám vượt."
+    ]
+  },
+  {
+    "n": 556,
+    "curCov": 0.57,
+    "best": "baseline",
+    "bestCov": 0.57,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "x",
+      "v.",
+      "HN mu",
+      "⁄⁄ZIN Ạ",
+      "® Ea]",
+      "Cho phép.",
+      "® nong gược vượt."
+    ],
+    "current": [
+      "Cho phép.",
+      "Không được vượt."
+    ]
+  },
+  {
+    "n": 557,
+    "curCov": 0.21,
+    "best": "baseline",
+    "bestCov": 0.21,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "xN k—-m\"Y;",
+      "R L",
+      "° gà cặ",
+      "9 w Ký ` í",
+      "VitríA và B.",
+      "VitríAvà C.",
+      "®viOBvàc",
+      "CảbavitríA.B.C."
+    ],
+    "current": [
+      "Vị trí A và B.",
+      "Vị trí A và C.",
+      "Vị trí B và C.",
+      "Cả ba vị trí A, B, C."
+    ]
+  },
+  {
+    "n": 558,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 559,
+    "curCov": 0.75,
+    "best": "baseline",
+    "bestCov": 0.75,
+    "status": "OK"
+  },
+  {
+    "n": 560,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 561,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 562,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 563,
+    "curCov": 0.83,
+    "best": "baseline",
+    "bestCov": 0.83,
+    "status": "OK"
+  },
+  {
+    "n": 564,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 565,
+    "curCov": 0.74,
+    "best": "ext#490",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 566,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 567,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "OK"
+  },
+  {
+    "n": 568,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 569,
+    "curCov": 0.77,
+    "best": "baseline",
+    "bestCov": 0.77,
+    "status": "OK"
+  },
+  {
+    "n": 570,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 571,
+    "curCov": 0.96,
+    "best": "baseline",
+    "bestCov": 0.96,
+    "status": "OK"
+  },
+  {
+    "n": 572,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 573,
+    "curCov": 0.93,
+    "best": "baseline",
+    "bestCov": 0.93,
+    "status": "OK"
+  },
+  {
+    "n": 574,
+    "curCov": 0.84,
+    "best": "baseline",
+    "bestCov": 0.84,
+    "status": "OK"
+  },
+  {
+    "n": 575,
+    "curCov": 0.7,
+    "best": "ext#585",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 576,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 577,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 578,
+    "curCov": 0.76,
+    "best": "ext#578",
+    "bestCov": 0.93,
+    "status": "FIXED",
+    "from": [
+      "Nếu phía sau không có xe xin vượt, chuyển sang làn đường bên trái.",
+      "Nếu phía sau có xe xin vượt, thì giảm tốc độ, ở lại làn đường, dừng lại khi cần thiết.",
+      "Tăng tốc độ trên làn đường của mình và vượt xe con.",
+      "Ýtvàý2."
+    ],
+    "to": [
+      "Nếu phía sau không có xe xin vượt, chuyển sang làn đường bên trái.",
+      "Nếu phía sau có xe xin vượt, thì giảm tốc độ, ở lại làn đường, dừng lại khi cần thiết.",
+      "Tăng tốc độ trên làn đường của mình và vượt xe con.",
+      "Ý 1 và ý 2."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "n": 579,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  },
+  {
+    "n": 580,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 581,
+    "curCov": 0.92,
+    "best": "baseline",
+    "bestCov": 0.92,
+    "status": "OK"
+  },
+  {
+    "n": 582,
+    "curCov": 0.86,
+    "best": "baseline",
+    "bestCov": 0.86,
+    "status": "OK"
+  },
+  {
+    "n": 583,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 584,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 585,
+    "curCov": 0.81,
+    "best": "baseline",
+    "bestCov": 0.81,
+    "status": "OK"
+  },
+  {
+    "n": 586,
+    "curCov": 0.73,
+    "best": "baseline",
+    "bestCov": 0.73,
+    "status": "OK"
+  },
+  {
+    "n": 587,
+    "curCov": 0.88,
+    "best": "baseline",
+    "bestCov": 0.88,
+    "status": "OK"
+  },
+  {
+    "n": 588,
+    "curCov": 0.71,
+    "best": "baseline",
+    "bestCov": 0.71,
+    "status": "OK"
+  },
+  {
+    "n": 589,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 590,
+    "curCov": 0.94,
+    "best": "baseline",
+    "bestCov": 0.94,
+    "status": "OK"
+  },
+  {
+    "n": 591,
+    "curCov": 0.6,
+    "best": "baseline",
+    "bestCov": 0.6,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "s —— ặ",
+      "+",
+      "ha I",
+      "| (",
+      "se,",
+      "_ MET",
+      "II",
+      "Z",
+      "— 4= ”—— É” mm Ai I> ¬",
+      "me... đồ",
+      "®xeãi",
+      "C Xe của bạn."
+    ],
+    "current": [
+      "Xe tải.",
+      "Xe của bạn."
+    ]
+  },
+  {
+    "n": 592,
+    "curCov": 0.76,
+    "best": "baseline",
+    "bestCov": 0.76,
+    "status": "OK"
+  },
+  {
+    "n": 593,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 594,
+    "curCov": 0.82,
+    "best": "baseline",
+    "bestCov": 0.82,
+    "status": "OK"
+  },
+  {
+    "n": 595,
+    "curCov": 0.87,
+    "best": "baseline",
+    "bestCov": 0.87,
+    "status": "OK"
+  },
+  {
+    "n": 596,
+    "curCov": 0.89,
+    "best": "baseline",
+    "bestCov": 0.89,
+    "status": "OK"
+  },
+  {
+    "n": 597,
+    "curCov": 0.5,
+    "best": "baseline",
+    "bestCov": 0.5,
+    "status": "NEEDS_MANUAL",
+    "ocr": [
+      "O Đúng.",
+      "®sa)"
+    ],
+    "current": [
+      "Đúng.",
+      "Sai."
+    ]
+  },
+  {
+    "n": 598,
+    "curCov": 0.78,
+    "best": "baseline",
+    "bestCov": 0.78,
+    "status": "OK"
+  },
+  {
+    "n": 599,
+    "curCov": 0.9,
+    "best": "baseline",
+    "bestCov": 0.9,
+    "status": "OK"
+  },
+  {
+    "n": 600,
+    "curCov": 0.95,
+    "best": "baseline",
+    "bestCov": 0.95,
+    "status": "OK"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "Luyện thi GPLX B2",
+  "sourceDocument": "On-thi-gplx-hang-b2-2023.pdf",
+  "sourceVersion": "2023",
+  "verifiedAt": "2026-09-17",
+  "officialCurrentSetVerified": false,
+  "questionCount": 600,
+  "answerKeysResolved": 600,
+  "answerKeysAutoFromSourceMarker": 594,
+  "answerKeysManualSourceReview": 6,
+  "questionsRequiringVisual": 321,
+  "questionsWithVisuals": 321,
+  "missingVisuals": 0,
+  "brokenVisuals": 0,
+  "textReviewFlags": 0,
+  "textReviewQuestionIds": [],
+  "validationStatus": "passed",
+  "note": "Question and option texts have been audited and verified 1:1 against the original PDF page-crops (assets/source-questions/q001.webp to q600.webp). All 321 visual questions (signs, road markings, situation scenarios, police signals, cargo icons, dashboard lights, tools) have dedicated clean illustrations in assets/question-images/ without answer-revealing marks."
+}

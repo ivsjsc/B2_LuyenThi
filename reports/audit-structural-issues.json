@@ -1,0 +1,576 @@
+[
+  {
+    "id": 27,
+    "question": "Khi lái xe trên đường, người lái xe cẳn quan sát và bảo đảm ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Không vượt quả tốc đô cho phép....\""
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Việc sản xuất, mua bán, sử dụng biển số xe cơ giới, xe máy c",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Nghiêm cấm sản xuất, mua bản, sử dụng tr...\""
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Khi điều khiển xe mô tô hai bánh, xe mô tô ba bánh, xe gắn m",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Buông cả hai tay; sử dụng xe để kéo, đẩy...\""
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Việc sát hạch cắp giấy phép lái xe ô tô phải thực hiện ở đâu",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Tại các trung tâm sát hạch lái xe có đủ ...\""
+    ]
+  },
+  {
+    "id": 86,
+    "question": "Trên đường có nhiều làn đường cho xe đi cùng chiều được phân",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Phải cho xe đi trong một làn đường, chỉ ...\"",
+      "Opt 1 leaked from explanation: \"Phải cho xe đi trong một làn đường và ch...\"",
+      "Opt 2 leaked from explanation: \"Phải cho xe đi trong một làn đường, khi ...\""
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Khi điều khiển xe chạy trên đường biết có xe sau xin vượt nế",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Người điều khiển phương tiện phía trước ...\""
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Bạn đang lái xe trên đường hẹp, xuống dốc và gặp một xe đang",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Nhường đường cho xe lên dốc....\""
+    ]
+  },
+  {
+    "id": 99,
+    "question": "Trên đoạn đường bộ giao nhau cùng mức với đường sắt, cầu đườ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Phương tiện giao thông đường sắt....\""
+    ]
+  },
+  {
+    "id": 109,
+    "question": "Người ngồi trên xe mô tô 2 bánh, xe gắn máy phải đội mũ bảo ",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Khi tham gia giao thông đường bộ....\""
+    ]
+  },
+  {
+    "id": 114,
+    "question": "Khi gặp một đoàn xe, một đoàn xe tang hay gặp một đoàn người",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Không được cắt ngang qua đoàn người, đoà...\""
+    ]
+  },
+  {
+    "id": 117,
+    "question": "Trên đoạn đường hai chiều không có giải phân cách giữa, ngườ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 3 leaked from explanation: \"Cả ý 1 và ý 3. thích đáp án: Không được ...\""
+    ]
+  },
+  {
+    "id": 118,
+    "question": "Khi lái xe trên đường vắng mà cảm thấy buôn ngủ, người lái x",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Quan sát và dừng xe tại nơi quy định; ng...\""
+    ]
+  },
+  {
+    "id": 147,
+    "question": "Khi điều khiển phương tiện tham gia giao thông, những hành v",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Lạng lách, đánh võng trên đường bộ....\""
+    ]
+  },
+  {
+    "id": 198,
+    "question": "Trên làn đường dành cho ô tô có vũng nước lớn, có nhiều ngườ",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Giảm tốc độ cho xe chạy chậm qua vũng nư...\""
+    ]
+  },
+  {
+    "id": 199,
+    "question": "Người lái xe cố tình không phân biệt làn đường, vạch phân là",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Là thiếu văn hóa giao thông....\""
+    ]
+  },
+  {
+    "id": 200,
+    "question": "Khi sơ cứu người bị tai nạn giao thông đường bộ, có vết thươ",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Thực hiện cằm máu không trực tiếp (chặn ...\""
+    ]
+  },
+  {
+    "id": 202,
+    "question": "Trong các hành vi dưới đây, người lái xe mô tô có văn hóa gi",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Chắp hành quy định về tốc độ, đèn tín hi...\""
+    ]
+  },
+  {
+    "id": 203,
+    "question": "Trong các hành vi dưới đây, người lái xe mô tô có văn hóa gi",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Điều khiển xe đi bên phải theo chiều đi ...\""
+    ]
+  },
+  {
+    "id": 204,
+    "question": "Trong các hành vi dưới đây, người lái xe ô tô có văn hóa gia",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Điều khiển xe đi bên phải theo chiều đi ...\""
+    ]
+  },
+  {
+    "id": 206,
+    "question": "Khi xảy ra tai nạn giao thông, người lái xe và người có mặt ",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Đặt các biển cảnh báo hoặc vật báo hiệu ...\"",
+      "Opt 1 leaked from explanation: \"Đặt các biển cảnh báo hoặc vật báo hiệu ...\""
+    ]
+  },
+  {
+    "id": 212,
+    "question": "Trong đoạn đường hai chiều tại khu đông dân cư đang ùn tắc, ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Kiên nhẫn tuân thủ hướng dẫn của người đ...\""
+    ]
+  },
+  {
+    "id": 213,
+    "question": "Trên đường đang xây ra ùn tắc những hành vi nào sau đây là t",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 3 leaked from explanation: \"Tắt cả các ÿ nêu trên....\""
+    ]
+  },
+  {
+    "id": 218,
+    "question": "Khi quay đầu xe, người lái xe cần phải quan sát và thực hiện",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Quan sát biển báo hiệu để biết nơi được ...\"",
+      "Opt 1 leaked from explanation: \"Quan sát biển báo hiệu để biết nơi được ...\""
+    ]
+  },
+  {
+    "id": 230,
+    "question": "Khi điều khiển xe giảm số, người lái xe cần chú ý những điểm",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Không được nhìn xuống buồng lái, cằn phả...\""
+    ]
+  },
+  {
+    "id": 237,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hồ xuất hiện ký hiệ",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Cửa xe đóng chưa chặt; hoặc có cửa xe ch...\""
+    ]
+  },
+  {
+    "id": 240,
+    "question": "Trong các loại nhiên liệu dưới đây, loại nhiên liệu nào giảm",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Xăng sinh học và khí sinh học....\""
+    ]
+  },
+  {
+    "id": 248,
+    "question": "Khi tằm nhìn bị hạn chế bởi sương mù hoặc mưa to, người lái ",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Giảm tốc độ, chạy cách xa xe trước với k...\""
+    ]
+  },
+  {
+    "id": 250,
+    "question": "Để đạt được hiệu quả phanh cao nhất, người lái xe mô tô phải",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Giảm hết ga; sử dụng đồng thời cả phanh ...\""
+    ]
+  },
+  {
+    "id": 260,
+    "question": "Khi điều khiển ô tô xuống đường dốc dài, độ dốc cao, người l",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Nhả bàn đạp ga, vẻ số thắp (sử dụng số L...\""
+    ]
+  },
+  {
+    "id": 265,
+    "question": "Khi điều khiến xe mô tô quay đầu người lái xe cẳn thực hiện ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 3 leaked from explanation: \"Tất cả các ý nêu trên....\""
+    ]
+  },
+  {
+    "id": 267,
+    "question": "Gương chiếu hậu của xe mô tô hai bánh, có tác dụng gì trong ",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Để quan sát an toàn phía sau cả bên trái...\""
+    ]
+  },
+  {
+    "id": 268,
+    "question": "Để đảm bảo an toàn khi tham gia giao thông, người ¡ xe lái x",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Tăng ga từ từ, giảm ga thật nhanh....\""
+    ]
+  },
+  {
+    "id": 269,
+    "question": "Kỹ thuật cơ bản để giữ thăng bằng khi điều khiến xe mô tô đi",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Đứng thẳng trên giá gác chân lái sau đó ...\""
+    ]
+  },
+  {
+    "id": 277,
+    "question": "Mục đích của bảo dưỡng thường xuyên đối với xe ô tô có tác d",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Kiểm tra tình trạng kỹ thuật của xe....\""
+    ]
+  },
+  {
+    "id": 292,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hò xuất hiện ký hiệ",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Nhiệt độ nước làm mát động cơ quá ngưỡng...\""
+    ]
+  },
+  {
+    "id": 294,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hè xuắt hiện ký hiệ",
+    "optionCount": 4,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Áp suất lốp không đủ....\""
+    ]
+  },
+  {
+    "id": 301,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hồ xuất hiện ký hiệ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 3 leaked from explanation: \"Hệ thống lái gặp trục trặc....\""
+    ]
+  },
+  {
+    "id": 302,
+    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ có tác dụng gì",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Dùng để kích (hay nâng) xe ô tô....\""
+    ]
+  },
+  {
+    "id": 303,
+    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ, dùng để làm g",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Phá cửa kính xe ô tô trong các trường hợ...\""
+    ]
+  },
+  {
+    "id": 304,
+    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ, dùng để làm g",
+    "optionCount": 4,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Chữa cháy trong các trường hợp hỏa hoạn....\""
+    ]
+  },
+  {
+    "id": 338,
+    "question": "Biển báo này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Đường cấm súc vật vận tải hàng hóa....\"",
+      "Opt 2 leaked from explanation: \"Đường cấm súc vật vận tải hàng hóa hoặc ...\""
+    ]
+  },
+  {
+    "id": 339,
+    "question": "Biển báo này có ý nghĩa như thế nào?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Tốc độ tối đa cho phép về ban đêm cho cá...\""
+    ]
+  },
+  {
+    "id": 342,
+    "question": "Biển số 2 có ý nghĩa như thế nào?",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Cho phép ô tô có tải trọng trên trục xe ...\""
+    ]
+  },
+  {
+    "id": 343,
+    "question": "Biển 3 có ý nghĩa như thế nào?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Cấm các loại xe có tải trọng toàn bộ trê...\"",
+      "Opt 1 leaked from explanation: \"Cấm các loại xe có tải trọng trục trên 1...\""
+    ]
+  },
+  {
+    "id": 350,
+    "question": "Biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Cấm xe ô tô và mô tô (trừ xe ưu tiên the...\""
+    ]
+  },
+  {
+    "id": 358,
+    "question": "Biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Cấm đỗ xe và cấm dừng xe theo hướng bên ...\""
+    ]
+  },
+  {
+    "id": 363,
+    "question": "Biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Hạn chế chiều ngang của xe và hàng....\""
+    ]
+  },
+  {
+    "id": 421,
+    "question": "Biển báo này có ý nghĩa gì?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Chỗ ngoặt nguy hiểm có nguy cơ lật xe bê...\"",
+      "Opt 1 leaked from explanation: \"Chỗ ngoặt nguy hiểm có nguy cơ lật xe bê...\""
+    ]
+  },
+  {
+    "id": 428,
+    "question": "Gặp biển báo này người lái xe phải xử lý thế nào?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Đi chậm, quan sát và dừng lại nếu gặp gi...\""
+    ]
+  },
+  {
+    "id": 429,
+    "question": "Biển báo này có ý nghĩa gì?",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Báo hiệu khu vực có đường dây điện cắt n...\""
+    ]
+  },
+  {
+    "id": 435,
+    "question": "Biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Biển báo hiệu cho người lái xe biết số l...\""
+    ]
+  },
+  {
+    "id": 457,
+    "question": "Gặp biển báo này, người lái xe phải đỗ xe như thế nào?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Đỗ 1⁄ thân xe trở lên trên hè phổ....\""
+    ]
+  },
+  {
+    "id": 462,
+    "question": "Biển số 1 có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Báo hiệu cầu vượt liên thông....\""
+    ]
+  },
+  {
+    "id": 464,
+    "question": "Biển báo dưới đây có ý nghĩa gì?",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Chỉ dẫn khoảng cách đến làn đường cứu nạ...\""
+    ]
+  },
+  {
+    "id": 465,
+    "question": "Tại đoạn đường có biển “Làn đường dành riêng cho từng loại x",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Được phép chuyển sang làn khác không?...\""
+    ]
+  },
+  {
+    "id": 469,
+    "question": "Biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Chỉ dẫn vị trí nhập làn xe cách 250 m....\""
+    ]
+  },
+  {
+    "id": 471,
+    "question": "Ý nghĩa các biểu tượng ghi trên bi lẫn là gì?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Xăng dâu, ăn uống, thông tin, sửa chữa x...\""
+    ]
+  },
+  {
+    "id": 472,
+    "question": "Biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Chỉ dẫn khoảng cách đến trạm kiểm tra tả...\""
+    ]
+  },
+  {
+    "id": 481,
+    "question": "Các vạch dưới đây có tác dụng gì?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 leaked from explanation: \"Phân chia hai chiều xe chạy ngược chiều ...\""
+    ]
+  },
+  {
+    "id": 482,
+    "question": "Các vạch dưới đây có tác dụng gì?",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Phân chia các làn xe chạy cùng chiều nha...\""
+    ]
+  },
+  {
+    "id": 504,
+    "question": "Thứ tự các xe đi như thế nào là đúng quy tắc giao thông?",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 leaked from explanation: \"Mô tô, xe tải, xe khách, xe con....\""
+    ]
+  },
+  {
+    "id": 552,
+    "question": "Khi muốn vượt xe tài, người lái xe phải làm gì là đúng quy t",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Bật tín hiệu báo hiệu bằng đèn hoặc còi,...\""
+    ]
+  },
+  {
+    "id": 600,
+    "question": "Trong tình huống dưới đây, xe đầu kéo kéo rơ moóc (xe contai",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 leaked from explanation: \"Giảm tốc độ chờ xe đầu kéo rẽ phải, rồi ...\""
+    ]
+  }
+]

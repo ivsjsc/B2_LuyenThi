@@ -1,7 +1,9 @@
-const CACHE_NAME = 'b2-v2';
+const CACHE_NAME = 'b2-v99';
 const STATIC_SHELL = [
   './',
   'index.html',
+  'styles.css?v=2',
+  'app.js?v=2',
   'styles.css',
   'app.js',
   'manifest.webmanifest',
@@ -12,22 +14,24 @@ const STATIC_SHELL = [
   'assets/icons/icon-512.png'
 ];
 
-// Install: Cache critical app shell
+// Install: Cache critical app shell and activate immediately
 self.addEventListener('install', (event) => {
+  self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
       return cache.addAll(STATIC_SHELL);
-    }).then(() => self.skipWaiting())
+    })
   );
 });
 
-// Activate: Clean up older cache versions
+// Activate: Clean up older cache versions and take immediate control
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => {
       return Promise.all(
         keys.map((key) => {
           if (key !== CACHE_NAME) {
+            console.log('[SW] Purging old cache:', key);
             return caches.delete(key);
           }
         })
@@ -79,7 +83,7 @@ self.addEventListener('fetch', (event) => {
           }
           return networkResponse;
         }).catch(() => {
-          // Offline fallback for images if desired
+          // Offline fallback for images
           return new Response('', { status: 408, headers: { 'Content-Type': 'text/plain' } });
         });
       })
@@ -87,19 +91,16 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 3. Static App Shell: Cache-First with network fallback
+  // 3. Static App Shell (HTML, CSS, JS): Network-First with Cache Fallback for instant updates
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        // Fetch in background to keep cache warm
-        fetch(event.request).then((networkResponse) => {
-          if (networkResponse && networkResponse.status === 200) {
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, networkResponse));
-          }
-        }).catch(() => {});
-        return cachedResponse;
-      }
-      return fetch(event.request);
-    })
+    fetch(event.request)
+      .then((networkResponse) => {
+        if (networkResponse && networkResponse.status === 200) {
+          const clone = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return networkResponse;
+      })
+      .catch(() => caches.match(event.request))
   );
 });

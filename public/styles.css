@@ -791,9 +791,26 @@ button, input, select {
   border-bottom: 1px solid var(--line);
 }
 
+/* ==========================================================================
+   ENFORCED HIDING: EXAM PALETTE GRID OUTSIDE MODAL / DRAWER
+   ========================================================================== */
+.exam-palette,
+.exam-palette-grid,
+.exam-grid,
+.exam-grid-drawer {
+  display: none !important;
+}
+
 /* Exam Palette Grid inside Drawer/Modal (5 or 7 columns responsive) */
-.exam-palette-grid {
-  display: grid;
+.modal .exam-palette,
+.modal-content .exam-palette,
+.modal-overlay .exam-palette,
+.modal .exam-palette-grid,
+.modal-content .exam-palette-grid,
+.modal-overlay .exam-palette-grid,
+.drawer.open .exam-palette,
+.drawer.open .exam-palette-grid {
+  display: grid !important;
   grid-template-columns: repeat(7, 1fr);
   gap: 8px;
   max-height: 52vh;
@@ -802,7 +819,14 @@ button, input, select {
 }
 
 @media (max-width: 420px) {
-  .exam-palette-grid {
+  .modal .exam-palette,
+  .modal-content .exam-palette,
+  .modal-overlay .exam-palette,
+  .modal .exam-palette-grid,
+  .modal-content .exam-palette-grid,
+  .modal-overlay .exam-palette-grid,
+  .drawer.open .exam-palette,
+  .drawer.open .exam-palette-grid {
     grid-template-columns: repeat(5, 1fr);
     gap: 6px;
   }
@@ -1177,9 +1201,6 @@ button, input, select {
   .chips-grid {
     grid-template-columns: repeat(5, 1fr);
   }
-  .exam-palette {
-    grid-template-columns: repeat(5, 1fr);
-  }
   .hero {
     padding: 18px;
   }
@@ -1196,9 +1217,6 @@ button, input, select {
 
 @media (max-width: 400px) {
   .chips-grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
-  .exam-palette {
     grid-template-columns: repeat(4, 1fr);
   }
 }

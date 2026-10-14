@@ -788,22 +788,14 @@ function renderExamView() {
   }
 
   return `
-    <div class="exam-banner-compact">
-      <span class="exam-banner-text">⚠️ Đề 35 câu ngẫu nhiên từ bộ 600 câu chuẩn GPLX B2</span>
-      <button class="btn btn-ghost btn-sm exam-banner-btn" onclick="showExamWarningPopover()" title="Xem chi tiết lưu ý">
-        ℹ️ Chi tiết
-      </button>
-    </div>
-
-    <!-- Compact Navigation Header (Height ~48px-56px) -->
+    <!-- 1 thanh ngang duy nhất: [ ← ] [ Câu 1 / 35 (#523) ▾ ] [ → ] và [ Nộp bài thi ] -->
     <div class="exam-header-bar">
-      <!-- Cụm trái: [ ← ] + [ Câu 1/35 (#374) ▾ ] + [ → ] -->
       <div class="exam-header-nav">
         <button class="btn btn-nav-icon" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">
           ←
         </button>
-        <button class="exam-jump-trigger" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở bảng chọn 35 câu hỏi" aria-label="Chọn câu hỏi trong đề">
-          <span class="exam-jump-label">Câu ${S.examIdx + 1}/${P.exam.questions.length}</span>
+        <button class="exam-jump-trigger" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách chọn câu hỏi" aria-label="Chọn câu hỏi trong đề">
+          <span class="exam-jump-label">Câu ${S.examIdx + 1} / ${P.exam.questions.length}</span>
           <span class="exam-jump-sub">(#${q.number})</span>
           <span class="exam-jump-arrow">▾</span>
         </button>
@@ -812,12 +804,11 @@ function renderExamView() {
         </button>
       </div>
 
-      <!-- Cụm phải: Nút [ Nộp bài ] nhỏ gọn -->
       <div class="exam-header-actions">
         ${P.exam.submitted ? `
           <button class="btn btn-ghost btn-sm exam-submit-btn" onclick="toggleExamReview(false)">← Điểm số</button>
         ` : `
-          <button class="btn btn-danger btn-sm exam-submit-btn" onclick="submitExam()">Nộp bài</button>
+          <button class="btn btn-danger btn-sm exam-submit-btn" onclick="submitExam()">Nộp bài thi</button>
         `}
       </div>
     </div>
@@ -1239,7 +1230,8 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('sw.js')
       .then(reg => {
-        // Automatically check for updates
+        // Automatically check for updates on each load
+        reg.update();
         reg.addEventListener('updatefound', () => {
           const newWorker = reg.installing;
           newWorker.addEventListener('statechange', () => {

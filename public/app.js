@@ -70,6 +70,7 @@ const S = {
   showSourceImage: false,
   examIdx: 0,
   examReviewMode: false,
+  showExamGridDrawer: false,
   searchTerm: '',
   loading: true,
   loadError: null,
@@ -608,8 +609,8 @@ function renderPracticeView() {
         ` : ''}
       </div>
 
-      <div class="toolbar">
-        <button class="btn btn-secondary" onclick="nextQuestion(-1)" ${S.idx === 0 ? 'disabled' : ''} aria-label="Câu trước">
+      <div class="sticky-action-bar">
+        <button class="btn btn-nav-prev" onclick="nextQuestion(-1)" ${S.idx === 0 ? 'disabled' : ''} aria-label="Câu trước">
           ← Trước
         </button>
         
@@ -619,7 +620,7 @@ function renderPracticeView() {
           <span>/ ${S.order.length}</span>
         </div>
 
-        <button class="btn btn-primary" onclick="nextQuestion(1)" ${S.idx === S.order.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp">
+        <button class="btn btn-nav-next" onclick="nextQuestion(1)" ${S.idx === S.order.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp">
           Tiếp →
         </button>
       </div>
@@ -698,7 +699,7 @@ function renderExamView() {
   const isAnswered = (chosenAnswer !== undefined);
   const options = q.options || [];
 
-  // Palette Grid 1..35
+  // Palette Grid 1..35 (Chips inside Drawer Modal)
   const paletteChipsHtml = P.exam.questions.map((id, i) => {
     const isChosen = (P.exam.answers[id] !== undefined);
     const isCurr = (i === S.examIdx);
@@ -714,6 +715,25 @@ function renderExamView() {
       <div class="${cls}" onclick="selectExamQuestion(${i})" role="button" tabindex="0">
         ${i + 1}
       </div>
+    `;
+  }).join('');
+
+  // Compact Horizontal Scrollable Pills (1-row auto-scrollable)
+  const pillTrackHtml = P.exam.questions.map((id, i) => {
+    const isChosen = (P.exam.answers[id] !== undefined);
+    const isCurr = (i === S.examIdx);
+    let cls = 'exam-pill';
+    if (isChosen) cls += ' answered';
+    if (isCurr) cls += ' current';
+    if (P.exam.submitted) {
+      const questionItem = getQuestionById(id);
+      const isCorrect = (P.exam.answers[id] === questionItem.correctIndex);
+      cls += isCorrect ? ' done' : ' bad';
+    }
+    return `
+      <button class="${cls}" id="exam-pill-${i}" onclick="selectExamQuestion(${i})" aria-label="Câu ${i + 1}">
+        ${i + 1}
+      </button>
     `;
   }).join('');
 
@@ -750,6 +770,7 @@ function renderExamView() {
     visualHtml = `
       <div class="visual-container">
         <img class="visual-img" src="${q.visual}" alt="Hình minh họa câu ${q.number}" onclick="openLightbox('${q.visual}')">
+        <div class="visual-hint">🔍 Chạm vào ảnh để phóng to toàn màn hình</div>
       </div>
     `;
   }
@@ -764,24 +785,56 @@ function renderExamView() {
     `;
   }
 
+  // Drawer modal for full 1-35 grid
+  const drawerModalHtml = S.showExamGridDrawer ? `
+    <div class="modal-overlay" onclick="toggleExamGridDrawer(false)">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+          <h3 style="margin:0; font-size:17px;">Bảng câu hỏi đề thi (1 - 35)</h3>
+          <button class="btn btn-ghost btn-sm" onclick="toggleExamGridDrawer(false)" aria-label="Đóng">✕</button>
+        </div>
+        <div class="exam-palette-grid">
+          ${paletteChipsHtml}
+        </div>
+        <div style="margin-top:16px; text-align:right;">
+          <button class="btn btn-secondary btn-sm" onclick="toggleExamGridDrawer(false)">Đóng</button>
+        </div>
+      </div>
+    </div>
+  ` : '';
+
   return `
-    <div class="exam-banner">
-      ⚠️ <strong>Đề luyện 35 câu:</strong> Sinh ngẫu nhiên từ dataset 600 câu. Không phải xác nhận cấu trúc kỳ thi chính thức hiện hành.
+    <div class="exam-banner-compact">
+      <span class="exam-banner-text">⚠️ Đề 35 câu tạo ngẫu nhiên từ bộ 600 câu chuẩn GPLX B2</span>
+      <button class="btn btn-ghost btn-sm" style="padding:2px 8px; font-size:12px; min-height:28px;" onclick="showExamWarningPopover()" title="Xem chi tiết lưu ý">
+        ℹ️ Chi tiết
+      </button>
     </div>
 
     <div class="exam-status-bar">
-      <span>Câu ${S.examIdx + 1} / ${P.exam.questions.length} (Mã: #${q.number})</span>
+      <button class="exam-status-trigger" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách 35 câu">
+        <span>Câu ${S.examIdx + 1} / ${P.exam.questions.length}</span>
+        <span style="font-size:11px; color:var(--text-muted); font-weight:normal;">(Mã: #${q.number})</span>
+        <span style="font-size:12px;">▼</span>
+      </button>
+
       <div>
         ${P.exam.submitted ? `
-          <button class="btn btn-ghost btn-sm" onclick="toggleExamReview(false)">← Quay lại bảng điểm</button>
+          <button class="btn btn-ghost btn-sm" onclick="toggleExamReview(false)">← Điểm</button>
         ` : `
-          <button class="btn btn-danger btn-sm" onclick="submitExam()">Nộp bài thi</button>
+          <button class="btn btn-danger btn-sm" onclick="submitExam()">Nộp bài</button>
         `}
       </div>
     </div>
 
-    <div class="exam-palette">
-      ${paletteChipsHtml}
+    <!-- Compact Question Navigator: Single-row horizontal scrollable pill bar -->
+    <div class="exam-palette-scroll-wrap">
+      <div class="exam-pill-track" id="exam-pill-track">
+        ${pillTrackHtml}
+      </div>
+      <button class="exam-palette-grid-btn" onclick="toggleExamGridDrawer(true)" title="Xem dạng lưới">
+        <span>☷ Lưới</span>
+      </button>
     </div>
 
     <div class="q-card">
@@ -792,20 +845,42 @@ function renderExamView() {
       </div>
       ${explanationHtml}
 
-      <div class="toolbar">
-        <button class="btn btn-secondary" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''}>
-          ← Câu trước
+      <div class="sticky-action-bar">
+        <button class="btn btn-nav-prev" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước">
+          ← Trước
         </button>
-        <button class="btn btn-primary" onclick="nextExamQuestion(1)" ${S.examIdx === P.exam.questions.length - 1 ? 'disabled' : ''}>
-          Câu sau →
+        <button class="btn btn-nav-next" onclick="nextExamQuestion(1)" ${S.examIdx === P.exam.questions.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp">
+          Tiếp →
         </button>
       </div>
     </div>
+
+    ${drawerModalHtml}
   `;
+}
+
+function toggleExamGridDrawer(show) {
+  if (show === undefined) {
+    S.showExamGridDrawer = !S.showExamGridDrawer;
+  } else {
+    S.showExamGridDrawer = Boolean(show);
+  }
+  render();
+}
+
+function showExamWarningPopover() {
+  openConfirmModal({
+    title: 'Thông tin chế độ đề luyện 35 câu',
+    message: 'Đề luyện 35 câu được tạo ngẫu nhiên từ toàn bộ bộ dữ liệu 600 câu hỏi chuẩn sát hạch GPLX B2. Toàn bộ câu hỏi, lựa chọn và kết quả được lưu tự động trên thiết bị của bạn.',
+    confirmText: 'Đã hiểu',
+    confirmClass: 'btn-primary',
+    onConfirm: () => {}
+  });
 }
 
 function selectExamQuestion(idx) {
   S.examIdx = idx;
+  S.showExamGridDrawer = false;
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
@@ -1096,6 +1171,21 @@ function render() {
       ${renderNavBar()}
     </div>
   `;
+
+  // Auto-scroll horizontal pill track to current question in exam mode
+  if (S.view === 'exam' && P.exam) {
+    const activePill = document.getElementById(`exam-pill-${S.examIdx}`);
+    const track = document.getElementById('exam-pill-track');
+    if (activePill && track) {
+      const pillLeft = activePill.offsetLeft;
+      const pillWidth = activePill.offsetWidth;
+      const trackWidth = track.offsetWidth;
+      track.scrollTo({
+        left: pillLeft - (trackWidth / 2) + (pillWidth / 2),
+        behavior: 'smooth'
+      });
+    }
+  }
 }
 
 // Keyboard shortcuts for desktop & tablet
@@ -1192,6 +1282,8 @@ window.answerExamQuestion = answerExamQuestion;
 window.nextExamQuestion = nextExamQuestion;
 window.submitExam = submitExam;
 window.selectExamQuestion = selectExamQuestion;
+window.toggleExamGridDrawer = toggleExamGridDrawer;
+window.showExamWarningPopover = showExamWarningPopover;
 window.toggleExamReview = toggleExamReview;
 window.setFilterTab = setFilterTab;
 window.onSearchChange = onSearchChange;

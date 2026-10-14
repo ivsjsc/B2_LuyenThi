@@ -1,0 +1,618 @@
+[
+  {
+    "qId": 9,
+    "file": "q009.webp",
+    "maxWhiteRun": 123,
+    "maxRunStart": 57,
+    "h": 286
+  },
+  {
+    "qId": 17,
+    "file": "q017.webp",
+    "maxWhiteRun": 93,
+    "maxRunStart": 103,
+    "h": 262
+  },
+  {
+    "qId": 26,
+    "file": "q026.webp",
+    "maxWhiteRun": 115,
+    "maxRunStart": 52,
+    "h": 263
+  },
+  {
+    "qId": 35,
+    "file": "q035.webp",
+    "maxWhiteRun": 37,
+    "maxRunStart": 155,
+    "h": 257
+  },
+  {
+    "qId": 43,
+    "file": "q043.webp",
+    "maxWhiteRun": 62,
+    "maxRunStart": 150,
+    "h": 283
+  },
+  {
+    "qId": 52,
+    "file": "q052.webp",
+    "maxWhiteRun": 104,
+    "maxRunStart": 52,
+    "h": 262
+  },
+  {
+    "qId": 60,
+    "file": "q060.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 47,
+    "h": 236
+  },
+  {
+    "qId": 68,
+    "file": "q068.webp",
+    "maxWhiteRun": 129,
+    "maxRunStart": 75,
+    "h": 285
+  },
+  {
+    "qId": 74,
+    "file": "q074.webp",
+    "maxWhiteRun": 126,
+    "maxRunStart": 87,
+    "h": 402
+  },
+  {
+    "qId": 81,
+    "file": "q081.webp",
+    "maxWhiteRun": 142,
+    "maxRunStart": 124,
+    "h": 368
+  },
+  {
+    "qId": 86,
+    "file": "q086.webp",
+    "maxWhiteRun": 58,
+    "maxRunStart": 213,
+    "h": 362
+  },
+  {
+    "qId": 95,
+    "file": "q095.webp",
+    "maxWhiteRun": 109,
+    "maxRunStart": 82,
+    "h": 412
+  },
+  {
+    "qId": 102,
+    "file": "q102.webp",
+    "maxWhiteRun": 47,
+    "maxRunStart": 243,
+    "h": 387
+  },
+  {
+    "qId": 110,
+    "file": "q110.webp",
+    "maxWhiteRun": 75,
+    "maxRunStart": 126,
+    "h": 269
+  },
+  {
+    "qId": 118,
+    "file": "q118.webp",
+    "maxWhiteRun": 74,
+    "maxRunStart": 132,
+    "h": 275
+  },
+  {
+    "qId": 126,
+    "file": "q126.webp",
+    "maxWhiteRun": 140,
+    "maxRunStart": 72,
+    "h": 283
+  },
+  {
+    "qId": 147,
+    "file": "q147.webp",
+    "maxWhiteRun": 103,
+    "maxRunStart": 80,
+    "h": 244
+  },
+  {
+    "qId": 155,
+    "file": "q155.webp",
+    "maxWhiteRun": 114,
+    "maxRunStart": 152,
+    "h": 355
+  },
+  {
+    "qId": 162,
+    "file": "q162.webp",
+    "maxWhiteRun": 59,
+    "maxRunStart": 172,
+    "h": 309
+  },
+  {
+    "qId": 170,
+    "file": "q170.webp",
+    "maxWhiteRun": 70,
+    "maxRunStart": 144,
+    "h": 286
+  },
+  {
+    "qId": 177,
+    "file": "q177.webp",
+    "maxWhiteRun": 57,
+    "maxRunStart": 159,
+    "h": 289
+  },
+  {
+    "qId": 191,
+    "file": "q191.webp",
+    "maxWhiteRun": 99,
+    "maxRunStart": 83,
+    "h": 417
+  },
+  {
+    "qId": 196,
+    "file": "q196.webp",
+    "maxWhiteRun": 39,
+    "maxRunStart": 246,
+    "h": 381
+  },
+  {
+    "qId": 206,
+    "file": "q206.webp",
+    "maxWhiteRun": 130,
+    "maxRunStart": 97,
+    "h": 363
+  },
+  {
+    "qId": 222,
+    "file": "q222.webp",
+    "maxWhiteRun": 130,
+    "maxRunStart": 137,
+    "h": 402
+  },
+  {
+    "qId": 239,
+    "file": "q239.webp",
+    "maxWhiteRun": 114,
+    "maxRunStart": 138,
+    "h": 692
+  },
+  {
+    "qId": 245,
+    "file": "q245.webp",
+    "maxWhiteRun": 96,
+    "maxRunStart": 98,
+    "h": 259
+  },
+  {
+    "qId": 262,
+    "file": "q262.webp",
+    "maxWhiteRun": 126,
+    "maxRunStart": 69,
+    "h": 261
+  },
+  {
+    "qId": 271,
+    "file": "q271.webp",
+    "maxWhiteRun": 130,
+    "maxRunStart": 96,
+    "h": 340
+  },
+  {
+    "qId": 294,
+    "file": "q294.webp",
+    "maxWhiteRun": 126,
+    "maxRunStart": 280,
+    "h": 686
+  },
+  {
+    "qId": 299,
+    "file": "q299.webp",
+    "maxWhiteRun": 127,
+    "maxRunStart": 46,
+    "h": 233
+  },
+  {
+    "qId": 303,
+    "file": "q303.webp",
+    "maxWhiteRun": 78,
+    "maxRunStart": 345,
+    "h": 564
+  },
+  {
+    "qId": 307,
+    "file": "q307.webp",
+    "maxWhiteRun": 89,
+    "maxRunStart": 212,
+    "h": 402
+  },
+  {
+    "qId": 312,
+    "file": "q312.webp",
+    "maxWhiteRun": 107,
+    "maxRunStart": 200,
+    "h": 410
+  },
+  {
+    "qId": 317,
+    "file": "q317.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 156,
+    "h": 428
+  },
+  {
+    "qId": 326,
+    "file": "q326.webp",
+    "maxWhiteRun": 117,
+    "maxRunStart": 180,
+    "h": 396
+  },
+  {
+    "qId": 331,
+    "file": "q331.webp",
+    "maxWhiteRun": 87,
+    "maxRunStart": 80,
+    "h": 402
+  },
+  {
+    "qId": 335,
+    "file": "q335.webp",
+    "maxWhiteRun": 138,
+    "maxRunStart": 159,
+    "h": 400
+  },
+  {
+    "qId": 346,
+    "file": "q346.webp",
+    "maxWhiteRun": 131,
+    "maxRunStart": 169,
+    "h": 400
+  },
+  {
+    "qId": 351,
+    "file": "q351.webp",
+    "maxWhiteRun": 130,
+    "maxRunStart": 164,
+    "h": 405
+  },
+  {
+    "qId": 360,
+    "file": "q360.webp",
+    "maxWhiteRun": 37,
+    "maxRunStart": 272,
+    "h": 413
+  },
+  {
+    "qId": 366,
+    "file": "q366.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 81,
+    "h": 393
+  },
+  {
+    "qId": 371,
+    "file": "q371.webp",
+    "maxWhiteRun": 40,
+    "maxRunStart": 261,
+    "h": 402
+  },
+  {
+    "qId": 376,
+    "file": "q376.webp",
+    "maxWhiteRun": 130,
+    "maxRunStart": 152,
+    "h": 402
+  },
+  {
+    "qId": 380,
+    "file": "q380.webp",
+    "maxWhiteRun": 63,
+    "maxRunStart": 218,
+    "h": 375
+  },
+  {
+    "qId": 385,
+    "file": "q385.webp",
+    "maxWhiteRun": 74,
+    "maxRunStart": 80,
+    "h": 402
+  },
+  {
+    "qId": 389,
+    "file": "q389.webp",
+    "maxWhiteRun": 136,
+    "maxRunStart": 168,
+    "h": 426
+  },
+  {
+    "qId": 393,
+    "file": "q393.webp",
+    "maxWhiteRun": 41,
+    "maxRunStart": 244,
+    "h": 380
+  },
+  {
+    "qId": 398,
+    "file": "q398.webp",
+    "maxWhiteRun": 35,
+    "maxRunStart": 251,
+    "h": 382
+  },
+  {
+    "qId": 404,
+    "file": "q404.webp",
+    "maxWhiteRun": 123,
+    "maxRunStart": 167,
+    "h": 387
+  },
+  {
+    "qId": 409,
+    "file": "q409.webp",
+    "maxWhiteRun": 127,
+    "maxRunStart": 156,
+    "h": 378
+  },
+  {
+    "qId": 414,
+    "file": "q414.webp",
+    "maxWhiteRun": 131,
+    "maxRunStart": 163,
+    "h": 393
+  },
+  {
+    "qId": 419,
+    "file": "q419.webp",
+    "maxWhiteRun": 127,
+    "maxRunStart": 130,
+    "h": 393
+  },
+  {
+    "qId": 424,
+    "file": "q424.webp",
+    "maxWhiteRun": 47,
+    "maxRunStart": 238,
+    "h": 380
+  },
+  {
+    "qId": 425,
+    "file": "q425.webp",
+    "maxWhiteRun": 36,
+    "maxRunStart": 169,
+    "h": 347
+  },
+  {
+    "qId": 429,
+    "file": "q429.webp",
+    "maxWhiteRun": 127,
+    "maxRunStart": 89,
+    "h": 389
+  },
+  {
+    "qId": 433,
+    "file": "q433.webp",
+    "maxWhiteRun": 126,
+    "maxRunStart": 181,
+    "h": 488
+  },
+  {
+    "qId": 437,
+    "file": "q437.webp",
+    "maxWhiteRun": 82,
+    "maxRunStart": 238,
+    "h": 427
+  },
+  {
+    "qId": 441,
+    "file": "q441.webp",
+    "maxWhiteRun": 59,
+    "maxRunStart": 250,
+    "h": 413
+  },
+  {
+    "qId": 445,
+    "file": "q445.webp",
+    "maxWhiteRun": 81,
+    "maxRunStart": 226,
+    "h": 410
+  },
+  {
+    "qId": 449,
+    "file": "q449.webp",
+    "maxWhiteRun": 130,
+    "maxRunStart": 163,
+    "h": 408
+  },
+  {
+    "qId": 454,
+    "file": "q454.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 148,
+    "h": 488
+  },
+  {
+    "qId": 463,
+    "file": "q463.webp",
+    "maxWhiteRun": 123,
+    "maxRunStart": 168,
+    "h": 388
+  },
+  {
+    "qId": 468,
+    "file": "q468.webp",
+    "maxWhiteRun": 51,
+    "maxRunStart": 239,
+    "h": 387
+  },
+  {
+    "qId": 473,
+    "file": "q473.webp",
+    "maxWhiteRun": 87,
+    "maxRunStart": 366,
+    "h": 605
+  },
+  {
+    "qId": 483,
+    "file": "q483.webp",
+    "maxWhiteRun": 113,
+    "maxRunStart": 72,
+    "h": 360
+  },
+  {
+    "qId": 491,
+    "file": "q491.webp",
+    "maxWhiteRun": 108,
+    "maxRunStart": 88,
+    "h": 442
+  },
+  {
+    "qId": 495,
+    "file": "q495.webp",
+    "maxWhiteRun": 104,
+    "maxRunStart": 83,
+    "h": 419
+  },
+  {
+    "qId": 499,
+    "file": "q499.webp",
+    "maxWhiteRun": 129,
+    "maxRunStart": 127,
+    "h": 429
+  },
+  {
+    "qId": 503,
+    "file": "q503.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 108,
+    "h": 455
+  },
+  {
+    "qId": 510,
+    "file": "q510.webp",
+    "maxWhiteRun": 79,
+    "maxRunStart": 245,
+    "h": 433
+  },
+  {
+    "qId": 514,
+    "file": "q514.webp",
+    "maxWhiteRun": 115,
+    "maxRunStart": 245,
+    "h": 480
+  },
+  {
+    "qId": 518,
+    "file": "q518.webp",
+    "maxWhiteRun": 96,
+    "maxRunStart": 224,
+    "h": 427
+  },
+  {
+    "qId": 522,
+    "file": "q522.webp",
+    "maxWhiteRun": 129,
+    "maxRunStart": 100,
+    "h": 429
+  },
+  {
+    "qId": 526,
+    "file": "q526.webp",
+    "maxWhiteRun": 113,
+    "maxRunStart": 86,
+    "h": 431
+  },
+  {
+    "qId": 537,
+    "file": "q537.webp",
+    "maxWhiteRun": 109,
+    "maxRunStart": 251,
+    "h": 481
+  },
+  {
+    "qId": 541,
+    "file": "q541.webp",
+    "maxWhiteRun": 122,
+    "maxRunStart": 85,
+    "h": 429
+  },
+  {
+    "qId": 545,
+    "file": "q545.webp",
+    "maxWhiteRun": 127,
+    "maxRunStart": 179,
+    "h": 483
+  },
+  {
+    "qId": 549,
+    "file": "q549.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 102,
+    "h": 478
+  },
+  {
+    "qId": 552,
+    "file": "q552.webp",
+    "maxWhiteRun": 74,
+    "maxRunStart": 328,
+    "h": 537
+  },
+  {
+    "qId": 560,
+    "file": "q560.webp",
+    "maxWhiteRun": 129,
+    "maxRunStart": 163,
+    "h": 456
+  },
+  {
+    "qId": 564,
+    "file": "q564.webp",
+    "maxWhiteRun": 69,
+    "maxRunStart": 100,
+    "h": 504
+  },
+  {
+    "qId": 571,
+    "file": "q571.webp",
+    "maxWhiteRun": 130,
+    "maxRunStart": 191,
+    "h": 457
+  },
+  {
+    "qId": 575,
+    "file": "q575.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 118,
+    "h": 453
+  },
+  {
+    "qId": 579,
+    "file": "q579.webp",
+    "maxWhiteRun": 109,
+    "maxRunStart": 92,
+    "h": 460
+  },
+  {
+    "qId": 586,
+    "file": "q586.webp",
+    "maxWhiteRun": 126,
+    "maxRunStart": 159,
+    "h": 469
+  },
+  {
+    "qId": 593,
+    "file": "q593.webp",
+    "maxWhiteRun": 107,
+    "maxRunStart": 240,
+    "h": 463
+  },
+  {
+    "qId": 597,
+    "file": "q597.webp",
+    "maxWhiteRun": 128,
+    "maxRunStart": 118,
+    "h": 468
+  }
+]

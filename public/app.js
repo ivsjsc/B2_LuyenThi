@@ -529,19 +529,29 @@ function renderPracticeView() {
   const optionButtonsHtml = options.map((opt, i) => {
     let cls = 'option-btn';
     let iconChar = '';
+    let badgeHtml = '';
     if (S.selected === i) cls += ' selected';
-    if (S.answered && i === q.correctIndex) {
-      cls += ' correct';
-      iconChar = '✓';
-    } else if (S.answered && S.selected === i && i !== q.correctIndex) {
-      cls += ' wrong';
-      iconChar = '✗';
+    if (S.answered) {
+      if (i === q.correctIndex) {
+        cls += ' correct';
+        iconChar = '✓';
+        if (S.selected === i) {
+          badgeHtml = '<span class="option-tag tag-correct">Bạn chọn đúng</span>';
+        } else {
+          badgeHtml = '<span class="option-tag tag-correct">Đáp án đúng</span>';
+        }
+      } else if (S.selected === i) {
+        cls += ' wrong';
+        iconChar = '✗';
+        badgeHtml = '<span class="option-tag tag-wrong">Bạn đã chọn</span>';
+      }
     }
 
     return `
       <button class="${cls}" onclick="answerQuestion(${i})" aria-label="Phương án ${LETTERS[i]}: ${escapeHtml(opt)}">
         <span class="option-letter">${LETTERS[i] || i + 1}</span>
         <span class="option-text">${escapeHtml(opt)}</span>
+        ${badgeHtml}
         <span class="option-icon">${iconChar}</span>
       </button>
     `;
@@ -743,6 +753,7 @@ function renderExamView() {
   const optionButtonsHtml = options.map((opt, i) => {
     let cls = 'option-btn';
     let iconChar = '';
+    let badgeHtml = '';
     const selectedThis = (chosenAnswer === i);
 
     if (selectedThis) cls += ' selected';
@@ -751,9 +762,15 @@ function renderExamView() {
       if (i === q.correctIndex) {
         cls += ' correct';
         iconChar = '✓';
-      } else if (selectedThis && i !== q.correctIndex) {
+        if (selectedThis) {
+          badgeHtml = '<span class="option-tag tag-correct">Bạn chọn đúng</span>';
+        } else {
+          badgeHtml = '<span class="option-tag tag-correct">Đáp án đúng</span>';
+        }
+      } else if (selectedThis) {
         cls += ' wrong';
         iconChar = '✗';
+        badgeHtml = '<span class="option-tag tag-wrong">Bạn đã chọn</span>';
       }
     }
 
@@ -761,6 +778,7 @@ function renderExamView() {
       <button class="${cls}" onclick="${P.exam.submitted ? '' : `answerExamQuestion(${i})`}">
         <span class="option-letter">${LETTERS[i] || i + 1}</span>
         <span class="option-text">${escapeHtml(opt)}</span>
+        ${badgeHtml}
         <span class="option-icon">${iconChar}</span>
       </button>
     `;

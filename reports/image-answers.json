@@ -1,0 +1,3000 @@
+{
+ "1": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "2": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "3": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "4": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "5": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "6": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "7": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "8": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "9": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "10": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "11": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "12": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "13": {
+  "radios": 6,
+  "selected": 3,
+  "cx": 67
+ },
+ "14": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "15": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "16": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "17": {
+  "radios": 5,
+  "selected": 3,
+  "cx": 67
+ },
+ "18": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "19": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "20": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "21": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "22": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "23": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "24": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "25": {
+  "radios": 5,
+  "selected": 2,
+  "cx": 67
+ },
+ "26": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "27": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "28": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "29": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "30": {
+  "radios": 5,
+  "selected": 3,
+  "cx": 67
+ },
+ "31": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "32": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "33": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "34": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "35": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "36": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "37": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "38": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "39": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "40": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "41": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "42": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "43": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "44": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "45": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "46": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "47": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "48": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "49": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "50": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "51": {
+  "radios": 5,
+  "selected": 2,
+  "cx": 67
+ },
+ "52": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "53": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "54": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "55": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "56": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "57": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "58": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "59": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "60": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "61": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "62": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "63": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "64": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "65": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "66": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "67": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "68": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "69": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "70": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "71": {
+  "radios": 6,
+  "selected": 1,
+  "cx": 67
+ },
+ "72": {
+  "radios": 5,
+  "selected": 2,
+  "cx": 67
+ },
+ "73": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "74": {
+  "radios": 5,
+  "selected": 3,
+  "cx": 67
+ },
+ "75": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "76": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "77": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "78": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "79": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "80": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "81": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "82": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "83": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "84": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "85": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "86": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "87": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "88": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "89": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "90": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "91": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "92": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "93": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "94": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "95": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "96": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "97": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "98": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "99": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "100": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "101": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "102": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "103": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "104": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "105": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "106": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "107": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "108": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "109": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "110": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "111": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "112": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "113": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "114": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "115": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "116": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "117": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "118": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "119": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "120": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "121": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "122": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "123": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "124": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "125": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "126": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "127": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "128": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "129": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "130": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "131": {
+  "radios": 5,
+  "selected": 0,
+  "cx": 67
+ },
+ "132": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "133": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "134": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "135": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "136": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "137": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "138": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "139": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "140": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "141": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "142": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "143": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "144": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "145": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "146": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "147": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "148": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "149": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "150": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "151": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "152": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "153": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "154": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "155": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "156": {
+  "radios": 6,
+  "selected": 0,
+  "cx": 67
+ },
+ "157": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "158": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "159": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "160": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "161": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "162": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "163": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "164": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "165": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "166": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "167": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "168": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "169": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "170": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "171": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "172": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "173": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "174": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "175": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "176": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "177": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "178": {
+  "radios": 6,
+  "selected": 2,
+  "cx": 67
+ },
+ "179": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "180": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "181": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "182": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "183": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "184": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "185": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "186": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "187": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "188": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "189": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "190": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "191": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "192": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "193": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "194": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "195": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "196": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "197": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "198": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "199": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "200": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "201": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "202": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "203": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "204": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "205": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "206": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "207": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "208": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "209": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "210": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "211": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "212": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "213": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "214": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "215": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "216": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "217": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "218": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "219": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "220": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "221": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "222": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "223": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "224": {
+  "radios": 6,
+  "selected": 1,
+  "cx": 67
+ },
+ "225": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "226": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "227": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "228": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "229": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "230": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "231": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "232": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "233": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "234": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "235": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "236": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "237": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "238": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "239": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "240": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "241": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "242": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "243": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "244": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "245": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "246": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "247": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "248": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "249": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "250": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "251": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "252": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "253": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "254": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "255": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "256": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "257": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "258": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "259": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "260": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "261": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "262": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "263": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "264": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "265": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 66
+ },
+ "266": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "267": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "268": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "269": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "270": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "271": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "272": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "273": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "274": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "275": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "276": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "277": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "278": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "279": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "280": {
+  "radios": 5,
+  "selected": 0,
+  "cx": 66
+ },
+ "281": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "282": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "283": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "284": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "285": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "286": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "287": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "288": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "289": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "290": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "291": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "292": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "293": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "294": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "295": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "296": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "297": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "298": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "299": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "300": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "301": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "302": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "303": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "304": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "305": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "306": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "307": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "308": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "309": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "310": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "311": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "312": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "313": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "314": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "315": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "316": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "317": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "318": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "319": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "320": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "321": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "322": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "323": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "324": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "325": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "326": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "327": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "328": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "329": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "330": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "331": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "332": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "333": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "334": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "335": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "336": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "337": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "338": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "339": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "340": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "341": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "342": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "343": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "344": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "345": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "346": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "347": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "348": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "349": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "350": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "351": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "352": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "353": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "354": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "355": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "356": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "357": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "358": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "359": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "360": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "361": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "362": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "363": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "364": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "365": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "366": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "367": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "368": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "369": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "370": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "371": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "372": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "373": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "374": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "375": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "376": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "377": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "378": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "379": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "380": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "381": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "382": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "383": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "384": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "385": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "386": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "387": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "388": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "389": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "390": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "391": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "392": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "393": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "394": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "395": {
+  "radios": 5,
+  "selected": 3,
+  "cx": 67
+ },
+ "396": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "397": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "398": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "399": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "400": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "401": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "402": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "403": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "404": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "405": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "406": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "407": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "408": {
+  "radios": 5,
+  "selected": 2,
+  "cx": 66
+ },
+ "409": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "410": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "411": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "412": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "413": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "414": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "415": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "416": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "417": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "418": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "419": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "420": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "421": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "422": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "423": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "424": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "425": {
+  "radios": 5,
+  "selected": 4,
+  "cx": 67
+ },
+ "426": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "427": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "428": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "429": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "430": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "431": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "432": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "433": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "434": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "435": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "436": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "437": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "438": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "439": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "440": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "441": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "442": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "443": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "444": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "445": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "446": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "447": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "448": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "449": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "450": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "451": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "452": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "453": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "454": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "455": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "456": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "457": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "458": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "459": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "460": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "461": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "462": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "463": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "464": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "465": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "466": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "467": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "468": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "469": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "470": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "471": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "472": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "473": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "474": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "475": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "476": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "477": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "478": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "479": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "480": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "481": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "482": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "483": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "484": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "485": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "486": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "487": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "488": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "489": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "490": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "491": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "492": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "493": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "494": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "495": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "496": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "497": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "498": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "499": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "500": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "501": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "502": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "503": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "504": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "505": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "506": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "507": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "508": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "509": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "510": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "511": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "512": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "513": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "514": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "515": {
+  "error": "NO_BLUE_RADIO"
+ },
+ "516": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "517": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "518": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "519": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "520": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "521": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "522": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "523": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "524": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "525": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "526": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "527": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "528": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "529": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "530": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "531": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "532": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "533": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "534": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 66
+ },
+ "535": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "536": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 66
+ },
+ "537": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 66
+ },
+ "538": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "539": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "540": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "541": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "542": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "543": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "544": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "545": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 66
+ },
+ "546": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "547": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "548": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "549": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "550": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "551": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 67
+ },
+ "552": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "553": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "554": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "555": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "556": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "557": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "558": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "559": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "560": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "561": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "562": {
+  "radios": 4,
+  "selected": 1,
+  "cx": 67
+ },
+ "563": {
+  "radios": 5,
+  "selected": 1,
+  "cx": 67
+ },
+ "564": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "565": {
+  "radios": 5,
+  "selected": 2,
+  "cx": 67
+ },
+ "566": {
+  "radios": 4,
+  "selected": 2,
+  "cx": 66
+ },
+ "567": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "568": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "569": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "570": {
+  "radios": 4,
+  "selected": 0,
+  "cx": 67
+ },
+ "571": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "572": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "573": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "574": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "575": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "576": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "577": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "578": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "579": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "580": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "581": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "582": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "583": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 67
+ },
+ "584": {
+  "radios": 4,
+  "selected": 3,
+  "cx": 67
+ },
+ "585": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 66
+ },
+ "586": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "587": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "588": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 67
+ },
+ "589": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "590": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "591": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "592": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "593": {
+  "radios": 3,
+  "selected": 2,
+  "cx": 66
+ },
+ "594": {
+  "radios": 3,
+  "selected": 0,
+  "cx": 67
+ },
+ "595": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 66
+ },
+ "596": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ },
+ "597": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "598": {
+  "radios": 2,
+  "selected": 1,
+  "cx": 66
+ },
+ "599": {
+  "radios": 2,
+  "selected": 0,
+  "cx": 67
+ },
+ "600": {
+  "radios": 3,
+  "selected": 1,
+  "cx": 67
+ }
+}

@@ -1,0 +1,388 @@
+{
+  "timestamp": "2026-10-14T07:51:34.772Z",
+  "questionsFixed": 37,
+  "totalFixes": 61,
+  "fixesByRule": {
+    "ÿ→ý": 11,
+    "tắt cả→tất cả": 4,
+    "thắm quyền→thẩm quyền": 1,
+    "cắp phép→cấp phép": 3,
+    "cẳn→cần": 11,
+    "tốc đô→tốc độ": 3,
+    "vượt quả→vượt quá": 2,
+    "mua bản→mua bán": 2,
+    "Tắt cả→Tất cả": 16,
+    "hằm→hầm": 5,
+    "nêu trêt→nêu trên": 2,
+    "không quả→không quá": 1
+  },
+  "remainingIssues": [],
+  "details": [
+    {
+      "id": 10,
+      "field": "option[2]",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 10,
+      "field": "explanation",
+      "rule": "tắt cả→tất cả",
+      "count": 1
+    },
+    {
+      "id": 19,
+      "field": "option[2]",
+      "rule": "thắm quyền→thẩm quyền",
+      "count": 1
+    },
+    {
+      "id": 19,
+      "field": "option[2]",
+      "rule": "cắp phép→cấp phép",
+      "count": 1
+    },
+    {
+      "id": 19,
+      "field": "explanation",
+      "rule": "cắp phép→cấp phép",
+      "count": 1
+    },
+    {
+      "id": 27,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 27,
+      "field": "option[2]",
+      "rule": "tốc đô→tốc độ",
+      "count": 1
+    },
+    {
+      "id": 27,
+      "field": "option[2]",
+      "rule": "vượt quả→vượt quá",
+      "count": 1
+    },
+    {
+      "id": 27,
+      "field": "explanation",
+      "rule": "tốc đô→tốc độ",
+      "count": 1
+    },
+    {
+      "id": 27,
+      "field": "explanation",
+      "rule": "vượt quả→vượt quá",
+      "count": 1
+    },
+    {
+      "id": 35,
+      "field": "option[2]",
+      "rule": "mua bản→mua bán",
+      "count": 1
+    },
+    {
+      "id": 35,
+      "field": "explanation",
+      "rule": "mua bản→mua bán",
+      "count": 1
+    },
+    {
+      "id": 59,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 70,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 71,
+      "field": "option[2]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 105,
+      "field": "explanation",
+      "rule": "cắp phép→cấp phép",
+      "count": 1
+    },
+    {
+      "id": 141,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 144,
+      "field": "explanation",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 151,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 165,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 167,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 169,
+      "field": "option[0]",
+      "rule": "hằm→hầm",
+      "count": 1
+    },
+    {
+      "id": 169,
+      "field": "option[2]",
+      "rule": "hằm→hầm",
+      "count": 1
+    },
+    {
+      "id": 169,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 173,
+      "field": "explanation",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 213,
+      "field": "option[3]",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 213,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 213,
+      "field": "explanation",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 213,
+      "field": "explanation",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 215,
+      "field": "option[0]",
+      "rule": "hằm→hầm",
+      "count": 1
+    },
+    {
+      "id": 215,
+      "field": "option[1]",
+      "rule": "hằm→hầm",
+      "count": 1
+    },
+    {
+      "id": 216,
+      "field": "option[2]",
+      "rule": "hằm→hầm",
+      "count": 1
+    },
+    {
+      "id": 217,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 219,
+      "field": "explanation",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 221,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 222,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 248,
+      "field": "option[0]",
+      "rule": "tốc đô→tốc độ",
+      "count": 1
+    },
+    {
+      "id": 259,
+      "field": "option[3]",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 259,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 259,
+      "field": "option[3]",
+      "rule": "nêu trêt→nêu trên",
+      "count": 1
+    },
+    {
+      "id": 259,
+      "field": "explanation",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 259,
+      "field": "explanation",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 259,
+      "field": "explanation",
+      "rule": "nêu trêt→nêu trên",
+      "count": 1
+    },
+    {
+      "id": 264,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 265,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 269,
+      "field": "option[0]",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 269,
+      "field": "explanation",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 275,
+      "field": "option[2]",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 275,
+      "field": "explanation",
+      "rule": "ÿ→ý",
+      "count": 1
+    },
+    {
+      "id": 279,
+      "field": "option[1]",
+      "rule": "không quả→không quá",
+      "count": 1
+    },
+    {
+      "id": 296,
+      "field": "question",
+      "rule": "cẳn→cần",
+      "count": 1
+    },
+    {
+      "id": 334,
+      "field": "question",
+      "rule": "tắt cả→tất cả",
+      "count": 1
+    },
+    {
+      "id": 443,
+      "field": "explanation",
+      "rule": "tắt cả→tất cả",
+      "count": 1
+    },
+    {
+      "id": 528,
+      "field": "option[2]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 528,
+      "field": "explanation",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 538,
+      "field": "option[1]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 538,
+      "field": "explanation",
+      "rule": "tắt cả→tất cả",
+      "count": 1
+    },
+    {
+      "id": 545,
+      "field": "option[2]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 545,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 548,
+      "field": "option[3]",
+      "rule": "Tắt cả→Tất cả",
+      "count": 1
+    },
+    {
+      "id": 578,
+      "field": "option[1]",
+      "rule": "cẳn→cần",
+      "count": 1
+    }
+  ]
+}

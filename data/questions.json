@@ -357,10 +357,10 @@
     "options": [
       "Phương tiện giao thông cơ giới đường bộ.",
       "Phương tiện giao thông thô sơ đường bộ và xe máy chuyên dùng.",
-      "Cả ÿ 1 và ý 2."
+      "Cả ý 1 và ý 2."
     ],
     "correctIndex": 2,
-    "explanation": "Phương tiện giao thông gồm tắt cả các loại phương tiện.",
+    "explanation": "Phương tiện giao thông gồm tất cả các loại phương tiện.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -710,10 +710,10 @@
     "options": [
       "Diễn ra trên đường phố không có người qua lại.",
       "Được người dân ủng hộ.",
-      "Được cơ quan có thắm quyền cắp phép."
+      "Được cơ quan có thẩm quyền cấp phép."
     ],
     "correctIndex": 2,
-    "explanation": "Cuộc đua xe cần cắp phép.",
+    "explanation": "Cuộc đua xe cần cấp phép.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -1020,14 +1020,14 @@
   {
     "id": 27,
     "number": 27,
-    "question": "Khi lái xe trên đường, người lái xe cẳn quan sát và bảo đảm tốc độ phương tiện như thế nào?",
+    "question": "Khi lái xe trên đường, người lái xe cần quan sát và bảo đảm tốc độ phương tiện như thế nào?",
     "options": [
       "Chỉ lớn hơn tốc độ tối đa cho phép khi đường vắng.",
       "Chỉ lớn hơn tốc độ tối đa cho phép vào ban đêm.",
-      "Không vượt quả tốc đô cho phép."
+      "Không vượt quá tốc độ cho phép."
     ],
     "correctIndex": 2,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Không vượt quả tốc đô cho phép.",
+    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Không vượt quá tốc độ cho phép.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -1340,10 +1340,10 @@
     "options": [
       "Được phép sản xuất, sử dụng khi bị mắt biển số.",
       "Được phép mua bán, sử dụng khi bị mắt biển số.",
-      "Nghiêm cấm sản xuất, mua bản, sử dụng trái phép."
+      "Nghiêm cấm sản xuất, mua bán, sử dụng trái phép."
     ],
     "correctIndex": 2,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Nghiêm cấm sản xuất, mua bản, sử dụng trái phép.",
+    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Nghiêm cấm sản xuất, mua bán, sử dụng trái phép.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -2290,7 +2290,7 @@
       "Xe mô tô 2 bánh có dung tích xi-lanh từ 50 cm3 trở lên.",
       "Xe gắn máy cỏ dung tích xi-lanh dưới 50 cm3.",
       "Xe ô tô tải dưới 3.500 kg; xe chở người đến 9 chỗ ngồi.",
-      "Tắt cả các ý nêu trên."
+      "Tất cả các ý nêu trên."
     ],
     "correctIndex": 1,
     "explanation": "Độ tuổi lấy bằng theo hạng (cách nhau 3 tuổi): 16: Xe dưới 50cm3; 18: Hạng A, B1, B2; 21: Hạng C, FB; 24: Hạng D, FC; 27: hạng E, FD.",
@@ -2643,7 +2643,7 @@
       "Xe ô tô chở người trên 30 chỗ ngồi; xe ô tô tải có trọng tải trên 3.500 kg."
     ],
     "correctIndex": 0,
-    "explanation": "D chở đến 30 người.",
+    "explanation": "Giấy phép lái xe hạng D cho phép điều khiển ô tô chở người đến 30 chỗ ngồi. Đây là quy định phân hạng giấy phép lái xe theo Luật Giao thông đường bộ.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -2719,7 +2719,7 @@
       "Các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo sơ mi rơ moóc.",
       "Các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc.",
       "Mô tô hai bánh, các loại xe được quy định tại giấy phép lái xe hạng C có kéo rơ moóc, ô tô đầu kéo kéo.",
-      "Tắt cả các loại xe nêu trên."
+      "Tất cả các loại xe nêu trên."
     ],
     "correctIndex": 1,
     "explanation": "FC: C + kéo (ô tô đầu kéo, kéo sơ mi rơ moóc); FE: E + kéo (ô tô chở khách nồi toa)",
@@ -2758,7 +2758,7 @@
     "options": [
       "Các loại xe được quy định tại giấy phép lái xe hạng E có kéo rơ moóc và được điều khiển các loại xe: ô tô chở khách nối toa và các loại xe quy định cho giấy phép lái xe hạng B1, B2, C, D, FB2, FD.",
       "Các loại xe ô tô đầu kéo kéo sơ mi rơ moóc và được điều khiển các loại xe theo quy định cho giấy phép lái xe hạng B1, B2, C, D, E, FB2, FC.",
-      "Tắt cả các loại xe nêu trên."
+      "Tất cả các loại xe nêu trên."
     ],
     "correctIndex": 0,
     "explanation": "FC: C + kéo (ô tô đầu kéo, kéo sơ mỉ rơ moóc); FE: E + kéo (ô tô chở khách nối toa)",
@@ -3542,14 +3542,14 @@
   {
     "id": 91,
     "number": 91,
-    "question": "Người lái xe phải làm gì khi quay đầu xe trên cẳu, đường ngắm hay khu vực đường bộ giao nhau cùng mức với đường sắt?",
+    "question": "Người lái xe phải làm gì khi quay đầu xe trên cầu, đường ngầm hay khu vực đường bộ giao nhau cùng mức với đường sắt?",
     "options": [
       "Không được quay đầu xe.",
       "Lợi dụng chỗ rộng và phải có người làm tín hiệu sau xe để bảo đảm an toàn.",
       "Lợi dụng chỗ rộng có thể quay đầu được để quay đầu xe cho an toàn."
     ],
     "correctIndex": 0,
-    "explanation": "Không được quay xe trên câu.",
+    "explanation": "Không được quay đầu xe trên cầu, đường ngầm hay khu vực đường bộ giao nhau cùng mức với đường sắt.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -4096,7 +4096,7 @@
       "Chỉ được tham gia giao thông vào ban đêm."
     ],
     "correctIndex": 0,
-    "explanation": "Xe quá tải trọng phải do cơ quan quản lý đường bộ cắp phép.",
+    "explanation": "Xe quá tải trọng phải do cơ quan quản lý đường bộ cấp phép.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -5495,7 +5495,7 @@
   {
     "id": 141,
     "number": 141,
-    "question": "Người lái xe phải giảm tốc độ thấp hơn tốc độ đến mức cẳn thiết, chú ý quan sát và chuẩn bị sẵn sàng những tình huống có thế xảy ra để phòng ngửa tai nạn trong các trường hợp nào dưới đây?",
+    "question": "Người lái xe phải giảm tốc độ thấp hơn tốc độ đến mức cần thiết, chú ý quan sát và chuẩn bị sẵn sàng những tình huống có thế xảy ra để phòng ngửa tai nạn trong các trường hợp nào dưới đây?",
     "options": [
       "Gặp biển báo nguy hiểm trên đường.",
       "Gặp biển chỉ dẫn trên đường.",
@@ -5623,7 +5623,7 @@
       "Tất cả các ý trên."
     ],
     "correctIndex": 3,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Tắt cả các ý trên.",
+    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Tất cả các ý trên.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -5891,7 +5891,7 @@
   {
     "id": 151,
     "number": 151,
-    "question": "Khi điều khiển xe trên đường vòng, khuất tầm nhìn người lái xe cẳn phải làm gì để đảm bảo an toàn?",
+    "question": "Khi điều khiển xe trên đường vòng, khuất tầm nhìn người lái xe cần phải làm gì để đảm bảo an toàn?",
     "options": [
       "Chiều dài thanh nối cứng phải đủ dài từ 4 mét đến 6 mét để bảo đảm khoảng cách an toàn giữa hai xe.",
       "Hệ thống phanh của xe được kéo phải còn hiệu lực hoặc xe kéo phải dùng thanh nối cứng.",
@@ -6168,13 +6168,13 @@
     "number": 158,
     "question": "Tại nơi đường giao nhau, khi đèn điều khiển giao thông có tín hiệu màu vàng, người điều khiển phương tiện giao thông phải chấp hành như thế nào là đúng quy tắc giao thông?",
     "options": [
-      "Được phép chở người trên thùng xe tải trong các trường hợp phục vụ phòng, chống thiên tai, chở bộ đội, chở công nhân duy tu bảo dưỡng đường bộ.",
-      "Không được chở người trên thùng xe tải trừ các trường hợp được pháp luật cho phép.",
-      "Cả ý 1 và ý 2.",
+      "Phải cho xe dừng lại trước vạch dừng, trường hợp đã đi quá vạch dừng hoặc đã quá gần vạch dừng nếu dừng lại thấy nguy hiểm thì được đi tiếp.",
+      "Trong trường hợp tín hiệu vàng nhấp nháy là được đi nhưng phải giảm tốc độ, chú ý quan sát nhường đường cho người đi bộ qua đường.",
+      "Nhanh chóng tăng tốc độ, vượt qua nút giao và chú ý đảm bảo an toàn.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
-    "explanation": "Đèn vàng dừng lại trước vạch dừng hoặc nhấp nháy thì đi chậm.",
+    "explanation": "Tại nơi đường giao nhau, khi đèn tín hiệu vàng, người điều khiển phải cho xe dừng trước vạch dừng (trừ trường hợp đã quá gần vạch dừng) và khi tín hiệu vàng nhấp nháy thì được đi nhưng phải giảm tốc độ, chú ý nhường đường cho người đi bộ.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -6446,7 +6446,7 @@
       "Bật đèn tín hiệu khẩn cấp, dừng xe ngay lập tức trên làn đường xe chạy.",
       "Bật đèn tín hiệu khẩn cấp, cho xe chạy chậm trên làn dừng khẩn cấp.",
       "Bật đèn tín hiệu khẩn cấp, khi đủ điều kiện an toàn nhanh chóng đưa xe vào làn dừng đỗ khẩn cấp, đặt biển báo hiệu nguy hiểm để cảnh báo cho các xe khác.",
-      "Tắt cả các ý nêu trên."
+      "Tất cả các ý nêu trên."
     ],
     "correctIndex": 3,
     "explanation": "Giảm tốc độ trên đường ướt, đường hẹp và đèo dốc.",
@@ -6520,7 +6520,7 @@
   {
     "id": 167,
     "number": 167,
-    "question": "Người lái xe khách, xe buýt cẳn thực hiện những nhiệm vụ gì dưới đây?",
+    "question": "Người lái xe khách, xe buýt cần thực hiện những nhiệm vụ gì dưới đây?",
     "options": [
       "Không hạn chế thời gian làm việc của người lái xe.",
       "Không được lái xe liên tục quá 4 giờ và không được làm việc quá 10 giờ trong một ngày."
@@ -6599,10 +6599,10 @@
     "number": 169,
     "question": "Trong hoạt động vận tài khách, những hành vi nào dưới đây bị nghiêm cấm?",
     "options": [
-      "Cạnh tranh nhau nhằm tăng lợi nhuận.",
+      "Cạnh tranh nhau nhầm tăng lợi nhuận.",
       "Giảm giá để thu hút khách.",
-      "Đe dọa, xúc phạm, tranh giành, lôi kéo hành khách; bắt ép hành khách sử dụng dịch vụ ngoài ý muốn; xuống khách nhằm trồn tránh phát hiện xe chở quá số người quy định.",
-      "Tắt cả các ý trên."
+      "Đe dọa, xúc phạm, tranh giành, lôi kéo hành khách; bắt ép hành khách sử dụng dịch vụ ngoài ý muốn; xuống khách nhầm trồn tránh phát hiện xe chở quá số người quy định.",
+      "Tất cả các ý trên."
     ],
     "correctIndex": 2,
     "explanation": "Nghiêm cấm đe doạ, xúc phạm, tranh giành, lôi kéo hành khách.",
@@ -6764,7 +6764,7 @@
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
-    "explanation": "Cả ÿ 1 và ý 2 đều đúng. Bởi vì không thể tự do trả khách theo yêu cầu được.",
+    "explanation": "Cả ý 1 và ý 2 đều đúng. Bởi vì không thể tự do trả khách theo yêu cầu được.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -8315,10 +8315,10 @@
       "Bắm còi liên tục thúc giục các phương tiện phía trước nhường đường.",
       "Đi lên via hè, tận dụng mọi khoảng trồng để nhanh chóng thoát khỏi nơi ùn tắc.",
       "Lần sang làn đường bên trái cố gắng vượt lên xe khác.",
-      "Tắt cả các ÿ nêu trên."
+      "Tất cả các ý nêu trên."
     ],
     "correctIndex": 3,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Tắt cả các ÿ nêu trên.",
+    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Tất cả các ý nêu trên.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -8391,8 +8391,8 @@
     "number": 215,
     "question": "Khi vào số để khởi hành xe ô tô có số tự động, người lái xe phải thực hiện các thao tác nào để đâm bảo an toàn?",
     "options": [
-      "Đạp bản đạp phanh chân hết hành trình, vào số và nhả phanh tay nếu có, kiểm tra lại xem có bị nhằm.",
-      "Đạp bàn đạp để tăng ga với mức độ phù hợp, vào số và kiểm tra lại xem có bị nhằm số không rồi mới."
+      "Đạp bản đạp phanh chân hết hành trình, vào số và nhả phanh tay nếu có, kiểm tra lại xem có bị nhầm.",
+      "Đạp bàn đạp để tăng ga với mức độ phù hợp, vào số và kiểm tra lại xem có bị nhầm số không rồi mới."
     ],
     "correctIndex": 0,
     "explanation": "Khởi hành xe ô tô số tự động cần đạp phanh chân hết hành trình.",
@@ -8431,7 +8431,7 @@
     "options": [
       "Phải về số thấp (về số 1 hoặc 2 đối với xe số sàn, về số L hoặc D1, D2 đối với xe số tự động), kết hợp phanh chân để khống chế tốc độ an toàn.",
       "Về số mo (số 0) và rà phanh liên tục để giảm tốc độ.",
-      "Tắt máy xe để trôi dốc tự do nhằm tiết kiệm nhiên liệu."
+      "Tắt máy xe để trôi dốc tự do nhầm tiết kiệm nhiên liệu."
     ],
     "correctIndex": 1,
     "explanation": "Thực hiện phanh tay cần phải bóp khoá hãm đẩy cằn phanh tay về phía trước.",
@@ -8466,7 +8466,7 @@
   {
     "id": 217,
     "number": 217,
-    "question": "Khi khởi hành ô tô sử dụng hộp số cơ khí trên đường bằng, người lái xe cẳn thực hiện các thao tác nào theo trình tự dưới đây?",
+    "question": "Khi khởi hành ô tô sử dụng hộp số cơ khí trên đường bằng, người lái xe cần thực hiện các thao tác nào theo trình tự dưới đây?",
     "options": [
       "Tắt đèn xe để tránh làm chói mắt các xe ngược chiều.",
       "Bật đèn chiếu gần (cốt), chú ý quan sát vạch kẻ đường và cọc tiêu phản quang, làm chủ tốc độ, giữ khoảng cách an toàn với xe phía trước."
@@ -8506,11 +8506,11 @@
     "number": 218,
     "question": "Khi quay đầu xe, người lái xe cần phải quan sát và thực hiện các thao tác nào để đảm bảo an toàn giao thông?",
     "options": [
-      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu; lựa chọn quỹ đạo quay đầu xe cho thích hợp; quay đầu xe với tốc độ thắp; thường xuyên báo tín hiệu để.",
-      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu; lựa chọn quỹ đạo quay đầu xe cho thích hợp; quay đầu xe với tốc độ thắp; thường xuyên báo tín hiệu để."
+      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu; lựa chọn quỹ đạo quay đầu xe cho thích hợp; quay đầu xe với tốc độ thấp; thường xuyên báo tín hiệu để người, các phương tiện xung quanh được biết; nếu quay đầu xe ở nơi nguy hiểm thì đưa đầu xe về phía nguy hiểm, đuôi xe về phía an toàn.",
+      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu; quay đầu xe với tốc độ tối đa; thường xuyên báo tín hiệu để người, các phương tiện xung quanh được biết; nếu quay đầu xe ở nơi nguy hiểm thì đưa đuôi xe về phía nguy hiểm và đầu xe về phía an toàn."
     ],
     "correctIndex": 0,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu;",
+    "explanation": "Đưa đầu xe về phía nguy hiểm, đuôi xe về phía an toàn.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -8550,7 +8550,7 @@
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
-    "explanation": "Cả ÿ 1 và ý 2 đều đúng. Ý 3 tránh nhau ban đêm bật đèn pha là sai",
+    "explanation": "Cả ý 1 và ý 2 đều đúng. Ý 3 tránh nhau ban đêm bật đèn pha là sai",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -8620,7 +8620,7 @@
   {
     "id": 221,
     "number": 221,
-    "question": "Khi điều khiển ð tô xuống dốc cao, người lái xe cẳn thực hiện các thao tác nào dưới đây để đâm bảo an toàn?",
+    "question": "Khi điều khiển ð tô xuống dốc cao, người lái xe cần thực hiện các thao tác nào dưới đây để đâm bảo an toàn?",
     "options": [
       "Tăng lên số cao, nhả bàn đạp ga ở mức độ phù hợp, kết hợp với phanh chân để khống chế tốc độ.",
       "Về số thắp, nhả bản đạp ga ở mức độ phủ hợp, kết hợp với phanh chân để khống chế tốc độ.",
@@ -8659,7 +8659,7 @@
   {
     "id": 222,
     "number": 222,
-    "question": "Khi xuống dốc, muốn dừng xe, người lái xe cẳn thực hiện các thao tác nào để đảm bảo an toàn?",
+    "question": "Khi xuống dốc, muốn dừng xe, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
     "options": [
       "Về số thấp, nhả bàn đạp ga, điều khiển tay lái chắc chắn, không đánh lái gấp và không phanh gấp để tránh xe bị trượt lật.",
       "Đạp mạnh phanh chân và đánh lái gấp sang phía ngược lại."
@@ -8816,10 +8816,10 @@
     "options": [
       "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi rãnh, tăng số, tăng tốc độ để bánh xe sau vượt qua rãnh.",
       "Tăng ga, tăng số để hai bánh xe trước và bánh xe sau vượt qua khỏi rãnh và chạy bình thường.",
-      "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi rãnh, tăng số, tăng tốc độ để bánh xe sau vượt qua rãnh."
+      "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi rãnh, tiếp tục để bánh xe sau từ từ xuống rãnh rồi tăng dần ga cho xe ô tô lên khỏi rãnh."
     ],
     "correctIndex": 2,
-    "explanation": "Điều khiển xe số tay qua rãnh lớn thì gài số một (1), và không tâng số cho đến khi qua khỏi rãnh.",
+    "explanation": "Khi vượt qua rãnh lớn, cần gài số một từ từ cho bánh trước xuống rãnh, tăng ga vượt lên, rồi tiếp tục để bánh sau từ từ xuống rãnh và tăng dần ga cho xe lên khỏi rãnh.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -9671,7 +9671,7 @@
     "number": 248,
     "question": "Khi tằm nhìn bị hạn chế bởi sương mù hoặc mưa to, người lái xe phải thực hiện các thao tác nào?",
     "options": [
-      "Tăng tốc đô, chạy gần xe trước, nhìn đèn hậu để định hướng.",
+      "Tăng tốc độ, chạy gần xe trước, nhìn đèn hậu để định hướng.",
       "Giảm tốc độ, chạy cách xa xe trước với khoảng cách an toàn, bật đèn sương mù và đèn chiếu gần.",
       "Tông tốc độ, bật đèn pha vượt qua xe chạy trước. ích đáp án: Tầm nhìn bị hạn chế thì giảm tốc độ. _."
     ],
@@ -10102,10 +10102,10 @@
       "Bật đèn cánh báo sự có, di chuyển phương tiện đến vị trí sát lề đường.",
       "Sử dụng các thiết bị cảnh báo như chóp nón, biển báo, đèn chớp... đặt phía sau xe để cảnh báo các phương tiện.",
       "Gọi số điện thoại khẩn cắp của đường cao tốc để được hỗ trợ nếu xe gặp sự có, tai nạn, hoặc các trường hợp khẳn cắp không thể di chuyển bình thường.",
-      "Tắt cả các ÿ nêu trêt."
+      "Tất cả các ý nêu trên."
     ],
     "correctIndex": 3,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Tắt cả các ÿ nêu trêt",
+    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Tất cả các ý nêu trên",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -10291,7 +10291,7 @@
   {
     "id": 264,
     "number": 264,
-    "question": "Người ngồi trên ô tô cẳn thực hiện những thao tác mở cửa như thế nào dưới đây để xuống xe một cách an toàn?",
+    "question": "Người ngồi trên ô tô cần thực hiện những thao tác mở cửa như thế nào dưới đây để xuống xe một cách an toàn?",
     "options": [
       "Quan sát gương chiếu hậu hoặc xoay người quan sát phía trước và phía sau để phát hiện các phương.",
       "Quan sát tình hình giao thông phía trước, không cần quan sát phía sau và bên mở cửa; mở cánh cửa hết hành trình và nhanh chóng ra khỏi xe ô tô."
@@ -10329,7 +10329,7 @@
   {
     "id": 265,
     "number": 265,
-    "question": "Khi điều khiến xe mô tô quay đầu người lái xe cẳn thực hiện như thế nào đẻ đảm bảo an toàn?",
+    "question": "Khi điều khiến xe mô tô quay đầu người lái xe cần thực hiện như thế nào đẻ đảm bảo an toàn?",
     "options": [
       "Bật tín hiệu báo rẽ trước khi quay đầu, từ từ giảm tốc độ đến mức có thể dừng lại.",
       "Chỉ quay đầu xe tại những nơi được phép quay đầu.",
@@ -10491,12 +10491,12 @@
     "number": 269,
     "question": "Kỹ thuật cơ bản để giữ thăng bằng khi điều khiến xe mô tô đi trên đường gò ghề như thế nào. trong các trường hợp dưới đây?",
     "options": [
-      "Đứng thẳng trên giá gác chân lái sau đó hơi gập đầu gối và khuÿu tay, đi chậm đế không nảy quá mạnh.",
+      "Đứng thẳng trên giá gác chân lái sau đó hơi gập đầu gối và khuýu tay, đi chậm đế không nảy quá mạnh.",
       "Ngôi lùi lại phía sau, tăng ga vượt nhanh qua đoạn đường xóc.",
       "Ngôi lệch sang bên trái hoặc bên phải để lầy thăng bằng qua đoạn đường gỗ ghề."
     ],
     "correctIndex": 0,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Đứng thẳng trên giá gác chân lái sau đó hơi gập đầu gối và khuÿu tay, đi chậm đế không nảy quá",
+    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Đứng thẳng trên giá gác chân lái sau đó hơi gập đầu gối và khuýu tay, đi chậm đế không nảy quá",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -10727,10 +10727,10 @@
     "options": [
       "Đủ số lượng, đủ áp suắt, đúng cỡ lốp của nhà sản xuất hoặc tài liệu kỹ thuật quy định; lốp bánh dẫn.",
       "Vành, đĩa vành đúng kiểu loại, không rạn, nứt, cong vênh; bánh xe quay trơn, không bị bó kẹt hoặc cọ.",
-      "Cả ÿ 1 và ý2."
+      "Cả ý 1 và ý2."
     ],
     "correctIndex": 2,
-    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Cả ÿ 1 và ý2.",
+    "explanation": "Căn cứ quy định tại Luật Giao thông đường bộ và bộ 600 câu hỏi sát hạch GPLX. Đáp án đúng là: Cả ý 1 và ý2.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -10882,7 +10882,7 @@
     "question": "Gạt nước lắp trên ô tô phải đảm bảo yêu cầu an toàn kỹ thuật nào dưới đây?",
     "options": [
       "Đầy đủ số lượng, lắp đặt chắc chắn, hoạt động bình thường.",
-      "Lưỡi gạt không quả mòn, diện tích quét đảm bảo tầm nhìn của người lái.",
+      "Lưỡi gạt không quá mòn, diện tích quét đảm bảo tầm nhìn của người lái.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 2,
@@ -11545,7 +11545,7 @@
   {
     "id": 296,
     "number": 296,
-    "question": "Khi khởi động xe số tự động có trang bị chìa khóa thông minh có cẳn đạp hết hành trình bàn đạp chân phanh?",
+    "question": "Khi khởi động xe số tự động có trang bị chìa khóa thông minh có cần đạp hết hành trình bàn đạp chân phanh?",
     "options": [
       "Phải đạp hết hành trình bàn đạp chân phanh.",
       "Không cần đạp phanh.",
@@ -13045,7 +13045,7 @@
   {
     "id": 334,
     "number": 334,
-    "question": "Biển nào cấm tắt cả các loại xe cơ giới và thô sơ đi lại trên đường, trừ xe ưu tiên theo luật định (nếu đường vẫn cho xe chạy được)?",
+    "question": "Biển nào cấm tất cả các loại xe cơ giới và thô sơ đi lại trên đường, trừ xe ưu tiên theo luật định (nếu đường vẫn cho xe chạy được)?",
     "options": [
       "Biển 1.",
       "Biển 2.",
@@ -17303,7 +17303,7 @@
       "Cả ba biển."
     ],
     "correctIndex": 1,
-    "explanation": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135 \"Hết tắt cả các lệnh cám\"; Biển 307: R.307 \"hết hạn chế tốc độ tối thiểu\".",
+    "explanation": "Biển 1: DP134 \"Hết hạn chế tốc độ tối đa\"; Biển 2: DP135 \"Hết tất cả các lệnh cám\"; Biển 307: R.307 \"hết hạn chế tốc độ tối thiểu\".",
     "visual": "assets/question-images/q443.webp",
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -17383,7 +17383,7 @@
       "Biển 1 và 3."
     ],
     "correctIndex": 0,
-    "explanation": "R.301 (a, b, c, d, f, g, h ) \"Hướng đi phải theo\"; Biển 1: R.301e đặt trước ngã ba, ngã tư, chỉ được rẽ trái ở phạm vì ngã ba, ngã tư: đẳng sau mặt biển. Biển 2: R.301i đặt sau ngã ba, ngã tư, chỉ được phép rẽ trải, quay đầu hoặc rẽ phải ở khu vực ngã ba, ngã tư trước mặt biển. Biển 3: R.301f đặt trước ngã ba, ngã tư, chỉ được phép đi thẳng hay rẽ phải ở khu vực sau mặt biển và được phép quay đầu xe để đi theo hướng ngược lại. Biển 1 không cho phép rẽ phải là đáp án đúng.",
+    "explanation": "R.301 (a, b, c, d, f, g, h ) \"Hướng đi phải theo\"; Biển 1: R.301e đặt trước ngã ba, ngã tư, chỉ được rẽ trái ở phạm vì ngã ba, ngã tư: đằng sau mặt biển. Biển 2: R.301i đặt sau ngã ba, ngã tư, chỉ được phép rẽ trải, quay đầu hoặc rẽ phải ở khu vực ngã ba, ngã tư trước mặt biển. Biển 3: R.301f đặt trước ngã ba, ngã tư, chỉ được phép đi thẳng hay rẽ phải ở khu vực sau mặt biển và được phép quay đầu xe để đi theo hướng ngược lại. Biển 1 không cho phép rẽ phải là đáp án đúng.",
     "visual": "assets/question-images/q445.webp",
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -20624,10 +20624,10 @@
     "options": [
       "Các xe ở phia tay phải và tay trái của người điều khiển được phép đi thẳng.",
       "Cho phép các xe ở mọi hướng được rẽ phải.",
-      "Tắt cả các xe phải dừng lại trước ngã tư, trừ những xe đã ở trong ngã tư được phép tiếp tục đi."
+      "Tất cả các xe phải dừng lại trước ngã tư, trừ những xe đã ở trong ngã tư được phép tiếp tục đi."
     ],
     "correctIndex": 2,
-    "explanation": "Giơ tay thẳng đứng: Tắt cả dừng, trừ xe đã ở trong ngã tư. được phép đi; Giang ngang tay: Trái phải đi; Trước sau dừng; Tay phải giơ' trước: Sau, phải dừng, trước rẽ phải, trái đi các hướng, người đi bộ qua đường đi sau người điều khiển.",
+    "explanation": "Giơ tay thẳng đứng: Tất cả dừng, trừ xe đã ở trong ngã tư. được phép đi; Giang ngang tay: Trái phải đi; Trước sau dừng; Tay phải giơ' trước: Sau, phải dừng, trước rẽ phải, trái đi các hướng, người đi bộ qua đường đi sau người điều khiển.",
     "visual": "assets/question-images/q528.webp",
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -21015,11 +21015,11 @@
     "question": "Trong hình dưới đây, xe nào chắp hành đúng quy tắc giao thông?",
     "options": [
       "Chỉ xe khách, mô tô.",
-      "Tắt cả các loại xe trên.",
+      "Tất cả các loại xe trên.",
       "Không xe nào chắp hành đúng quy tắc giao thông."
     ],
     "correctIndex": 1,
-    "explanation": "Xe khách chờ đèn đỏ rẽ trái. Xe tải đi thẳng và rẽ phải theo tin hiệu đèn xanh. Xe con đi thẳng và rẽ phải theo tin hiệu đèn xanh. Xe mô tô chờ đèn đỏ rẽ trải. Nên tắt cả xe đều chấp hành.",
+    "explanation": "Xe khách chờ đèn đỏ rẽ trái. Xe tải đi thẳng và rẽ phải theo tin hiệu đèn xanh. Xe con đi thẳng và rẽ phải theo tin hiệu đèn xanh. Xe mô tô chờ đèn đỏ rẽ trải. Nên tất cả xe đều chấp hành.",
     "visual": "assets/question-images/q538.webp",
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -21288,8 +21288,8 @@
     "options": [
       "Chỉ hướng 2.",
       "Hướng 1 và 2.",
-      "Tắt cả các hướng trừ hướng 3.",
-      "Tắt cả các hướng trừ hướng 4."
+      "Tất cả các hướng trừ hướng 3.",
+      "Tất cả các hướng trừ hướng 4."
     ],
     "correctIndex": 1,
     "explanation": "Hướng 4: Biển số P.123b \"cấm rẽ phải\"; Hướng 3: Biển số P.102 \"cấm đi ngược chiêu\"; Nên chỉ có thể đi theo hướng 1 và hướng 2 là câu trả lời đúng.",
@@ -21406,7 +21406,7 @@
       "Xe con (B), mô tô (C).",
       "Xe con (A), mô tô (C).",
       "Xe con (E), mô tô (D).",
-      "Tắt cả các loại xe trên."
+      "Tất cả các loại xe trên."
     ],
     "correctIndex": 2,
     "explanation": "Nhìn vào bảng chỉ dẫn loại phương tiện theo làn đường: Xe con (E) đi trên làn dành riêng cho mô tô nên vi phạm; Xe mô tô (D) chạy trên làn dành riêng xe ô tô nên cũng vi phạm.",
@@ -22579,7 +22579,7 @@
     "question": "Phía trước có một xe đang lùi vào nơi đỗ, xe con phía trước đang chuyển sang làn đường bên trái, bạn xử lý như thế nào trong trường hợp này?",
     "options": [
       "Nếu phía sau không có xe xin vượt, chuyển sang làn đường bên trái.",
-      "Nếu phía sau có xe xin vượt, thì giảm tốc độ, ở lại làn đường, dừng lại khi cẳn thiết.",
+      "Nếu phía sau có xe xin vượt, thì giảm tốc độ, ở lại làn đường, dừng lại khi cần thiết.",
       "Tăng tốc độ trên làn đường của mình và vượt xe con.",
       "Ýtvàý2."
     ],

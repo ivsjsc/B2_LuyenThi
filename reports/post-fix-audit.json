@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-10-14T07:55:01.996Z",
+  "totalQuestions": 600,
+  "categories": {},
+  "p0_critical": [],
+  "p1_major": [],
+  "p2_minor": [],
+  "p3_cosmetic": [],
+  "structural": {
+    "pass": 600,
+    "fail": 0,
+    "issues": []
+  },
+  "content": {
+    "totalIssues": 0,
+    "byType": {},
+    "issues": []
+  },
+  "visual": {
+    "totalIssues": 1,
+    "issues": [
+      {
+        "id": 515,
+        "type": "tiny-source",
+        "detail": "Source file only 224 bytes"
+      }
+    ]
+  },
+  "meta": {
+    "chapterCounts": {
+      "1": 166,
+      "2": 26,
+      "3": 21,
+      "4": 56,
+      "5": 35,
+      "6": 182,
+      "7": 114
+    },
+    "criticalCount": 60,
+    "issues": []
+  },
+  "explanations": {
+    "totalSourceDoc": 444,
+    "totalCurated": 156,
+    "issues": []
+  }
+}

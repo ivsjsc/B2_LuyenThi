@@ -1,9 +1,9 @@
-const CACHE_NAME = 'b2-v101';
+const CACHE_NAME = 'b2-v103';
 const STATIC_SHELL = [
   './',
   'index.html',
-  'styles.css?v=2',
-  'app.js?v=2',
+  'styles.css?v=5',
+  'app.js?v=5',
   'styles.css',
   'app.js',
   'manifest.webmanifest',

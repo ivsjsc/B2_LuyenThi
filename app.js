@@ -355,12 +355,22 @@ function renderTopBar() {
     <header class="topbar">
       <div class="topinner">
         <div class="brand" onclick="setView('home')" role="button" tabindex="0" aria-label="Về trang chủ">
-          <img class="brand-icon brand-logo" src="assets/icons/app-icon-192.png" alt="Logo B2 Luyện Thi">
-          <span>B2 Luyện Thi</span>
+          <div class="brand-icon">
+            <img class="brand-logo" src="assets/icons/app-icon-192.png" alt="Logo B2 Luyện Thi">
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">B2 Luyện Thi</span>
+            <span class="brand-sub">600 câu sát hạch</span>
+          </div>
         </div>
         <div class="top-actions">
-          <span class="badge">600 câu chuẩn</span>
-          <button class="btn btn-ghost btn-sm" onclick="openDataModal()" title="Quản lý tiến độ">Dữ liệu</button>
+          <span class="badge" title="Bộ đề chuẩn hóa">600 câu chuẩn</span>
+          <button class="inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium text-slate-700 bg-white border border-slate-200 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition-colors shadow-xs" onclick="openDataModal()" title="Quản lý tiến độ">
+            <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2 1.5 3 3.5 3h9c2 0 3.5-1 3.5-3V7M4 7c0-2 1.5-3 3.5-3h9c2 0 3.5 1 3.5 3M4 7h16m-16 5h16" />
+            </svg>
+            <span>Dữ liệu</span>
+          </button>
         </div>
       </div>
     </header>
@@ -369,23 +379,23 @@ function renderTopBar() {
 
 function renderNavBar() {
   return `
-    <nav class="nav-bar" aria-label="Điều hướng chính">
-      <div class="nav-inner">
-        <button class="nav-item ${S.view === 'home' ? 'active' : ''}" onclick="setView('home')" aria-label="Trang chủ">
-          <span class="nav-item-icon">🏠</span>
-          <span class="nav-item-label">Tổng quan</span>
+    <nav class="fixed bottom-4 inset-x-0 z-50 flex justify-center px-4 pointer-events-none pb-[env(safe-area-inset-bottom,0px)]" aria-label="Điều hướng chính">
+      <div class="pointer-events-auto flex items-center gap-1 p-1 bg-white/90 backdrop-blur-md border border-slate-200/80 rounded-2xl shadow-lg shadow-slate-200/50">
+        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'home' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="setView('home')" aria-label="Trang chủ">
+          <span class="text-sm leading-none">🏠</span>
+          <span>Tổng quan</span>
         </button>
-        <button class="nav-item ${S.view === 'practice' && S.mode === 'all' ? 'active' : ''}" onclick="startPractice('all')" aria-label="Luyện tập">
-          <span class="nav-item-icon">📖</span>
-          <span class="nav-item-label">Luyện tập</span>
+        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'practice' && S.mode === 'all' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="startPractice('all')" aria-label="Luyện tập">
+          <span class="text-sm leading-none">📖</span>
+          <span>Luyện tập</span>
         </button>
-        <button class="nav-item ${S.view === 'exam' ? 'active' : ''}" onclick="openExamTab()" aria-label="Đề luyện 35 câu">
-          <span class="nav-item-icon">📝</span>
-          <span class="nav-item-label">Đề luyện 35</span>
+        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'exam' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="openExamTab()" aria-label="Đề luyện 35 câu">
+          <span class="text-sm leading-none">⏱️</span>
+          <span>Đề luyện 35</span>
         </button>
-        <button class="nav-item ${S.view === 'review' ? 'active' : ''}" onclick="setView('review')" aria-label="Danh sách 600 câu">
-          <span class="nav-item-icon">📑</span>
-          <span class="nav-item-label">600 câu</span>
+        <button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${S.view === 'review' ? 'bg-emerald-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80 font-medium'}" onclick="setView('review')" aria-label="Danh sách 600 câu">
+          <span class="text-sm leading-none">📑</span>
+          <span>600 câu</span>
         </button>
       </div>
     </nav>
@@ -393,28 +403,29 @@ function renderNavBar() {
 }
 
 function openExamTab() {
-  if (P.exam && !P.exam.submitted) {
-    S.view = 'exam';
-    render();
-  } else {
-    S.view = 'exam';
-    render();
-  }
+  S.view = 'exam';
+  render();
 }
 
 // 1. HOME VIEW
 function renderHomeView() {
   const stats = getStats();
   const pct = Math.round((stats.seen / stats.total) * 100);
+  const continueId = P.lastQuestionId || 1;
+  const hasHistory = stats.seen > 0;
 
   return `
     <div class="hero">
-      <h1>Luyện thi GPLX B2</h1>
-      <p>Hệ thống ôn thi lý thuyết 600 câu chuẩn hóa từ tài liệu gốc, hỗ trợ tự động lưu tiến độ và thi thử offline.</p>
-      
+      <div class="hero-header">
+        <div class="hero-title-group">
+          <h1>Luyện thi GPLX B2</h1>
+          <p>Hệ thống ôn luyện 600 câu hỏi sát hạch lý thuyết lái xe, lưu tiến độ tự động trên máy và hỗ trợ học offline.</p>
+        </div>
+      </div>
+
       <div class="progress-wrap">
         <div class="progress-meta">
-          <span>Tiến độ học tập</span>
+          <span>Tiến độ hoàn thành</span>
           <span>${stats.seen} / ${stats.total} câu (${pct}%)</span>
         </div>
         <div class="progress-bar">
@@ -422,90 +433,99 @@ function renderHomeView() {
         </div>
       </div>
 
+      <button class="hero-cta-btn" onclick="startPractice('all', ${continueId})" aria-label="${hasHistory ? `Tiếp tục học câu ${continueId}` : 'Bắt đầu luyện tập câu 1'}">
+        <span>${hasHistory ? `Tiếp tục học câu ${continueId}` : 'Bắt đầu học ngay'}</span>
+        <span aria-hidden="true">→</span>
+      </button>
+
       <div class="stats-grid">
-        <div class="stat-box">
+        <div class="stat-box" onclick="startPractice('all')" title="Bấm để luyện toàn bộ">
           <b>${stats.seen}</b>
           <span>Đã học</span>
         </div>
-        <div class="stat-box">
+        <div class="stat-box" onclick="setFilterTab('correct'); setView('review');" title="Bấm để xem câu đã làm đúng">
           <b>${stats.correct}</b>
           <span>Đúng</span>
         </div>
-        <div class="stat-box">
+        <div class="stat-box" onclick="startPractice('wrong')" title="Bấm để ôn tập các câu sai">
           <b>${stats.wrong}</b>
-          <span>Sai</span>
+          <span>Cần ôn lại</span>
         </div>
-        <div class="stat-box">
+        <div class="stat-box" onclick="startPractice('bookmarked')" title="Bấm để xem các câu đã đánh dấu">
           <b>${stats.bookmarks}</b>
           <span>Đã lưu</span>
         </div>
       </div>
     </div>
 
+    <div class="section-title">
+      <span>Nội dung ôn luyện & Thi thử</span>
+    </div>
+
     <div class="cards-grid">
       <div class="card action-card" onclick="startPractice('all')" role="button" tabindex="0">
         <div>
           <div class="action-card-header">
-            <h3>Luyện toàn bộ 600 câu</h3>
-            <span class="card-tag">Đầy đủ</span>
+            <h3>📖 Luyện toàn bộ 600 câu</h3>
+            <span class="card-tag">Toàn bộ</span>
           </div>
-          <p>Học lần lượt toàn bộ 600 câu hỏi với đáp án và hình ảnh trực quan.</p>
+          <p>Học tuần tự từ câu 1 đến câu 600 có giải thích và ảnh minh họa trực quan.</p>
         </div>
       </div>
 
       <div class="card action-card" onclick="startNewExam()" role="button" tabindex="0">
         <div>
           <div class="action-card-header">
-            <h3>Đề luyện 35 câu</h3>
-            <span class="card-tag accent">Thi thử</span>
+            <h3>⏱️ Đề thi thử 35 câu</h3>
+            <span class="card-tag accent">Sát hạch</span>
           </div>
-          <p>Làm đề ngẫu nhiên 35 câu không trùng lặp, tính điểm và xem lại chi tiết bài làm.</p>
+          <p>Làm đề ngẫu nhiên 35 câu không trùng lặp, tính điểm đạt/không đạt và xem lại bài thi.</p>
         </div>
       </div>
 
       <div class="card action-card" onclick="startPractice('Lý thuyết')" role="button" tabindex="0">
         <div>
           <div class="action-card-header">
-            <h3>Nhóm Lý thuyết</h3>
-            <span class="card-tag">Câu 1–304</span>
+            <h3>🚗 Nhóm Lý thuyết</h3>
+            <span class="card-tag">304 câu</span>
           </div>
-          <p>Quy tắc giao thông, văn hóa lái xe, nghiệp vụ vận tải và kỹ thuật điều khiển.</p>
+          <p>Quy tắc giao thông, văn hóa lái xe, nghiệp vụ vận tải và kỹ thuật điều khiển ô tô.</p>
         </div>
       </div>
 
       <div class="card action-card" onclick="startPractice('Biển báo & vạch kẻ đường')" role="button" tabindex="0">
         <div>
           <div class="action-card-header">
-            <h3>Biển báo & Vạch kẻ đường</h3>
-            <span class="card-tag">Câu 305–486</span>
+            <h3>🛑 Biển báo & Vạch kẻ</h3>
+            <span class="card-tag">182 câu</span>
           </div>
-          <p>Hệ thống biển báo cấm, biển nguy hiểm, hiệu lệnh, chỉ dẫn và vạch kẻ đường.</p>
+          <p>Biển báo cấm, biển nguy hiểm, biển hiệu lệnh, biển chỉ dẫn và vạch kẻ đường.</p>
         </div>
       </div>
 
       <div class="card action-card" onclick="startPractice('Sa hình & tình huống')" role="button" tabindex="0">
         <div>
           <div class="action-card-header">
-            <h3>Sa hình & Tình huống</h3>
-            <span class="card-tag">Câu 487–600</span>
+            <h3>🚦 Sa hình & Tình huống</h3>
+            <span class="card-tag">114 câu</span>
           </div>
-          <p>Quy tắc nhường đường, giải thế sa hình và xử lý tình huống giao thông thực tế.</p>
+          <p>Thứ tự ưu tiên xe, giải thế sa hình ngã tư và kỹ năng phán đoán tình huống an toàn.</p>
         </div>
       </div>
 
       <div class="card action-card" onclick="startPractice('wrong')" role="button" tabindex="0">
         <div>
           <div class="action-card-header">
-            <h3>Ôn tập câu làm sai</h3>
-            <span class="card-tag accent">${stats.wrong} câu</span>
+            <h3>⚠️ Ôn tập câu làm sai</h3>
+            <span class="card-tag ${stats.wrong > 0 ? 'danger' : ''}">${stats.wrong} câu</span>
           </div>
-          <p>Tập trung củng cố kiến thức các câu bạn từng chọn chưa chính xác.</p>
+          <p>Củng cố ngay các câu bạn từng chọn chưa chính xác để không bị mất điểm.</p>
         </div>
       </div>
     </div>
 
     <div class="notice-box">
-      <strong>Thông tin bộ dữ liệu:</strong> Bộ 600 câu hỏi và đáp án được rà soát đối soát 1:1 từ tài liệu nguồn PDF kèm ảnh minh chứng. Ứng dụng hoạt động hoàn toàn trên thiết bị của bạn và không yêu cầu đăng nhập.
+      <strong>Lưu ý:</strong> Dữ liệu câu hỏi được lưu giữ nguyên bản và tiến độ học được bảo lưu tự động trên thiết bị. Bạn có thể sử dụng mượt mà cả khi không có kết nối Internet.
     </div>
   `;
 }
@@ -527,32 +547,39 @@ function renderPracticeView() {
   const options = q.options || [];
 
   const optionButtonsHtml = options.map((opt, i) => {
-    let cls = 'option-btn';
+    let btnCls = 'w-full text-left p-4 rounded-xl border transition-all duration-200 flex items-center gap-3.5 cursor-pointer select-none';
+    let badgeCls = 'w-8 h-8 rounded-full flex items-center justify-center font-semibold text-sm flex-shrink-0 transition-colors';
     let iconChar = '';
     let badgeHtml = '';
-    if (S.selected === i) cls += ' selected';
+
+    if (S.selected === i) {
+      btnCls += ' border-emerald-500 bg-emerald-50/60 ring-2 ring-emerald-500/20 text-slate-900';
+      badgeCls += ' bg-emerald-600 text-white shadow-xs';
+    } else {
+      btnCls += ' border-slate-200 bg-white hover:border-emerald-400 hover:bg-emerald-50/30 text-slate-800';
+      badgeCls += ' bg-slate-100 text-slate-700';
+    }
+
     if (S.answered) {
       if (i === q.correctIndex) {
-        cls += ' correct';
+        btnCls = 'w-full text-left p-4 rounded-xl border border-emerald-500 bg-emerald-50 ring-2 ring-emerald-500/20 text-emerald-950 font-medium transition-all duration-200 flex items-center gap-3.5 cursor-pointer select-none';
+        badgeCls = 'w-8 h-8 rounded-full flex items-center justify-center font-semibold text-sm flex-shrink-0 bg-emerald-600 text-white';
         iconChar = '✓';
-        if (S.selected === i) {
-          badgeHtml = '<span class="option-tag tag-correct">Bạn chọn đúng</span>';
-        } else {
-          badgeHtml = '<span class="option-tag tag-correct">Đáp án đúng</span>';
-        }
+        badgeHtml = `<span class="inline-flex items-center text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 ml-auto flex-shrink-0">${S.selected === i ? 'Bạn chọn đúng' : 'Đáp án đúng'}</span>`;
       } else if (S.selected === i) {
-        cls += ' wrong';
+        btnCls = 'w-full text-left p-4 rounded-xl border border-rose-400 bg-rose-50 ring-2 ring-rose-400/20 text-rose-950 font-medium transition-all duration-200 flex items-center gap-3.5 cursor-pointer select-none';
+        badgeCls = 'w-8 h-8 rounded-full flex items-center justify-center font-semibold text-sm flex-shrink-0 bg-rose-600 text-white';
         iconChar = '✗';
-        badgeHtml = '<span class="option-tag tag-wrong">Bạn đã chọn</span>';
+        badgeHtml = '<span class="inline-flex items-center text-xs font-semibold px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300 ml-auto flex-shrink-0">Bạn đã chọn</span>';
       }
     }
 
     return `
-      <button class="${cls}" onclick="answerQuestion(${i})" aria-label="Phương án ${LETTERS[i]}: ${escapeHtml(opt)}">
-        <span class="option-letter">${LETTERS[i] || i + 1}</span>
-        <span class="option-text">${escapeHtml(opt)}</span>
+      <button class="${btnCls}" onclick="answerQuestion(${i})" aria-label="Phương án ${LETTERS[i]}: ${escapeHtml(opt)}">
+        <span class="${badgeCls}">${LETTERS[i] || i + 1}</span>
+        <span class="flex-1 text-[15px] leading-relaxed">${escapeHtml(opt)}</span>
         ${badgeHtml}
-        <span class="option-icon">${iconChar}</span>
+        ${iconChar ? `<span class="font-bold text-base ml-1.5">${iconChar}</span>` : ''}
       </button>
     `;
   }).join('');
@@ -563,7 +590,7 @@ function renderPracticeView() {
     feedbackHtml = `
       <div class="feedback-box ${isOk ? 'ok' : 'bad'}">
         <div class="feedback-title">
-          <span>${isOk ? '✓ Chính xác!' : '✗ Chưa chính xác!'}</span>
+          <span>${isOk ? '✓ Bạn đã chọn chính xác!' : '✗ Chưa chính xác!'}</span>
           <span>Đáp án đúng là phương án ${LETTERS[q.correctIndex]}.</span>
         </div>
         ${q.explanation ? `<div class="feedback-explanation"><strong>Giải thích:</strong> ${escapeHtml(q.explanation)}</div>` : ''}
@@ -571,13 +598,20 @@ function renderPracticeView() {
     `;
   }
 
-  // Visual Sign / Situation image
+  // Visual Sign / Situation image with resilient fallback
   let visualHtml = '';
   if (q.visual) {
     visualHtml = `
-      <div class="visual-container">
-        <img class="visual-img" src="${q.visual}" alt="Hình minh họa câu ${q.number}" onclick="openLightbox('${q.visual}')">
-        <div class="visual-hint">🔍 Nhấn vào ảnh để phóng to</div>
+      <div class="my-4 w-full bg-slate-50 border border-slate-200/80 rounded-2xl p-3 text-center relative overflow-hidden group">
+        <img class="max-h-64 max-w-full mx-auto rounded-xl object-contain cursor-zoom-in transition-transform duration-200 group-hover:scale-[1.01]" 
+             src="${q.visual}" 
+             alt="Hình minh họa câu ${q.number}" 
+             loading="eager"
+             onerror="if(!this.dataset.triedFallback){ this.dataset.triedFallback='1'; this.src='${q.sourceQuestionImage || ''}'; } else { this.parentElement.style.display='none'; }" 
+             onclick="openLightbox('${q.visual}')">
+        <div class="mt-2 text-xs font-medium text-slate-500 flex items-center justify-center gap-1.5">
+          <span>🔍 Nhấn vào ảnh để phóng to toàn màn hình</span>
+        </div>
       </div>
     `;
   }
@@ -588,10 +622,10 @@ function renderPracticeView() {
         <div class="q-title-group">
           <span class="q-num">Câu ${q.number}</span>
           <span class="q-meta">${escapeHtml(q.group)}</span>
-          <span class="q-meta">Trang nguồn: ${q.source ? q.source.page : 1}</span>
+          <span class="q-meta source-badge">Trang: ${q.source ? q.source.page : 1}</span>
         </div>
         <div class="q-actions">
-          <button class="btn btn-ghost btn-sm" onclick="toggleBookmark(${q.id})" aria-label="${isBookmarked ? 'Bỏ lưu' : 'Lưu câu hỏi'}">
+          <button class="bookmark-btn ${isBookmarked ? 'active' : ''}" onclick="toggleBookmark(${q.id})" aria-label="${isBookmarked ? 'Bỏ lưu' : 'Lưu câu hỏi'}">
             ${isBookmarked ? '★ Đã lưu' : '☆ Lưu'}
           </button>
         </div>
@@ -609,28 +643,28 @@ function renderPracticeView() {
 
       <div class="source-toggle-wrap">
         <button class="source-toggle-btn" onclick="toggleSourceImage()">
-          ${S.showSourceImage ? '▲ Thu gọn ảnh gốc từ PDF' : '▼ Xem ảnh gốc từ tài liệu PDF (đối chiếu)'}
+          ${S.showSourceImage ? '▲ Thu gọn ảnh đối chiếu từ PDF gốc' : '▼ Xem ảnh đối chiếu từ tài liệu gốc'}
         </button>
         ${S.showSourceImage ? `
           <div class="source-drawer">
             <img src="${q.sourceQuestionImage}" alt="Ảnh gốc câu ${q.number} từ tài liệu" onclick="openLightbox('${q.sourceQuestionImage}')">
-            <div class="visual-hint" style="margin-top:6px;">Ảnh gốc trích xuất trực tiếp từ tài liệu PDF nguồn để kiểm chứng.</div>
+            <div class="visual-hint" style="margin-top:6px;">Trích xuất nguyên bản từ tài liệu PDF để đối soát.</div>
           </div>
         ` : ''}
       </div>
 
-      <div class="sticky-action-bar">
-        <button class="btn btn-nav-prev" onclick="nextQuestion(-1)" ${S.idx === 0 ? 'disabled' : ''} aria-label="Câu trước">
+      <div class="flex items-center justify-between gap-4 mt-6 pt-4 border-t border-slate-100">
+        <button class="flex items-center gap-1.5 px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-medium hover:bg-slate-50 transition-colors disabled:opacity-40" onclick="nextQuestion(-1)" ${S.idx === 0 ? 'disabled' : ''} aria-label="Câu trước">
           ← Trước
         </button>
         
-        <div class="jump-wrap">
+        <div class="flex items-center gap-1.5 text-xs font-medium text-slate-500">
           <span>Câu</span>
-          <input type="number" class="jump-input" value="${q.number}" min="1" max="${S.questions.length}" onchange="jumpToQuestion(this.value)">
+          <input type="number" class="w-14 h-9 px-1 text-center font-bold text-slate-800 bg-slate-100 border border-slate-200 rounded-lg focus:outline-none focus:border-emerald-500" value="${q.number}" min="1" max="${S.questions.length}" onchange="jumpToQuestion(this.value)" aria-label="Nhập số câu">
           <span>/ ${S.order.length}</span>
         </div>
 
-        <button class="btn btn-nav-next" onclick="nextQuestion(1)" ${S.idx === S.order.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp">
+        <button class="flex items-center gap-1.5 px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium shadow-sm transition-all disabled:opacity-40" onclick="nextQuestion(1)" ${S.idx === S.order.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp">
           Tiếp →
         </button>
       </div>
@@ -648,15 +682,17 @@ function renderExamView() {
   if (!P.exam) {
     return `
       <div class="card result-card">
-        <div class="result-badge">📝</div>
-        <h2>Chế độ Đề Luyện 35 Câu</h2>
-        <p style="color: var(--text-muted); max-width: 500px; margin: 0 auto 20px;">
-          Tạo ngẫu nhiên một đề gồm 35 câu hỏi không trùng lặp từ bộ 600 câu. Dữ liệu đề thi được lưu tự động trên máy, không bị mất khi tải lại trang.
+        <div class="result-badge">⏱️</div>
+        <h2>Đề Thi Thử Lý Thuyết B2</h2>
+        <p style="color: var(--text-muted); max-width: 520px; margin: 0 auto 20px; font-size: 14px; line-height: 1.5;">
+          Tạo ngẫu nhiên một đề gồm 35 câu hỏi từ bộ dữ liệu 600 câu. Dữ liệu đề thi và câu trả lời được lưu an toàn trên máy, không bị mất khi tải lại trang.
         </p>
-        <div class="exam-banner" style="text-align: left; margin: 0 auto 24px; max-width: 550px;">
-          ⚠️ <strong>Lưu ý:</strong> Đề luyện được bốc ngẫu nhiên từ bộ dữ liệu hiện có để phục vụ ôn tập, không phải xác nhận cấu trúc kỳ thi chính thức hiện hành.
+        <div class="exam-banner" style="text-align: left; margin: 0 auto 24px; max-width: 520px;">
+          ℹ️ <strong>Cấu trúc đề luyện:</strong> 35 câu ngẫu nhiên không trùng lặp. Tiêu chuẩn tham khảo đạt: từ 32/35 câu trở lên.
         </div>
-        <button class="btn btn-primary" onclick="startNewExam()">Bắt đầu làm đề 35 câu</button>
+        <button class="btn btn-primary" onclick="startNewExam()" style="padding: 12px 24px; font-size: 15px;">
+          Bắt đầu làm đề 35 câu
+        </button>
       </div>
     `;
   }
@@ -670,29 +706,29 @@ function renderExamView() {
     if (!S.examReviewMode) {
       return `
         <div class="card result-card">
-          <div class="result-badge">${isPass ? '🎉' : '⏱️'}</div>
+          <div class="result-badge">${isPass ? '🎉' : '⚠️'}</div>
           <div class="result-score">${score} / ${total}</div>
           <div class="result-verdict ${isPass ? 'pass' : 'fail'}">
-            ${isPass ? 'ĐẠT KẾT QUẢ THAM KHẢO (>= 32/35)' : 'CHƯA ĐẠT KẾT QUẢ THAM KHẢO (< 32/35)'}
+            ${isPass ? 'ĐẠT KẾT QUẢ THAM KHẢO (≥ 32/35)' : 'CHƯA ĐẠT KẾT QUẢ THAM KHẢO (< 32/35)'}
           </div>
           
           <div class="stats-grid" style="max-width: 500px; margin: 20px auto;">
-            <div class="stat-box" style="background:#f4f7f7; color:var(--text);">
-              <b style="color:var(--ok);">${score}</b>
-              <span>Số câu đúng</span>
+            <div class="stat-box" style="background:#ffffff; border:1px solid var(--line); color:var(--text);">
+              <b style="color:var(--ok); font-size: 24px;">${score}</b>
+              <span style="color: var(--text-muted);">Số câu đúng</span>
             </div>
-            <div class="stat-box" style="background:#f4f7f7; color:var(--text);">
-              <b style="color:var(--bad);">${total - score}</b>
-              <span>Số câu sai / bỏ</span>
+            <div class="stat-box" style="background:#ffffff; border:1px solid var(--line); color:var(--text);">
+              <b style="color:var(--bad); font-size: 24px;">${total - score}</b>
+              <span style="color: var(--text-muted);">Câu sai / chưa làm</span>
             </div>
           </div>
 
-          <div class="exam-banner" style="text-align: left; margin: 20px auto; max-width: 550px;">
-            ℹ️ Kết quả trên đối chiếu theo ngưỡng tham khảo 32/35 câu. Kết quả này nhằm mục đích ôn luyện kiến thức.
+          <div class="exam-banner" style="text-align: left; margin: 20px auto; max-width: 500px;">
+            ℹ️ Kết quả đánh giá theo tiêu chuẩn sát hạch lái xe B2 (đạt từ 32/35 câu). Hãy xem lại chi tiết bài làm để củng cố các câu chưa chính xác.
           </div>
 
           <div style="display: flex; justify-content: center; gap: 12px; margin-top: 24px; flex-wrap: wrap;">
-            <button class="btn btn-secondary" onclick="toggleExamReview(true)">Xem lại chi tiết bài làm</button>
+            <button class="btn btn-secondary" onclick="toggleExamReview(true)">Xem lại bài làm</button>
             <button class="btn btn-primary" onclick="startNewExam()">Làm đề mới khác</button>
           </div>
         </div>
@@ -706,7 +742,8 @@ function renderExamView() {
   if (!q) return '<div class="card">Không tìm thấy câu hỏi bài thi.</div>';
 
   const chosenAnswer = P.exam.answers[q.id];
-  const isAnswered = (chosenAnswer !== undefined);
+  const answeredCount = Object.keys(P.exam.answers).length;
+  const totalExamCount = P.exam.questions.length;
   const options = q.options || [];
 
   // Palette Grid 1..35 (Chips inside Drawer Modal)
@@ -734,10 +771,10 @@ function renderExamView() {
       <div class="modal-content exam-popup-modal" onclick="event.stopPropagation()">
         <div class="exam-popup-header">
           <div>
-            <h3 style="margin:0; font-size:16px; font-weight:700;">Danh sách 35 câu hỏi</h3>
-            <span style="font-size:12px; color:var(--text-muted);">Chạm vào số câu để chuyển ngay</span>
+            <h3 style="margin:0; font-size:16px; font-weight:800;">Danh sách 35 câu hỏi</h3>
+            <span style="font-size:12px; color:var(--text-muted);">Đã trả lời: ${answeredCount} / ${totalExamCount} câu</span>
           </div>
-          <button class="btn btn-ghost btn-sm" onclick="toggleExamGridDrawer(false)" aria-label="Đóng" style="font-size:16px; padding:4px 10px;">✕</button>
+          <button class="btn btn-ghost btn-sm" onclick="toggleExamGridDrawer(false)" aria-label="Đóng">✕</button>
         </div>
         <div class="exam-palette-grid">
           ${paletteChipsHtml}
@@ -751,46 +788,58 @@ function renderExamView() {
 
   // Option buttons
   const optionButtonsHtml = options.map((opt, i) => {
-    let cls = 'option-btn';
+    let btnCls = 'w-full text-left p-4 rounded-xl border transition-all duration-200 flex items-center gap-3.5 cursor-pointer select-none';
+    let badgeCls = 'w-8 h-8 rounded-full flex items-center justify-center font-semibold text-sm flex-shrink-0 transition-colors';
     let iconChar = '';
     let badgeHtml = '';
     const selectedThis = (chosenAnswer === i);
 
-    if (selectedThis) cls += ' selected';
+    if (selectedThis) {
+      btnCls += ' border-emerald-500 bg-emerald-50/60 ring-2 ring-emerald-500/20 text-slate-900';
+      badgeCls += ' bg-emerald-600 text-white shadow-xs';
+    } else {
+      btnCls += ' border-slate-200 bg-white hover:border-emerald-400 hover:bg-emerald-50/30 text-slate-800';
+      badgeCls += ' bg-slate-100 text-slate-700';
+    }
 
     if (P.exam.submitted) {
       if (i === q.correctIndex) {
-        cls += ' correct';
+        btnCls = 'w-full text-left p-4 rounded-xl border border-emerald-500 bg-emerald-50 ring-2 ring-emerald-500/20 text-emerald-950 font-medium transition-all duration-200 flex items-center gap-3.5 cursor-pointer select-none';
+        badgeCls = 'w-8 h-8 rounded-full flex items-center justify-center font-semibold text-sm flex-shrink-0 bg-emerald-600 text-white';
         iconChar = '✓';
-        if (selectedThis) {
-          badgeHtml = '<span class="option-tag tag-correct">Bạn chọn đúng</span>';
-        } else {
-          badgeHtml = '<span class="option-tag tag-correct">Đáp án đúng</span>';
-        }
+        badgeHtml = `<span class="inline-flex items-center text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 ml-auto flex-shrink-0">${selectedThis ? 'Bạn chọn đúng' : 'Đáp án đúng'}</span>`;
       } else if (selectedThis) {
-        cls += ' wrong';
+        btnCls = 'w-full text-left p-4 rounded-xl border border-rose-400 bg-rose-50 ring-2 ring-rose-400/20 text-rose-950 font-medium transition-all duration-200 flex items-center gap-3.5 cursor-pointer select-none';
+        badgeCls = 'w-8 h-8 rounded-full flex items-center justify-center font-semibold text-sm flex-shrink-0 bg-rose-600 text-white';
         iconChar = '✗';
-        badgeHtml = '<span class="option-tag tag-wrong">Bạn đã chọn</span>';
+        badgeHtml = '<span class="inline-flex items-center text-xs font-semibold px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300 ml-auto flex-shrink-0">Bạn đã chọn</span>';
       }
     }
 
     return `
-      <button class="${cls}" onclick="${P.exam.submitted ? '' : `answerExamQuestion(${i})`}">
-        <span class="option-letter">${LETTERS[i] || i + 1}</span>
-        <span class="option-text">${escapeHtml(opt)}</span>
+      <button class="${btnCls}" onclick="${P.exam.submitted ? '' : `answerExamQuestion(${i})`}" aria-label="Phương án ${LETTERS[i]}: ${escapeHtml(opt)}">
+        <span class="${badgeCls}">${LETTERS[i] || i + 1}</span>
+        <span class="flex-1 text-[15px] leading-relaxed">${escapeHtml(opt)}</span>
         ${badgeHtml}
-        <span class="option-icon">${iconChar}</span>
+        ${iconChar ? `<span class="font-bold text-base ml-1.5">${iconChar}</span>` : ''}
       </button>
     `;
   }).join('');
 
-  // Visual Image
+  // Visual Image with resilient fallback
   let visualHtml = '';
   if (q.visual) {
     visualHtml = `
-      <div class="visual-container">
-        <img class="visual-img" src="${q.visual}" alt="Hình minh họa câu ${q.number}" onclick="openLightbox('${q.visual}')">
-        <div class="visual-hint">🔍 Chạm vào ảnh để phóng to toàn màn hình</div>
+      <div class="my-4 w-full bg-slate-50 border border-slate-200/80 rounded-2xl p-3 text-center relative overflow-hidden group">
+        <img class="max-h-64 max-w-full mx-auto rounded-xl object-contain cursor-zoom-in transition-transform duration-200 group-hover:scale-[1.01]" 
+             src="${q.visual}" 
+             alt="Hình minh họa câu ${q.number}" 
+             loading="eager"
+             onerror="if(!this.dataset.triedFallback){ this.dataset.triedFallback='1'; this.src='${q.sourceQuestionImage || ''}'; } else { this.parentElement.style.display='none'; }" 
+             onclick="openLightbox('${q.visual}')">
+        <div class="mt-2 text-xs font-medium text-slate-500 flex items-center justify-center gap-1.5">
+          <span>🔍 Nhấn vào ảnh để phóng to toàn màn hình</span>
+        </div>
       </div>
     `;
   }
@@ -806,27 +855,36 @@ function renderExamView() {
   }
 
   return `
-    <!-- 1 thanh ngang duy nhất: [ ← ] [ Câu 1 / 35 (#523) ▾ ] [ → ] và [ Nộp bài thi ] -->
-    <div class="exam-header-bar">
-      <div class="exam-header-nav">
-        <button class="btn btn-nav-icon" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">
+    <div class="flex items-center justify-between gap-3 p-3 bg-white border border-slate-200/80 rounded-2xl shadow-xs mb-4">
+      <div class="flex items-center gap-1.5">
+        <button class="w-9 h-9 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-colors disabled:opacity-35" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">
           ←
         </button>
-        <button class="exam-jump-trigger" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách chọn câu hỏi" aria-label="Chọn câu hỏi trong đề">
-          <span class="exam-jump-label">Câu ${S.examIdx + 1} / ${P.exam.questions.length}</span>
-          <span class="exam-jump-sub">(#${q.number})</span>
-          <span class="exam-jump-arrow">▾</span>
+        <button class="flex items-center gap-1.5 px-3 py-1.5 bg-slate-100 hover:bg-slate-200/80 rounded-full text-xs font-bold text-slate-800 transition-colors" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách câu hỏi" aria-label="Mở danh sách câu hỏi trong đề">
+          <span class="text-emerald-700">Câu ${S.examIdx + 1}/${totalExamCount}</span>
+          <span class="text-slate-400 font-normal text-[11px]">(#${q.number})</span>
+          <span class="text-slate-500 text-[10px]">▾</span>
         </button>
-        <button class="btn btn-nav-icon" onclick="nextExamQuestion(1)" ${S.examIdx === P.exam.questions.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp" title="Câu tiếp">
+        <button class="w-9 h-9 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-colors disabled:opacity-35" onclick="nextExamQuestion(1)" ${S.examIdx === totalExamCount - 1 ? 'disabled' : ''} aria-label="Câu tiếp" title="Câu tiếp">
           →
         </button>
       </div>
 
-      <div class="exam-header-actions">
+      <div class="hidden sm:flex flex-col items-center gap-1">
+        <span class="text-[11px] font-semibold text-slate-500">Đã làm ${answeredCount}/${totalExamCount} câu</span>
+        <div class="w-28 h-1.5 bg-slate-100 rounded-full overflow-hidden">
+          <div class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: ${(answeredCount/totalExamCount)*100}%"></div>
+        </div>
+      </div>
+
+      <div>
         ${P.exam.submitted ? `
-          <button class="btn btn-ghost btn-sm exam-submit-btn" onclick="toggleExamReview(false)">← Điểm số</button>
+          <button class="px-3.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors" onclick="toggleExamReview(false)">← Điểm số</button>
         ` : `
-          <button class="btn btn-danger btn-sm exam-submit-btn" onclick="submitExam()">Nộp bài thi</button>
+          <button class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-xl shadow-sm transition-all flex items-center gap-1.5" onclick="submitExam()">
+            <span>Nộp bài thi</span>
+            <span class="text-[11px] bg-emerald-700/60 px-1.5 py-0.5 rounded-md font-semibold">${answeredCount}/${totalExamCount}</span>
+          </button>
         `}
       </div>
     </div>
@@ -839,11 +897,11 @@ function renderExamView() {
       </div>
       ${explanationHtml}
 
-      <div class="sticky-action-bar">
-        <button class="btn btn-nav-prev" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước">
+      <div class="flex items-center justify-between gap-4 mt-6 pt-4 border-t border-slate-100">
+        <button class="flex items-center gap-1.5 px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-medium hover:bg-slate-50 transition-colors disabled:opacity-40" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước">
           ← Trước
         </button>
-        <button class="btn btn-nav-next" onclick="nextExamQuestion(1)" ${S.examIdx === P.exam.questions.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp">
+        <button class="flex items-center gap-1.5 px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium shadow-sm transition-all disabled:opacity-40" onclick="nextExamQuestion(1)" ${S.examIdx === totalExamCount - 1 ? 'disabled' : ''} aria-label="Câu tiếp">
           Tiếp →
         </button>
       </div>
@@ -942,15 +1000,23 @@ function renderReviewView() {
 
   return `
     <div class="card" style="margin-bottom: 16px;">
-      <h2 style="margin: 0 0 10px; font-size: 20px;">Danh mục 600 câu hỏi</h2>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px;">
+        <h2 style="margin: 0; font-size: 18px; font-weight: 800;">Danh mục 600 câu hỏi</h2>
+        <span style="font-size: 12.5px; font-weight: 600; color: var(--text-muted);">${filteredIds.length} / 600 câu</span>
+      </div>
       <div class="filter-tabs">
         ${filterTabsHtml}
       </div>
-      <input type="text" class="search-input" placeholder="Tìm theo số câu hoặc nội dung câu hỏi..." value="${escapeHtml(S.searchTerm)}" oninput="onSearchChange(this.value)">
+      <input type="text" class="search-input" placeholder="Tìm theo số câu hoặc nội dung câu hỏi..." value="${escapeHtml(S.searchTerm)}" oninput="onSearchChange(this.value)" aria-label="Tìm kiếm câu hỏi">
+      <div style="display: flex; gap: 12px; font-size: 11.5px; color: var(--text-muted); flex-wrap: wrap; margin-top: -6px;">
+        <span><span style="color:var(--ok); font-weight:bold;">●</span> Đã làm đúng</span>
+        <span><span style="color:var(--bad); font-weight:bold;">●</span> Cần ôn lại (sai)</span>
+        <span><span style="color:var(--accent); font-weight:bold;">●</span> Đã đánh dấu</span>
+      </div>
     </div>
 
     <div class="chips-grid">
-      ${chipsHtml || '<div class="card" style="grid-column: 1/-1; text-align: center;">Không có câu hỏi nào khớp với bộ lọc.</div>'}
+      ${chipsHtml || '<div class="card" style="grid-column: 1/-1; text-align: center; padding: 30px;">Không có câu hỏi nào khớp với bộ lọc.</div>'}
     </div>
   `;
 }

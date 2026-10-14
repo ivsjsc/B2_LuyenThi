@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-14T13:11:33.186Z",
+  "generatedAt": "2026-10-14T18:58:15.591Z",
   "summary": {
     "status": "INCOMPLETE",
     "checked": 600,
@@ -9,11 +9,11 @@
     "evidenceBackedPass": 0,
     "textOrOptionErrorQuestions": 0,
     "answerErrorQuestions": 0,
-    "answerDisputeQuestions": 1,
-    "sourceCropAnswerReviewQuestions": 50,
+    "answerDisputeQuestions": 5,
+    "sourceCropAnswerReviewQuestions": 46,
     "sourceCropAnswerReviewPathAnomalies": 1,
     "sourceCropAnswerReviewUnverifiedMappings": 1,
-    "productionDriftQuestions": 5,
+    "productionDriftQuestions": 0,
     "explanationIssueQuestions": 164,
     "explanationsFromTemplate": 0,
     "explanationsNotDirectlyCompared": 600,
@@ -35,7 +35,7 @@
       "url": "https://b2driver.ivstech.store/data/questions.json",
       "checkedByThisRun": true,
       "questionCount": 600,
-      "sha256": "43f857f56d5c5d3e104199e22761d5dbd5c43157395e1ddf83dbdbe28afacaa5",
+      "sha256": "444a7780f6a5af1c34ba32fe324784161d1575ef44adb5f277712d6996a68908",
       "error": null
     },
     "limitations": [
@@ -140,9 +140,9 @@
       },
       "question": "Khái niệm “Khổ giới hạn đường bộ” được hiểu như thế nào là đúng?",
       "options": [
-        "Là khoảng trống có kích thước giới hạn vẻ chiễu cao, chiều rộng của đường, cầu, bến phả, hằm đường",
+        "Là khoảng trống có kích thước giới hạn vẻ chiều cao, chiều rộng của đường, cầu, bến phả, hằm đường",
         "Là khoảng trống có kích thước giới hạn về chiều rộng của đường, cầu, bến phà, hằm trên đường bộ để.",
-        "Là khoảng trống có kích thước giới hạn về chiều cao của cầu, bến phà, hằm trên đường bộ để các xe"
+        "Là khoảng trống có kích thước giới hạn về chiều cao của cầu, bến phà, hằm trên đường bộ để các xe đi qua được an toàn."
       ],
       "correctIndex": 0,
       "explanation": "Khổ giới hạn đường bộ có giới hạn về chiều cao, chiều rộng.",
@@ -182,7 +182,7 @@
       "options": [
         "Là bộ phận của đường để ngăn cách không cho các loại xe vào những nơi không được phép.",
         "Là bộ phận của đường để phân tách phần đường xe chạy và hành lang an toàn giao thông.",
-        "Là bộ phận của đường để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia"
+        "Là bộ phận của đường để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ."
       ],
       "correctIndex": 2,
       "explanation": "Dải phân cách phân chia mặt đường thành hai chiều xe riêng biệt.",
@@ -341,7 +341,7 @@
       },
       "question": "Khái niệm “phương tiện giao thông cơ giới đường bộ” được hiểu thế nào là đúng?",
       "options": [
-        "Gồm xe ô tô; máy kéo; xe mô tô hai bánh; xe mô tô ba bánh; xe gắn máy; xe cơ giới dùng cho người",
+        "Gồm xe ô tô; máy kéo; xe mô tô hai bánh; xe mô tô ba bánh; xe gắn máy; xe cơ giới dùng cho người khuyết tật và xe máy chuyên dùng.",
         "Gồm xe ô tô; máy kéo; rơ moóc hoặc sơ mi rơ moóc được kéo bởi xe ô tô, máy kéo; xe mô tô hai bánh;"
       ],
       "correctIndex": 1,
@@ -381,7 +381,7 @@
       "question": "Khái niệm “phương tiện giao thông thô sơ đường bộ” được hiểu thế nào là đúng?",
       "options": [
         "Gồm xe đạp kể cả xe đạp máy, xe đạp điện, xe xích lô, xe lăn dùng cho người khuyết tật, xe súc vật kéo và các loại xe tương tự.",
-        "Gồm xe đạp kể cả xe đạp máy, xe đạp điện, xe gắn máy, xe cơ giới dùng cho người khuyết tật và xe",
+        "Gồm xe đạp kể cả xe đạp máy, xe đạp điện, xe gắn máy, xe cơ giới dùng cho người khuyết tật và xe máy chuyên dùng.",
         "Gồm xe ô tô, máy kéo, rơ moóc hoặc sơ mi rơ moóc được kéo bởi xe ô tô, máy kéo."
       ],
       "correctIndex": 0,
@@ -513,11 +513,8 @@
       },
       "explanationSource": null,
       "production": {
-        "matchesLocal": false,
-        "differingFields": [
-          "options",
-          "explanation"
-        ],
+        "matchesLocal": true,
+        "differingFields": [],
         "correctIndex": 2
       },
       "priorAnswerAudit": {
@@ -526,13 +523,7 @@
         "sourceEvidencePath": "assets/source-questions/q012.webp"
       },
       "currentCropAnswerReview": null,
-      "issues": [
-        {
-          "type": "PRODUCTION_DRIFT",
-          "severity": "REVIEW",
-          "detail": "Production differs in fields: options, explanation"
-        }
-      ]
+      "issues": []
     },
     {
       "id": 13,
@@ -551,7 +542,7 @@
       "options": [
         "Là người điều khiển phương tiện tham gia giao thông tại nơi thi công, nơi ùn tắc giao thông, ở bến phà.",
         "tại cầu đường bộ đi chung với đường sắt.",
-        "Là cảnh sát giao thông, người được giao nhiệm vụ hướng dẫn giao thông tại nơi thi công, nơi ùn tắc",
+        "Là cảnh sát giao thông, người được giao nhiệm vụ hướng dẫn giao thông tại nơi thi công, nơi ùn tắc tại cầu đường bộ đi chung với đường sắt.",
         "Là người tham gia giao thông tại nơi thi công, nơi ùn tắc giao thông, ở bến phà, tại cầu đường bộ đi"
       ],
       "correctIndex": 2,
@@ -590,8 +581,8 @@
       },
       "question": "Trong các khái niệm dưới đây khái niệm “dừng xe” được hiểu như thế nào là đúng?",
       "options": [
-        "Là trạng thái đứng yên của phương tiện giao thông không giới hạn thời gian để cho người lên, xuống",
-        "Là trạng thái đứng yên tạm thời của phương tiện giao thông trong một khoảng thời gian cản thiết đủ để",
+        "Là trạng thái đứng yên của phương tiện giao thông không giới hạn thời gian để cho người lên, xuống phương tiện, xếp dỡ hàng hóa hoặc thực hiện công việc khác.",
+        "Là trạng thái đứng yên tạm thời của phương tiện giao thông trong một khoảng thời gian cản thiết đủ để cho người lên, xuống phương tiện, xếp dỡ hàng hóa hoặc thực hiện công việc khác.",
         "Là trạng thái đứng yên của phương tiện giao thông không giới hạn thời gian giữa 02 lần vận chuyển"
       ],
       "correctIndex": 1,
@@ -675,9 +666,9 @@
       },
       "question": "Khái niệm “đường cao tốc” được hiểu như thế nào là đúng?",
       "options": [
-        "Đường dành riêng cho xe ôtô và một số loại xe chuyên dùng được phép đi vào theo quy định của Luật",
-        "Có dải phân cách phân chia đường cho xe chạy hai chiều riêng biệt mà dải phân cách này xe không đi",
-        "Được bố trí đẩy đủ trang thiết bị phục vụ, bảo đảm giao thông liên tục, an toàn, rút ngắn thời gian hành",
+        "Đường dành riêng cho xe ôtô và một số loại xe chuyên dùng được phép đi vào theo quy định của Luật Giao thông đường bộ.",
+        "Có dải phân cách phân chia đường cho xe chạy hai chiều riêng biệt mà dải phân cách này xe không đi được lên trên; không giao nhau cùng mức với một hoặc một số đường khác.",
+        "Được bố trí đẩy đủ trang thiết bị phục vụ, bảo đảm giao thông liên tục, an toàn, rút ngắn thời gian hành trình và chỉ cho xe ra, vào ở những điểm nhất định.",
         "Tắt cả các ý trên."
       ],
       "correctIndex": 3,
@@ -880,7 +871,7 @@
       "options": [
         "Không được phép.",
         "Chỉ được lái ở tốc độ chậm và quãng đường ngắn.",
-        "Chỉ được lái nếu trong cơ thể có nồng độ cồn thắp."
+        "Chỉ được lái nếu trong cơ thể có nồng độ cồn thấp."
       ],
       "correctIndex": 0,
       "explanation": "Uống rượu bia không được lái xe.",
@@ -920,7 +911,7 @@
       "options": [
         "Bị nghiêm cấm.",
         "Không bị nghiêm cấm.",
-        "Không bị nghiêm cấm, nếu nồng độ cồn trong máu ở mức nhẹ, có thể điều khiển phương tiện tham gia"
+        "Không bị nghiêm cấm, nếu nồng độ cồn trong máu ở mức nhẹ, có thể điều khiển phương tiện tham gia giao thông."
       ],
       "correctIndex": 0,
       "explanation": "Trong máu hoặc hơi thở có nồng độ cồn bị nghiêm cắm.",
@@ -1124,7 +1115,7 @@
         "cropSha256": "33e200b9d0f660a0c4a6f0ed1db619d53f54a50ee7a074356fd31cb96f58cf6a",
         "pdfPresent": false
       },
-      "question": "Khi lái xe trên đường, người lái xe cẳn quan sát và bảo đảm tốc độ phương tiện như thế nào?",
+      "question": "Khi lái xe trên đường, người lái xe cần quan sát và bảo đảm tốc độ phương tiện như thế nào?",
       "options": [
         "Chỉ lớn hơn tốc độ tối đa cho phép khi đường vắng.",
         "Chỉ lớn hơn tốc độ tối đa cho phép vào ban đêm.",
@@ -1170,14 +1161,14 @@
         "cropSha256": "09907e806d8600bf32f1855d65b51be56a3a7e7d197af0772df2cd27bf0ce60b",
         "pdfPresent": false
       },
-      "question": "Phương tiện giao thông đường bộ di chuyển với tốc độ thắp hơn phải đi như thế nào?",
+      "question": "Phương tiện giao thông đường bộ di chuyển với tốc độ thấp hơn phải đi như thế nào?",
       "options": [
         "bi về phía bên trái.",
         "Đi về phía bên phải.",
         "Đi ở giữa."
       ],
       "correctIndex": 1,
-      "explanation": "Di chuyển tốc độ thắp hơn đi về phía bên phải.",
+      "explanation": "Di chuyển tốc độ thấp hơn đi về phía bên phải.",
       "illustration": {
         "required": false,
         "path": null,
@@ -1675,7 +1666,7 @@
       "question": "Người lái xe không được quay đầu xe trong các trường hợp nào dưới đây?",
       "options": [
         "Ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, đường cao tốc, đường hẹp.",
-        "Ở phía trước hoặc phía sau của phần đường dành cho người đi bộ qua đường, trên đường quốc lộ, tại",
+        "Ở phía trước hoặc phía sau của phần đường dành cho người đi bộ qua đường, trên đường quốc lộ, tại nơi đường bộ giao nhau không cùng mức với đường sắt.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 0,
@@ -1969,7 +1960,7 @@
       },
       "question": "Khi điều khiển xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy, những hành vi nào không được phép?",
       "options": [
-        "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác, vật khác; sử dụng chân chống của xe quệt xuống",
+        "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác, vật khác; sử dụng chân chống của xe quệt xuống đường khi xe đang chạy.",
         "Buông một tay; sử dụng xe để chở người hoặc hàng hoá; để chân chạm xuống đắt khi khởi hành.",
         "Đội mũ bảo hiểm; chạy xe đúng tốc độ quy định và chắp hành đúng quy tắc giao thông đường bộ.",
         "Chở người ngồi sau dưới 16 tuổi."
@@ -2014,7 +2005,7 @@
         "cropSha256": "93ef1eb66c126da446729039b68fa695a619d5f4d130f09c1d19f053cfc0e70b",
         "pdfPresent": false
       },
-      "question": "Người ngồi trên xe mô tô hai bánh, ba bánh, xe gắn máy khi tham gia giao thông có được mang, vác vật còng kềnh hay không?",
+      "question": "Người ngồi trên xe mô tô hai bánh, ba bánh, xe gắn máy khi tham gia giao thông có được mang, vác vật cồng kềnh hay không?",
       "options": [
         "Được mang, vác tùy trường hợp cụ thể.",
         "Không được mang, vác.",
@@ -2218,11 +2209,11 @@
         "cropSha256": "20477cb1947042f047fe8b4d242f2cb775ddb1d23698f34e1aa1eefb49a32210",
         "pdfPresent": false
       },
-      "question": "Hành vi vận chuyển đồ vật công kènh bằng xe mô tô, xe gắn máy khi tham gia giao thông có được phép hay không?",
+      "question": "Hành vi vận chuyển đồ vật cồng kềnh bằng xe mô tô, xe gắn máy khi tham gia giao thông có được phép hay không?",
       "options": [
         "Không được vận chuyển.",
         "Chỉ được vận chuyển khi đã chẳng buộc cần thận.",
-        "Chỉ được vận chuyển vật công kênh trên xe máy nều khoảng cách về nhà ngắn hơn 2 km."
+        "Chỉ được vận chuyển vật cồng kềnh trên xe máy nếu khoảng cách về nhà ngắn hơn 2 km."
       ],
       "correctIndex": 0,
       "explanation": "Xe mô tô không được mang vác vật công kằnh.",
@@ -2833,8 +2824,8 @@
       },
       "question": "Người có giấy phép lái xe hạng D được điều khiển loại xe nào dưới đây?",
       "options": [
-        "Xe ö tô chở người đến 30 chỗ ngôi, kể cả chỗ ngồi cho người lái xe; xe ô tô tải, máy kéo có trọng tải",
-        "Xe ô tô chở người trên 30 chỗ ngôi; xe ô tô tải, máy kéo có trọng tải trên 3.500 kg.",
+        "Xe ö tô chở người đến 30 chỗ ngồi, kể cả chỗ ngồi cho người lái xe; xe ô tô tải, máy kéo có trọng tải trân 3.500 ka.",
+        "Xe ô tô chở người trên 30 chỗ ngồi; xe ô tô tải, máy kéo có trọng tải trên 3.500 kg.",
         "Xe kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc và được điều khiển các loại xe theo quy định cho giấy"
       ],
       "correctIndex": 0,
@@ -2873,9 +2864,9 @@
       },
       "question": "Người có giấy phép lái xe hạng E được điều khiển loại xe nào dưới đây?",
       "options": [
-        "Xe kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc và được điều khiển các loại xe theo quy định cho giấy",
+        "Xe kéo rơ moóc, ô tô đầu kéo kéo sơ mỉ rơ moóc và được điều khiển các loại xe theo quy định cho giấy phép lái xe hạng B1, 82, C, D, FB2, FD.",
         "Xe ô tô chở người trên 30 chỗ ngồi; xe ô tô tải, máy kéo có trọng tải trên 3.500 kg.",
-        "Xe kéo rơ moóc và được điều khiển các loại xe; ô tô chở khách nối toa và các loại xe quy định cho giấy"
+        "Xe kéo rơ moóc và được điều khiển các loại xe; ô tô chở khách nối toa và các loại xe quy định cho giấy phép lái xe hạng B1, 82, C, D, FB2, FD."
       ],
       "correctIndex": 1,
       "explanation": "E chở trên 30 người.",
@@ -2954,7 +2945,7 @@
       },
       "question": "Người có giấy phép lái xe hạng FE được điều khiển loại xe nào dưới đây?",
       "options": [
-        "Các loại xe được quy định tại giấy phép lái xe hạng E có kéo rơ moóc và được điều khiển các loại xe: ô",
+        "Các loại xe được quy định tại giấy phép lái xe hạng E có kéo rơ moóc và được điều khiển các loại xe: ô B1,B2.C.D,FB2,FD.",
         "Các loại xe được quy định tại giấy phép lái xe hạng E có kéo rơ moóc, ô tô đầu kéo kéo sơ mi rơ moóc",
         "Tắt cả các loại xe nêu trên."
       ],
@@ -3199,7 +3190,7 @@
       },
       "question": "Khi dạy thực hành lái xe, giáo viên phải mang theo các loại giấy tờ gì dưới đây?",
       "options": [
-        "Phải mang theo phủ hiệu “Giáo viên dạy lái xe\", giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ",
+        "Phải mang theo phủ hiệu “Giáo viên dạy lái xe\", giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường còn hiệu lực, giầy phép xe tập lái do cơ quan có thẳm quyền cắp còn hiệu lực.",
         "Phải mang theo phù hiệu “học viên tập lái xe\" và kế hoạch học tập của khóa học.",
         "Phải mang theo giấy chứng nhận Giáo viên dạy thực hành lái xe, biên lai thu phí bảo trì đường bộ."
       ],
@@ -3240,7 +3231,7 @@
       "question": "Xe ô tô tập lái phải đảm bảo các điều kiện gì dưới đây?",
       "options": [
         "Gắn 02 biển “TẬP LÁI\" trước và sau xe, có hệ thống phanh phụ được lắp đặt bảo đảm hiệu quả phanh.",
-        "Xe tập lái loại tải thùng có mui che mưa, che nắng, ghế ngôi cho học viên, có giấy chứng nhận kiểm",
+        "Xe tập lái loại tải thùng có mui che mưa, che nắng, ghế ngồi cho học viên, có giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường phương tiện giao thông cơ giới đường bộ còn hiệu lực.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 2,
@@ -3333,7 +3324,7 @@
       "options": [
         "Giấy chứng nhận tốt nghiệp khóa đào tạo của hạng xe đang điều khiển, đăng ký xe, giấy phép lưu",
         "Giấy phép lái xe phù hợp với loại xe đó; lệnh vận chuyển, đăng ký xe, giấy chứng nhận kiểm tra chất",
-        "Giấy phép lái xe phủ hợp với loại xe đỏ, đăng kỷ xe, giấy chứng nhận kiểm định kỹ thuật và bảo vệ môi"
+        "Giấy phép lái xe phù hợp với loại xe đỏ, đăng kỷ xe, giấy chứng nhận kiểm định kỹ thuật và bảo vệ môi loại xe đó cần phải có)."
       ],
       "correctIndex": 2,
       "explanation": null,
@@ -3426,8 +3417,8 @@
       "options": [
         "Người tham gia giao thông ở các hướng phải dừng lại.",
         "Người tham gia giao thông ở các hướng được đi theo chiều gậy chỉ của cảnh sát giao thông.",
-        "Người tham gia giao thông ở phía trước và phía sau người điều khiển được đi tắt cả các hướng; giao",
-        "Người tham gia giao thông ở phía trước và phía sau người điều khiển phải dừng lại; giao thông ở phía"
+        "Người tham gia giao thông ở phía trước và phía sau người điều khiển được đi tắt cả các hướng; giao thông ở phía bên phải và phía bên trái người điều khiển phải dừng lại.",
+        "Người tham gia giao thông ở phía trước và phía sau người điều khiển phải dừng lại; giao thông ở phía thông ở phía bên phải và phía bên trái người điều khiển phải dừng lại."
       ],
       "correctIndex": 3,
       "explanation": "Người điều khiển giao thông tay giang ngang thì trước mặt và sau lưng dừng lại.",
@@ -3465,7 +3456,7 @@
       },
       "question": "Khi gặp hiệu lệnh như dưới đây của cảnh sát giao thông thì người tham gia giao thông phải đi như thế nào là đúng quy tắc giao thông?",
       "options": [
-        "Người tham gia giao thông ở hướng đối diện cảnh sát giao thông được đi, các hướng khác cẳn phải",
+        "Người tham gia giao thông ở hướng đối diện cảnh sát giao thông được đi, các hướng khác cần phải",
         "Người tham gia giao thông được rẽ phải theo chiêu mũi tên màu xanh ở bục cảnh sát giao thông.",
         "Người tham gia giao thông ở các hướng đều phải dừng lại trừ các xe đã ở trong khu vực giao nhau.",
         "Người ở hướng đối diện cảnh sát giao thông phải dừng lại, các hướng khác được đi trong đó có bạn."
@@ -3586,8 +3577,8 @@
       },
       "question": "Trên đường có nhiều làn đường cho xe đi cùng chiều được phân biệt bằng vạch kẻ phân làn đường, người điều khiển phương tiện phải cho xe đi như thế nào?",
       "options": [
-        "Cho xe đi trên bắt kỳ làn đường nào hoặc giữa 02 làn đường nếu không có xe phía trước; khi cằn thiết",
-        "Phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; khi chuyển",
+        "Cho xe đi trên bắt kỳ làn đường nào hoặc giữa 02 làn đường nếu không có xe phía trước; khi cần thiết phải chuyển làn đường, người lái xe phải quan sát xe phía trước để bảo đảm an toàn.",
+        "Phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; khi chuyển làn phải có tín hiệu báo trước và phải bảo đảm an toàn.",
         "Phải cho xe đi trong một làn đường, khi cần thiết phải chuyển làn đường, người lái xe phải quan sát xe"
       ],
       "correctIndex": 1,
@@ -3632,9 +3623,9 @@
       },
       "question": "Trên đường một chiều có vạch kẻ phân làn đường, xe thô sơ và xe cơ giới phải đi như thế nào là đúng quy tắc giao thông?",
       "options": [
-        "Xe thô sơ phải đi trên làn đường bên trái ngoài cùng, xe cơ giới, xe máy chuyên dùng đi trên làn đường",
-        "Xe thô sơ phải đi trên làn đường bên phải trong cùng; xe cơ giới, xe máy chuyên dùng đi trên làn",
-        "Xe thô sơ đi trên làn đường phù hợp không gây cản trở giao thông, xe cơ giới, xe máy chuyên dùng đi"
+        "Xe thô sơ phải đi trên làn đường bên trái ngoài cùng, xe cơ giới, xe máy chuyên dùng đi trên làn đường bên phải.",
+        "Xe thô sơ phải đi trên làn đường bên phải trong cùng; xe cơ giới, xe máy chuyên dùng đi trên làn bên phải.",
+        "Xe thô sơ đi trên làn đường phù hợp không gây cản trở giao thông, xe cơ giới, xe máy chuyên dùng đi bên phải."
       ],
       "correctIndex": 1,
       "explanation": "Xe thô sơ phải đi làn đường bên phải trong cùng.",
@@ -3714,8 +3705,8 @@
       "question": "Khi điều khiển xe chạy trên đường biết có xe sau xin vượt nếu đủ điều kiện an toàn người lái xe phải làm gì?",
       "options": [
         "Tăng tốc độ và ra hiệu cho xe sau vượt, không được gây trở ngại cho xe sau vượt.",
-        "Người điều khiển phương tiện phía trước phải giảm tốc độ, đi sát về bên phải của phần đường xe chạy",
-        "Cho xe tránh về bên trái mình và ra hiệu cho xe sau vượt; nếu có chướng ngại vật phía trước hoặc"
+        "Người điều khiển phương tiện phía trước phải giảm tốc độ, đi sát về bên phải của phần đường xe chạy cho đến khi xe sau đã vượt qua, không được gây trở ngại cho xe sau vượt.",
+        "Cho xe tránh về bên trái mình và ra hiệu cho xe sau vượt; nếu có chướng ngại vật phía trước hoặc thiếu điều kiện an toàn chưa cho vượt được phải ra hiệu cho xe sau biết; cắm gây trở ngại cho xe xin."
       ],
       "correctIndex": 1,
       "explanation": null,
@@ -3960,10 +3951,10 @@
       },
       "question": "Khi tránh xe đi ngược chiều, các xe phải nhường đường như thế nào là đúng quy tắc giao. thông?",
       "options": [
-        "Nơi đường hẹp chỉ đủ cho một xe chạy và có chỗ tránh xe thì xe nào ở gần chỗ tránh hơn phải vào vị",
-        "Xe xuống dốc phải nhường đường cho xe đang lên dốc; xe nào có chướng ngại vật phía trước phải",
-        "Xe lên đốc phải nhường đường cho xe xuống dc; xe nào không có chướng ngại vật phía trước phải",
-        "Cả ý 1 và ý 2. ải thích đáp án: Tránh xe ngược chiều thì nhường đường qua đường hẹp và"
+        "Nơi đường hẹp chỉ đủ cho một xe chạy và có chỗ tránh xe thì xe nào ở gần chỗ tránh hơn phải vào vị trí tránh, nhường đường cho xe kia đi.",
+        "Xe xuống dốc phải nhường đường cho xe đang lên dốc; xe nào có chướng ngại vật phía trước phải nhường đường cho xe không có chướng ngại vật đi trước.",
+        "Xe lên đốc phải nhường đường cho xe xuống dc; xe nào không có chướng ngại vật phía trước phải nhường đường cho xe không có chướng ngại vật đi trước.",
+        "Cả ý 1 và ý 2. ải thích đáp án: Tránh xe ngược chiều thì nhường đường qua đường hẹp và nhường xe lên dồc."
       ],
       "correctIndex": 3,
       "explanation": null,
@@ -4214,7 +4205,7 @@
       "question": "Người lái xe phải làm gì khi điều khiển xe vào đường cao tốc?",
       "options": [
         "Phải có tin hiệu xin vào và phải nhường đường cho xe đang chạy trên đường; khi thấy an toàn mới cho.",
-        "Phải có tín hiệu xin vào và phải nhanh chóng vượt xe đang chạy trên đường để nhập vào dòng xe ở làn"
+        "Phải có tín hiệu xin vào và phải nhanh chóng vượt xe đang chạy trên đường để nhập vào dòng xe ở làn đường đó trước khi vào làn đường của đường cao tốc."
       ],
       "correctIndex": 0,
       "explanation": "Vào cao tốc phải nhường đường cho xe đang chạy trên đường.",
@@ -4252,7 +4243,7 @@
       },
       "question": "Trên đường cao tốc, người lái xe phải dừng xe, đỗ xe như thế nào để đảm bảo an toàn giao thông?",
       "options": [
-        "Không được dừng xe, đỗ xe hoặc chỉ được dừng xe, đỗ xe ở nơi đường rộng, nếu dừng, đỗ xe ở nơi",
+        "Không được dừng xe, đỗ xe hoặc chỉ được dừng xe, đỗ xe ở nơi đường rộng, nếu dừng, đỗ xe ở nơi đường hẹp phải sử dụng còi báo hiệu để người lái xe khác biết.",
         "Chỉ được dừng xe, đỗ xe ở nơi quy định, trường hợp buộc phải dừng xe, đỗ xe không đúng nơi quy.",
         "Chỉ được dừng xe, đỗ xe ở nơi đường rộng; trường hợp dừng xe, đỗ xe tại nơi đường hẹp phải đặt các."
       ],
@@ -4336,10 +4327,10 @@
         "cropSha256": "a4272954729f7399446324911e2875f0afb9db5b1629204c12c6b51a7b914634",
         "pdfPresent": false
       },
-      "question": "Người điều khiên phương tiện tham gia giao thông trong hẳm đường bộ ngoài việc phải tuân thủ các quy tắc giao thông còn phải thực hiện những quy định nào dưới đây?",
+      "question": "Người điều khiên phương tiện tham gia giao thông trong hầm đường bộ ngoài việc phải tuân thủ các quy tắc giao thông còn phải thực hiện những quy định nào dưới đây?",
       "options": [
         "Xe cơ giới, xe máy chuyên dùng phải bật đèn; xe thô sơ phải bật đèn hoặc có vật phát sáng báo hiệu;",
-        "Xe cơ giới phải bật đèn ngay cả khi đường hằm sáng; phải cho xe chạy trên một làn đường và chỉ",
+        "Xe cơ giới phải bật đèn ngay cả khi đường hằm sáng; phải cho xe chạy trên một làn đường và chỉ chuyển làn ở nơi được phép; được quay đầu xe, lùi xe khi cản thiết.",
         "Xe máy chuyên dùng phải bật đèn ngay cả khi đường hằm sáng; phải cho xe chạy trên một làn đường."
       ],
       "correctIndex": 0,
@@ -4378,8 +4369,8 @@
       },
       "question": "Xe quá tải trọng, quá khổ giới hạn tham gia giao thông cản tuân thủ quy định nào ghi ở dưới đây?",
       "options": [
-        "Phải được cơ quan quản lý đường bộ có thẩm quyền cắp phép và phải thực hiện các biện pháp bắt",
-        "Chủ phương tiện và lái xe chỉ cằn thực hiện biện pháp để hạn chế việc gây hư hại đường bộ.",
+        "Phải được cơ quan quản lý đường bộ có thẩm quyền cắp phép và phải thực hiện các biện pháp bắt buộc để bảo vệ đường bộ, bảo đảm an toàn giao thông.",
+        "Chủ phương tiện và lái xe chỉ cần thực hiện biện pháp để hạn chế việc gây hư hại đường bộ.",
         "Được tham gia giao thông trên đường rộng.",
         "Chỉ được tham gia giao thông vào ban đêm."
       ],
@@ -4459,8 +4450,8 @@
       },
       "question": "Xe kéo rơ moóc khi tham gia giao thông phải tuân thủ điều kiện nào ghi ở dưới đây?",
       "options": [
-        "Phải có tổng trọng lượng lớn hơn tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có hiệu lực",
-        "Phải có tổng trọng lượng tương đương tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có",
+        "Phải có tổng trọng lượng lớn hơn tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có hiệu lực cho rơ moóc.",
+        "Phải có tổng trọng lượng tương đương tổng trọng lượng của rơ moóc hoặc phải có hệ thống hãm có cho rơ moóc.",
         "Phải được lắp phanh phụ theo quy định để đảm bảo an toàn."
       ],
       "correctIndex": 0,
@@ -4499,9 +4490,9 @@
       },
       "question": "Xe ô tô kéo xe khác thế nào là đúng quy tắc giao thông?",
       "options": [
-        "Được kéo theo một xe ô tô hoặc xe máy chuyên dùng khác khi xe này không tự chạy được và phải",
-        "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và phải đảm",
-        "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và hệ thống"
+        "Được kéo theo một xe ô tô hoặc xe máy chuyên dùng khác khi xe này không tự chạy được và phải đảm bảo an toàn; xe được kéo phải có người điều khiển và hệ thống lái của xe đó phải còn hiệu lực;.",
+        "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và phải đảm bảo an toàn; xe được kéo phải có người ngồi trên xe để kịp thời phát hiện các trường hợp mắt an toàn.",
+        "Được kéo theo một xe ô tô và xe máy chuyên dùng khác khi xe này không tự chạy được và hệ thống trường hợp hệ thống hãm của xe được kéo không còn hiệu lực thì xe kéo nhau phải nồi bằng thanh nồi."
       ],
       "correctIndex": 0,
       "explanation": "Kéo xe không hệ thống hãm phải dùng thanh nối cứng.",
@@ -4631,8 +4622,8 @@
       },
       "question": "Người điều khiển xe mô tô hai bánh, xe gắn máy không được thực hiện những hành vi nào dưới đây?",
       "options": [
-        "Đi vào phân đường dành cho người đi bộ và phương tiện khác; sử dụng ô, điện thoại di động, thiết bị",
-        "Chở 02 người; trong đó, có người bệnh đi cắp cứu hoặc trẻ em dưới 14 tuổi hoặc áp giải người có",
+        "Đi vào phân đường dành cho người đi bộ và phương tiện khác; sử dụng ô, điện thoại di động, thiết bị lâm thanh (trữ thiết bị trợ thính), đi xe dân hàng ngang.",
+        "Chở 02 người; trong đó, có người bệnh đi cắp cứu hoặc trẻ em dưới 14 tuổi hoặc áp giải người có hành vi vi phạm pháp luật.",
         "Điều khiển phương tiện tham gia giao thông trên đường tỉnh lộ hoặc quốc lộ."
       ],
       "correctIndex": 0,
@@ -4715,10 +4706,10 @@
         "cropSha256": "335d72553c29e5104db1a64d74390a7bce8cf75fa636a46a95c0260667a76298",
         "pdfPresent": false
       },
-      "question": "Người lái xe phải giảm tốc độ thắp hơn tốc độ tối đa cho phép (có thể dừng lại một cách an toàn) trong trường hợp nào dưới đây?",
+      "question": "Người lái xe phải giảm tốc độ thấp hơn tốc độ tối đa cho phép (có thể dừng lại một cách an toàn) trong trường hợp nào dưới đây?",
       "options": [
-        "Khi có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường; khi chuyển hướng xe chạy",
-        "Khi qua cầu, cống hẹp; khi lên gần đỉnh dóc, khi xuống dốc, khi qua trường học, khu đông dân cư, khu",
+        "Khi có báo hiệu cảnh báo nguy hiểm hoặc có chướng ngại vật trên đường; khi chuyển hướng xe chạy hoặc tằm nhìn bị hạn chề; khi qua nơi đường giao nhau, nơi đường bộ giao nhau với đường sắt; đường.",
+        "Khi qua cầu, cống hẹp; khi lên gần đỉnh dóc, khi xuống dốc, khi qua trường học, khu đông dân cư, khu vực đang thi công trên đường bội hiện trường xảy ra tai nạn giao thông.",
         "Khi điều khiển xe vượt xe khác trên đường quốc lộ, đường cao tốc.",
         "Cả ý 1 và ý 2."
       ],
@@ -4810,7 +4801,7 @@
       },
       "question": "Tại ngã ba hoặc ngã tư không có đảo an toàn, người lái xe phải nhường đường như thế nào là đúng trong các trường hợp dưới đây?",
       "options": [
-        "Nhường đường cho người đi bộ đang đi trên phần đường dành cho người đi bộ sang đường; nhường",
+        "Nhường đường cho người đi bộ đang đi trên phần đường dành cho người đi bộ sang đường; nhường đường cho xe đi trên đường ưu tiên, đường chính từ bắt kỳ hướng nào tới; nhường đường cho xe ưu.",
         "Nhường đường cho người đi bộ đang đứng chờ đi qua phẳn đường dành cho người đi bộ sang đường;",
         "Không phải nhường đường."
       ],
@@ -4893,7 +4884,7 @@
         "Xe bị vượt bắt ngờ tăng tốc độ và cố tinh không nhường đường.",
         "Xe bị vượt giảm tốc độ và nhường đường.",
         "Phát hiện có xe đi ngược chiêu.",
-        "Cả ý 1 và ý 3. thích đáp án: Không được vượt khi xe bị vượt bắt ngờ tăng tốc hoặc phát"
+        "Cả ý 1 và ý 3. thích đáp án: Không được vượt khi xe bị vượt bắt ngờ tăng tốc hoặc phát hiện có xe đi ngược chiều."
       ],
       "correctIndex": 3,
       "explanation": null,
@@ -5023,9 +5014,9 @@
       },
       "question": "Người lái xe mô tô xử lý như thế nào khi cho xe mô tô phía sau vượt?",
       "options": [
-        "Nếu đủ điều kiện an toàn, người lái xe phải giảm tốc độ, đi sát về bên phải của phần đường xe chạy",
+        "Nếu đủ điều kiện an toàn, người lái xe phải giảm tốc độ, đi sát về bên phải của phần đường xe chạy cho đến khi xe sau đã vượt qua, không được gây trở ngại đồi với xe xin vượt.",
         "Lái xe vào lề đường bên trái và giảm tốc độ để xe phía sau vượt qua, không được gây trở ngại đối với",
-        "Nếu đủ điều kiện an toàn, người lái xe phải tăng tốc độ, đi sát về bên phải của phần đường xe chạy"
+        "Nếu đủ điều kiện an toàn, người lái xe phải tăng tốc độ, đi sát về bên phải của phần đường xe chạy cho đến khi xe sau đã vượt qua, không được gây trở ngại đồi với xe xin vượt."
       ],
       "correctIndex": 0,
       "explanation": "Xử lý cho xe sau vượt thì giảm tốc độ và đi về bên phải.",
@@ -5063,7 +5054,7 @@
       },
       "question": "Khi xe ô tô bị hỏng tại vị trí giao nhau giữa đường bộ và đường sắt, người lái xe xử lý như thế nào?",
       "options": [
-        "Nhanh chóng đặt báo hiệu trên đường sắt cách tối thiểu 500 mét vẻ hai phía để báo cho người điều",
+        "Nhanh chóng đặt báo hiệu trên đường sắt cách tối thiểu 500 mét vẻ hai phía để báo cho người điều khiển phương tiện đường sắt và tìm cách báo cho người quản lý đường sắt, nhà ga nơi gần nhất, đồng.",
         "Nhanh chóng đặt biển cảnh báo nguy hiểm tại vị trí xe ô tô bị hỏng để đoàn tàu dừng lại.",
         "Liên hệ ngay với đơn vị cứu hộ để đưa ô tô hỏng ra khỏi phạm vi an toàn đường sắt."
       ],
@@ -5149,9 +5140,9 @@
       },
       "question": "Đường bộ trong khu vực đông dân cư gồm những đoạn đường nào dưới đây?",
       "options": [
-        "Là đoạn đường nằm trong khu công nghiệp có đông người và phương tiện tham gia giao thông và",
+        "Là đoạn đường nằm trong khu công nghiệp có đông người và phương tiện tham gia giao thông và được xác định cụ thể bằng biển chỉ dẫn địa giới.",
         "Là đoạn đường bộ nằm trong khu vực nội thành phố, nội thị xã, nội thị trắn và những đoạn đường có.",
-        "Là đoạn đường nằm ngoài khu vực nội thành phố, nội thị xã có đông người và phương tiện tham gia"
+        "Là đoạn đường nằm ngoài khu vực nội thành phố, nội thị xã có đông người và phương tiện tham gia được xác định cụ thể bằng biển chỉ dẫn địa giới."
       ],
       "correctIndex": 1,
       "explanation": "Đường bộ trong khu vực đông dân cư được xác định bằng biển báo.",
@@ -5899,7 +5890,7 @@
         "cropSha256": "f506dedd7f66732f59efaa7f585756c6fe81bf1ee611fef43bf8e2eda030232e",
         "pdfPresent": false
       },
-      "question": "Người lái xe phải giảm tốc độ thấp hơn tốc độ đến mức cẳn thiết, chú ý quan sát và chuẩn bị sẵn sàng những tình huống có thế xảy ra để phòng ngửa tai nạn trong các trường hợp nào dưới đây?",
+      "question": "Người lái xe phải giảm tốc độ thấp hơn tốc độ đến mức cần thiết, chú ý quan sát và chuẩn bị sẵn sàng những tình huống có thế xảy ra để phòng ngửa tai nạn trong các trường hợp nào dưới đây?",
       "options": [
         "Gặp biển báo nguy hiểm trên đường.",
         "Gặp biển chỉ dẫn trên đường.",
@@ -6329,7 +6320,7 @@
         "cropSha256": "bb3b9588b009ac4dcebd5d044a35134140d972d5f50474e566ba0d69ee939794",
         "pdfPresent": false
       },
-      "question": "Khi điều khiển xe trên đường vòng, khuất tầm nhìn người lái xe cẳn phải làm gì để đảm bảo an toàn?",
+      "question": "Khi điều khiển xe trên đường vòng, khuất tầm nhìn người lái xe cần phải làm gì để đảm bảo an toàn?",
       "options": [
         "Đi đúng làn đường, đúng tốc độ quy định, không được vượt xe khác.",
         "Bi sang làn đường của xe ngược chiều để mở rộng tầm nhìn và vượt xe khác.",
@@ -6458,8 +6449,8 @@
       },
       "question": "Người điều khiển phương tiện tham gia giao thông đường bộ phải giảm tốc độ để có thẻ dừng lại một cách an toàn trong các trường hợp nào dưới đây?",
       "options": [
-        "Khi có người đi bộ, xe lăn của người khuyết tật qua đường; đến gần bến xe buýt, điểm dừng đỗ xe có",
-        "Khi điều khiển phương tiện đi qua khu vực trạm kiểm soát tải trọng xe, trạm cảnh sát giao thông, trạm",
+        "Khi có người đi bộ, xe lăn của người khuyết tật qua đường; đến gần bến xe buýt, điểm dừng đỗ xe có khách đang lên, xuống xe.",
+        "Khi điều khiển phương tiện đi qua khu vực trạm kiểm soát tải trọng xe, trạm cảnh sát giao thông, trạm giao dịch thanh toán đối với các phương tiện sử dụng đường bộ.",
         "Cả ý 1 và ý2"
       ],
       "correctIndex": 2,
@@ -6538,9 +6529,9 @@
       },
       "question": "Khi tham gia giao thông trên đường cao tốc, người lái xe, người điều khiển xe máy chuyên dùng phải thực hiện các quy định như thế nào là đúng quy tắc giao thông?",
       "options": [
-        "Tuân thủ tốc độ tối đa, tốc độ tối thiểu ghi trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn",
-        "Tuân thủ tốc độ tối đa, tốc đô tối thiểu ghỉ trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn",
-        "Tuân thủ tốc độ tối đa, tốc độ tối thiểu ghỉ trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn"
+        "Tuân thủ tốc độ tối đa, tốc độ tối thiểu ghi trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn xe.",
+        "Tuân thủ tốc độ tối đa, tốc đô tối thiểu ghỉ trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn xe.",
+        "Tuân thủ tốc độ tối đa, tốc độ tối thiểu ghỉ trên biển báo hiệu đường bộ, sơn kẻ mặt đường trên các làn xe."
       ],
       "correctIndex": 0,
       "explanation": "Trên cao tốc tuân thủ tốc độ tối thiểu, tối đa và sơn kẻ mặt đường.",
@@ -6868,7 +6859,7 @@
       },
       "question": "Trên đường bộ, người lái xe ô tô có được phép dừng xe, đỗ xe song song với một xe khác. đang dừng, đỗ hay không?",
       "options": [
-        "Được phép",
+        "Được phép đang dừng, đỗ hay không?",
         "Không được phép",
         "Chỉ được phép dừng, đỗ khi đường vắng"
       ],
@@ -6992,10 +6983,10 @@
         "cropSha256": "7969b827bc1ed332bf6c5538d5df5b003d093561c97fe51c78e3c4b0e23562ee",
         "pdfPresent": false
       },
-      "question": "Người lái xe khách, xe buýt cẳn thực hiện những nhiệm vụ gì dưới đây?",
+      "question": "Người lái xe khách, xe buýt cần thực hiện những nhiệm vụ gì dưới đây?",
       "options": [
-        "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện nghiêm biểu đồ xe chạy được phân công; thực hiện",
-        "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện linh hoạt biểu đồ xe chạy được phân công để tiết"
+        "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện nghiêm biểu đồ xe chạy được phân công; thực hiện đúng hành trình, lịch trình, đón trả khách đúng nơi quy định; giúp đỡ hành khách khi đi xe, đặc biệt là.",
+        "Luôn có ý thức về tính tổ chức, kỷ luật, thực hiện linh hoạt biểu đồ xe chạy được phân công để tiết kiệm chỉ phí; thực hiện đúng hành trình, lịch trình khi có khách đi xe, đón trả khách ở những nơi thuận tiện."
       ],
       "correctIndex": 0,
       "explanation": "Lái xe khách, xe buýt thực hiện nghiêm biểu đỗ chạy xe được phân công.",
@@ -7195,7 +7186,7 @@
       },
       "question": "Người lái xe khách phải chấp hành những quy định nào dưới đây?",
       "options": [
-        "Đón, trả khách đúng nơi quy định, không chở hành khách trên mui, trong khoang hành lý hoặc để hành",
+        "Đón, trả khách đúng nơi quy định, không chở hành khách trên mui, trong khoang hành lý hoặc để hành khách đu bám bên ngoài xe.",
         "Không chở hàng nguy hiểm, hàng có mùi hôi thối hoặc động vật, hàng hóa khác có ảnh hưởng đến sức",
         "Chở hành khách trên mui; đề hàng hỏa trong khoang chở khách, chở quá số người theo quy định.",
         "Cả ý 1 và ý 2."
@@ -7250,10 +7241,8 @@
       },
       "explanationSource": null,
       "production": {
-        "matchesLocal": false,
-        "differingFields": [
-          "explanation"
-        ],
+        "matchesLocal": true,
+        "differingFields": [],
         "correctIndex": 3
       },
       "priorAnswerAudit": {
@@ -7262,13 +7251,7 @@
         "sourceEvidencePath": "assets/source-questions/q173.webp"
       },
       "currentCropAnswerReview": null,
-      "issues": [
-        {
-          "type": "PRODUCTION_DRIFT",
-          "severity": "REVIEW",
-          "detail": "Production differs in fields: explanation"
-        }
-      ]
+      "issues": []
     },
     {
       "id": 174,
@@ -7364,7 +7347,7 @@
       },
       "question": "Hành khách có các nghĩa vụ gì khi đi trên xe ô tô vận tải hành khách?",
       "options": [
-        "Mua vé và trả cước, phi vận tải hành lý mang theo quá mức quy định; có mặt tại nơi xuất phát đúng",
+        "Mua vé và trả cước, phi vận tải hành lý mang theo quá mức quy định; có mặt tại nơi xuất phát đúng thời gian thỏa thuận; chấp hành quy định về vận chuyền; thực hiện đúng hướng dẫn của lái xe, nhân viên.",
         "Được mang theo hành lý, hàng hóa mà pháp luật cấm lưu thông khi đã trả cước, phí vận tải.",
         "Cả ý 1 và ý 2."
       ],
@@ -7444,8 +7427,8 @@
       },
       "question": "Người kinh doanh vận tải hàng hóa có các nghĩa vụ gì dưới đây?",
       "options": [
-        "Cung cắp phương tiện và thực hiện thời gian, địa điểm giao hàng hóa cho người nhận hàng theo điều",
-        "Bồi thường thiệt hại cho người thuê vận tải do mắt mát, hư hỏng hàng hóa xảy ra trong quá trình vận",
+        "Cung cắp phương tiện và thực hiện thời gian, địa điểm giao hàng hóa cho người nhận hàng theo điều kiện của người kinh doanh vận tải; chịu trách nhiệm về hậu quả mà người làm công, người đại diện gây.",
+        "Bồi thường thiệt hại cho người thuê vận tải do mắt mát, hư hỏng hàng hóa xảy ra trong quá trình vận tải từ lúc nhận hàng đến lúc giao hàng; bồi thường thiệt hại do người làm công, người đại diện gây ra.",
         "Cả ý 1 và ý2."
       ],
       "correctIndex": 1,
@@ -7484,11 +7467,11 @@
       },
       "question": "Người thuê vận tải hàng hóa có các quyền hạn gì dưới đây?",
       "options": [
-        "Từ chối xếp hàng lên phương tiện mà phương tiện đó không đúng thỏa thuận trong hợp đồng; yêu cầu",
-        "Từ chối xếp hàng hóa lên phương tiện khi thấy phương tiện đó không phủ hợp với yêu cầu; yêu cầu"
+        "Từ chối xếp hàng lên phương tiện mà phương tiện đó không đúng thỏa thuận trong hợp đồng; yêu cầu người kinh doanh vận tải giao hàng đúng thời gian, địa điểm đã thỏa thuận trong hợp đồng: yêu cầu.",
+        "Từ chối xếp hàng hóa lên phương tiện khi thấy phương tiện đó không phù hợp với yêu cầu; yêu cầu người kinh doanh vận tải giao hàng trước thời hạn đã thỏa thuận trong hợp đồng; yêu cầu người kinh."
       ],
       "correctIndex": 0,
-      "explanation": "Người thuê vận tải có quyền từ chối nều phương tiện không đúng thoả thuận trong hợp đồng.",
+      "explanation": "Người thuê vận tải có quyền từ chối nếu phương tiện không đúng thoả thuận trong hợp đồng.",
       "illustration": {
         "required": false,
         "path": null,
@@ -7523,7 +7506,7 @@
       },
       "question": "Người thuê vận tải hàng hóa có các nghĩa vụ gì dưới đây?",
       "options": [
-        "Chuẩn bị đẩy đủ các giấy tờ hợp pháp về hàng hóa trước khi giao hàng hóa cho người kinh doanh vận",
+        "Chuẩn bị đẩy đủ các giấy tờ hợp pháp về hàng hóa trước khi giao hàng hóa cho người kinh doanh vận tải; đóng gói hàng hóa đúng quy cách, ghi ký hiệu, mã hiệu hàng hóa đây đủ, rõ ràng; giao hàng hóa cho.",
         "tải; đóng gói hàng hóa đúng quy cách, ghỉ ký hiệu, mã hiệu hàng hóa đây đủ, rõ ràng; giao hàng hóa cho.",
         "Chuẩn bị đầy đủ các giấy tờ hợp pháp về phương tiện vận chuyển hàng hoá và giao cho người lái xe;",
         "Hoidap.THUVIENPHAPLUAT.vn"
@@ -7564,8 +7547,8 @@
       },
       "question": "Người nhận hàng có các quyền gì dưới đây?",
       "options": [
-        "Nhận và kiểm tra hàng hóa nhận được theo giấy vận chuyển hoặc chứng từ tương đương khác; yêu",
-        "Yêu cầu hoặc thông báo cho người thuê vận tải để yêu cầu người lái xe bồi thường thiệt hại do mắt",
+        "Nhận và kiểm tra hàng hóa nhận được theo giấy vận chuyển hoặc chứng từ tương đương khác; yêu cầu người kinh doanh vận tải thanh toán chỉ phí phát sinh do giao hàng hóa chậm.",
+        "Yêu cầu hoặc thông báo cho người thuê vận tải để yêu cầu người lái xe bồi thường thiệt hại do mắt mát, hư hỏng hàng hóa; nhận hàng hóa không theo giầy vận chuyền hoặc chứng từ tương đương khác.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 0,
@@ -7684,8 +7667,8 @@
       },
       "question": "Việc vận chuyển động vật sống phải tuân theo những quy định nào dưới đây?",
       "options": [
-        "Tùy theo loại động vật sống, người kinh doanh vận tải yêu câu người thuê vận tải áp tải để chăm sóc",
-        "Người thuê vận tải chịu trách nhiệm về việc xếp dỡ động vật sống theo hướng dẫn của người kinh",
+        "Tùy theo loại động vật sống, người kinh doanh vận tải yêu câu người thuê vận tải áp tải để chăm sóc trong quá trình vận tải.",
+        "Người thuê vận tải chịu trách nhiệm về việc xếp dỡ động vật sống theo hướng dẫn của người kinh doanh vận tải; trưởng hợp người thuê vận tải không thực hiện được thì phải trả cước, phí xếp, dỡ cho.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 2,
@@ -7764,8 +7747,8 @@
       },
       "question": "Trong đô thị, người lái xe buýt, xe chở hàng phải thực hiện những quy định nào dưới đây?",
       "options": [
-        "Người lái xe buýt phải chạy đúng tuyến, đúng lịch trình và dừng đỗ đúng nơi quy định; người lái xe chở",
-        "Người lái xe buýt, xe chở hàng đón, trả khách, hàng hóa theo thỏa thuận giữa hành khách, chủ hàng"
+        "Người lái xe buýt phải chạy đúng tuyến, đúng lịch trình và dừng đỗ đúng nơi quy định; người lái xe chở hàng phải hoạt động đúng tuyến, phạm vi và thời gian quy định đồi với từng loại xe.",
+        "Người lái xe buýt, xe chở hàng đón, trả khách, hàng hóa theo thỏa thuận giữa hành khách, chủ hàng và người lái xe."
       ],
       "correctIndex": 0,
       "explanation": "Xe buýt phải chạy đúng tuyến.",
@@ -8091,8 +8074,8 @@
       },
       "question": "Người lái xe vận tải hàng hóa cản thực hiện những nhiệm vụ gì ghi ở dưới đây?",
       "options": [
-        "Thực hiện nghiêm chỉnh những nội dung hợp đồng giữa chủ phương tiện với chủ hàng trong việc vận",
-        "Thực hiện nghiêm chỉnh những nội dung hợp đồng giữa chủ hàng với khách hàng trong việc vận"
+        "Thực hiện nghiêm chỉnh những nội dung hợp đồng giữa chủ phương tiện với chủ hàng trong việc vận chuyển và bảo quản hàng hóa trong quá trình vận chuyển; không chở hàng cắm, không xếp hàng quá.",
+        "Thực hiện nghiêm chỉnh những nội dung hợp đồng giữa chủ hàng với khách hàng trong việc vận chuyển và bảo quản hàng hóa trong quá trình vận chuyển; không chở hàng cắm, không xếp hàng quá."
       ],
       "correctIndex": 0,
       "explanation": "Nhiệm vụ không chở hàng cắm.",
@@ -8176,9 +8159,9 @@
       },
       "question": "Người lái xe và nhân viên phục vụ trên xe ô tô vận tải hành khách phải có những trách ni gì theo quy định được ghi ở dưới đây?",
       "options": [
-        "Kiểm tra các điều kiện bảo đảm an toàn của xe sau khi khởi hành; có trách nhiệm lái xe thật nhanh khi",
+        "Kiểm tra các điều kiện bảo đảm an toàn của xe sau khi khởi hành; có trách nhiệm lái xe thật nhanh khi chậm giờ của khách.",
         "Kiểm tra các điều kiện bảo đảm an toàn của xe trước khi khởi hành; có thái độ văn minh, lịch sự.",
-        "Có biện pháp bảo vệ tính mạng, sức khỏe, tài sản của hành khách đi xe, giữ gìn trật tự, vệ sinh trong",
+        "Có biện pháp bảo vệ tính mạng, sức khỏe, tài sản của hành khách đi xe, giữ gìn trật tự, vệ sinh trong xe; đóng cửa lên xuống của xe trước và trong khi xe chạy.",
         "Cả ý 2 và ý 3."
       ],
       "correctIndex": 3,
@@ -8223,8 +8206,8 @@
       },
       "question": "Khái niệm về văn hóa giao thông được hiểu như thế nào là đúng?",
       "options": [
-        "Là sự hiểu biết và chấp hành nghiêm chỉnh pháp luật về giao thông; là ý thức trách nhiệm với cộng",
-        "Là ứng xử có văn hóa, có tình yêu thương con người trong các tình huống không may xảy ra khi tham",
+        "Là sự hiểu biết và chấp hành nghiêm chỉnh pháp luật về giao thông; là ý thức trách nhiệm với cộng đồng khi tham gia giao thông.",
+        "Là ứng xử có văn hóa, có tình yêu thương con người trong các tình huống không may xảy ra khi tham gia giao thông.",
         "Cảý 1 và ý 2."
       ],
       "correctIndex": 2,
@@ -8407,7 +8390,7 @@
       "question": "Người lái xe có văn hóa khi tham gia giao thông phải đáp ứng các điều kiện nào dưới đây?",
       "options": [
         "Có trách nhiệm với bản thân và với cộng đồng; tôn trọng, nhường nhịn người khác.",
-        "Tận tình giúp đỡ người tham gia giao thông gặp hoạn nạn; giúp đỡ người khuyết tật, trẻ em và người",
+        "Tận tình giúp đỡ người tham gia giao thông gặp hoạn nạn; giúp đỡ người khuyết tật, trẻ em và người cao tuổi.",
         "Cả ý 1 và ý2."
       ],
       "correctIndex": 2,
@@ -8452,7 +8435,7 @@
       },
       "question": "Trong các hành vi dưới đây, người lái xe mô tô có văn hóa giao thông phải ứng xử như thế nào?",
       "options": [
-        "Điều khiển xe đi trên phần đường, làn đường có ít phương tiện tham gia giao thông, chỉ đội mũ bảo",
+        "Điều khiển xe đi trên phần đường, làn đường có ít phương tiện tham gia giao thông, chỉ đội mũ bảo hiểm ở nơi có biển báo bắt buộc đội mũ bảo hiểm.",
         "Chắp hành quy định về tốc độ, đèn tín hiệu, biển báo hiệu, vạch kẻ đường khi lái xe; chấp hành hiệu",
         "Cảý 1 và ý2"
       ],
@@ -8498,7 +8481,7 @@
       },
       "question": "Trong các hành vi dưới đây, người lái xe mô tô có văn hóa giao thông phải ứng xử như thế nào?",
       "options": [
-        "Điều khiển xe đi bên phải theo chiều đi của mình; đi đúng phần đường, làn đường quy định; đội mũ bảo",
+        "Điều khiển xe đi bên phải theo chiều đi của mình; đi đúng phần đường, làn đường quy định; đội mũ bảo hiểm đạt chuẩn, cài quai đúng quy cách.",
         "Điều khiển xe đi trên phần đường, làn đường cỏ ít phương tiện tham gia giao thông",
         "Đội mũ bảo hiểm ở nơi có biển báo bắt buộc đội mũ bảo hiểm"
       ],
@@ -8544,9 +8527,9 @@
       },
       "question": "Trong các hành vi dưới đây, người lái xe ô tô có văn hóa giao thông phải ứng xử như thế nào?",
       "options": [
-        "Điều khiển xe đi bên phải theo chiều đi của mình; đi đúng phần đường, làn đường quy định; dừng, đỗ",
-        "Điều khiển xe đi trên phần đường, làn đường có ít phương tiện giao thông; dừng xe, đỗ xe ở nơi thuận",
-        "Dừng và đỗ xe ở nơi thuận tiện cho việc giao nhận hành khách và hàng hóa; sử dụng ít rượu, bia thì có"
+        "Điều khiển xe đi bên phải theo chiều đi của mình; đi đúng phần đường, làn đường quy định; dừng, đỗ xe đúng nơi quy định; đã uống rượu, bia thì không lái xe.",
+        "Điều khiển xe đi trên phần đường, làn đường có ít phương tiện giao thông; dừng xe, đỗ xe ở nơi thuận tiện hoặc theo yêu cầu của hành khách, của người thân.",
+        "Dừng và đỗ xe ở nơi thuận tiện cho việc giao nhận hành khách và hàng hóa; sử dụng ít rượu, bia thì có thể lái xe."
       ],
       "correctIndex": 0,
       "explanation": null,
@@ -8590,8 +8573,8 @@
       },
       "question": "Người có văn hóa giao thông khi điều khiển xe cơ giới tham gia giao thông đường bộ phải đảm bảo các điều kiện gì?",
       "options": [
-        "Có giấy phép lái xe phù hợp với loại xe được phép điều khiển; xe cơ giới đảm bảo các quy định về chất",
-        "Có giầy chứng nhận bảo hiểm trách nhiệm dân sự của chủ xe cơ giới còn hiệu lực; nộp phí sử dụng",
+        "Có giấy phép lái xe phù hợp với loại xe được phép điều khiển; xe cơ giới đảm bảo các quy định về chất lượng, an toàn kỹ thuật và bảo vệ môi trường.",
+        "Có giầy chứng nhận bảo hiểm trách nhiệm dân sự của chủ xe cơ giới còn hiệu lực; nộp phí sử dụng đường bộ theo quy định.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 2,
@@ -8636,8 +8619,8 @@
       },
       "question": "Khi xảy ra tai nạn giao thông, người lái xe và người có mặt tại hiện trường vụ tai nạn phải thực hiện các công việc gì dưới đây?",
       "options": [
-        "Đặt các biển cảnh báo hoặc vật báo hiệu ở phía trước và phía sau hiện trường xảy ra tai nạn để cảnh",
-        "Đặt các biển cảnh báo hoặc vật báo hiệu ở phía trên nóc xe xảy ra tai nạn để cảnh báo; kiểm tra khả",
+        "Đặt các biển cảnh báo hoặc vật báo hiệu ở phía trước và phía sau hiện trường xảy ra tai nạn để cảnh báo: kiểm tra khả năng xảy ra hỏa hoan do nhiên liêu bị rò rỉ; bảo về hiên trường vu tai nan và cắp cửu.",
+        "Đặt các biển cảnh báo hoặc vật báo hiệu ở phía trên nóc xe xảy ra tai nạn để cảnh báo; kiểm tra khả người bị thương.",
         "Cả ý 1 và ý2."
       ],
       "correctIndex": 0,
@@ -9050,7 +9033,7 @@
       },
       "question": "Khi vào số để khởi hành xe ô tô có số tự động, người lái xe phải thực hiện các thao tác nào để đâm bảo an toàn?",
       "options": [
-        "Đạp bản đạp phanh chân hết hành trình, vào số và nhả phanh tay nếu có, kiểm tra lại xem có bị nhằm.",
+        "Đạp bàn đạp phanh chân hết hành trình, vào số và nhả phanh tay nếu có, kiểm tra lại xem có bị nhằm.",
         "Đạp bàn đạp để tăng ga với mức độ phù hợp, vào số và kiểm tra lại xem có bị nhằm số không rồi mới"
       ],
       "correctIndex": 0,
@@ -9087,14 +9070,14 @@
         "cropSha256": "9980998bafd401208370c22251077fbfb1f7fb65c00a682c17000efe6c4ed999",
         "pdfPresent": false
       },
-      "question": "Khi nh hệ thống phanh dừng cơ khí điều khiển bằng tay (phanh tay), người lái xe cần phải thực hiện các thao tác nào?",
+      "question": "Khi nhả hệ thống phanh dừng cơ khí điều khiển bằng tay (phanh tay), người lái xe cần phải thực hiện các thao tác nào?",
       "options": [
-        "Dùng lực tay phải kéo cằn phanh tay về phía sau hết hành trình; nếu khóa hãm bị kẹt cứng phải đây",
-        "Dùng lực tay phải bóp khóa hãm đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt",
-        "Dùng lực tay phải đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt cứng phải đẩy"
+        "Dùng lực tay phải kéo cần phanh tay về phía sau hết hành trình; nếu khóa hãm bị kẹt cứng phải đẩy mạnh phanh tay về phía trước, sau đó bóp khóa hãm.",
+        "Dùng lực tay phải bóp khóa hãm đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt cứng phải kéo cần phanh tay về phía sau đồng thời bóp khóa hãm.",
+        "Dùng lực tay phải đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt cứng phải đẩy mạnh cần phanh tay về phía trước, sau đó bóp khóa hãm."
       ],
       "correctIndex": 1,
-      "explanation": "Thực hiện phanh tay cần phải bóp khoá hãm đẩy cằn phanh tay về phía trước.",
+      "explanation": "Thực hiện phanh tay cần phải bóp khóa hãm đẩy cần phanh tay về phía trước.",
       "illustration": {
         "required": false,
         "path": null,
@@ -9111,13 +9094,14 @@
         "verificationType": "source-marker-auto",
         "sourceEvidencePath": "assets/source-questions/q216.webp"
       },
-      "currentCropAnswerReview": {
-        "status": "MATCH",
-        "sourceCrop": "assets/source-questions/q216.webp",
-        "sourceCropSha256": "9980998bafd401208370c22251077fbfb1f7fb65c00a682c17000efe6c4ed999",
-        "reviewedAt": "2026-10-14T13:09:31.665Z"
-      },
-      "issues": []
+      "currentCropAnswerReview": null,
+      "issues": [
+        {
+          "type": "EVIDENCE_CONFLICT",
+          "severity": "REVIEW",
+          "detail": "Prior OCR/reference audit flags not cleared by a hash-matched source-crop review: OCR_MARK_SAYS_2_DATA_SAYS_3; EXT_SAYS_2_DATA_SAYS_3"
+        }
+      ]
     },
     {
       "id": 217,
@@ -9132,13 +9116,13 @@
         "cropSha256": "b2059df7868ec82952ca4bec7d477f756d749299100d3a88020a875e71baedfd",
         "pdfPresent": false
       },
-      "question": "Khi khởi hành ô tô sử dụng hộp số cơ khí trên đường bằng, người lái xe cẳn thực hiện các thao tác nào theo trình tự dưới đây?",
+      "question": "Khi khởi hành ô tô sử dụng hộp số cơ khí trên đường bằng, người lái xe cần thực hiện các thao tác nào theo trình tự dưới đây?",
       "options": [
-        "Kiểm tra an toàn xung quanh xe ô tô; nhả từ từ đến 1/2 hành trình bản đạp ly hợp (côn) và giữ trong",
-        "Kiểm tra an toàn xung quanh xe ô tô; đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay, báo"
+        "Kiểm tra an toàn xung quanh xe ô tô; nhả từ từ đến 1/2 hành trình bàn đạp ly hợp (côn) và giữ trong khoảng 3 giây; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát, sau đó vừa tăng ga vừa nhả hết ly hợp để cho xe ô tô chuyển động.",
+        "Kiểm tra an toàn xung quanh xe ô tô; đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát; nhả từ từ đến 1/2 hành trình bàn đạp ly hợp và giữ trong khoảng 3 giây, sau đó vừa tăng ga vừa nhả hết ly hợp (côn) để cho xe ô tô chuyển động."
       ],
-      "correctIndex": 0,
-      "explanation": "Khởi hành ô tô sử dụng hộp số đạp côn hết hành trình; vào số 1.",
+      "correctIndex": 1,
+      "explanation": "Khởi hành ô tô sử dụng hộp số cơ khí: Đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay... (Ý 2).",
       "illustration": {
         "required": false,
         "path": null,
@@ -9148,20 +9132,21 @@
       "production": {
         "matchesLocal": true,
         "differingFields": [],
-        "correctIndex": 0
+        "correctIndex": 1
       },
       "priorAnswerAudit": {
         "status": "verified-with-source-crop",
         "verificationType": "source-marker-auto",
         "sourceEvidencePath": "assets/source-questions/q217.webp"
       },
-      "currentCropAnswerReview": {
-        "status": "MATCH",
-        "sourceCrop": "assets/source-questions/q217.webp",
-        "sourceCropSha256": "b2059df7868ec82952ca4bec7d477f756d749299100d3a88020a875e71baedfd",
-        "reviewedAt": "2026-10-14T13:09:31.665Z"
-      },
-      "issues": []
+      "currentCropAnswerReview": null,
+      "issues": [
+        {
+          "type": "EVIDENCE_CONFLICT",
+          "severity": "REVIEW",
+          "detail": "Prior OCR/reference audit flags not cleared by a hash-matched source-crop review: EXT_SAYS_2_DATA_SAYS_1"
+        }
+      ]
     },
     {
       "id": 218,
@@ -9190,11 +9175,8 @@
       },
       "explanationSource": null,
       "production": {
-        "matchesLocal": false,
-        "differingFields": [
-          "options",
-          "explanation"
-        ],
+        "matchesLocal": true,
+        "differingFields": [],
         "correctIndex": 0
       },
       "priorAnswerAudit": {
@@ -9203,13 +9185,7 @@
         "sourceEvidencePath": "assets/source-questions/q218.webp"
       },
       "currentCropAnswerReview": null,
-      "issues": [
-        {
-          "type": "PRODUCTION_DRIFT",
-          "severity": "REVIEW",
-          "detail": "Production differs in fields: options, explanation"
-        }
-      ]
+      "issues": []
     },
     {
       "id": 219,
@@ -9240,11 +9216,8 @@
       },
       "explanationSource": null,
       "production": {
-        "matchesLocal": false,
-        "differingFields": [
-          "options",
-          "explanation"
-        ],
+        "matchesLocal": true,
+        "differingFields": [],
         "correctIndex": 3
       },
       "priorAnswerAudit": {
@@ -9253,13 +9226,7 @@
         "sourceEvidencePath": "assets/source-questions/q219.webp"
       },
       "currentCropAnswerReview": null,
-      "issues": [
-        {
-          "type": "PRODUCTION_DRIFT",
-          "severity": "REVIEW",
-          "detail": "Production differs in fields: options, explanation"
-        }
-      ]
+      "issues": []
     },
     {
       "id": 220,
@@ -9276,11 +9243,11 @@
       },
       "question": "Khi điều khiển ô tô lên dốc cao, người lái xe cần thực hiện các thao tác nào?",
       "options": [
-        "Tăng lên số cao từ chân dốc, điều chỉnh ga cho xe nhanh lên dốc; đến gần đỉnh dốc phải tăng ga để xe",
-        "Về số thắp từ chân dốc, điều chỉnh ga cho xe từ từ lên dốc; đến gần đỉnh dốc phải đi chậm, đi sát về"
+        "Tăng lên số cao từ chân dốc, điều chỉnh ga cho xe nhanh lên dốc; đến gần đỉnh dốc phải tăng ga để xe nhanh chóng qua dốc; về số thấp, đi sát về phía bên phải đường, có tín hiệu (cơi, đèn) để báo cho người.",
+        "Về số thấp từ chân dốc, điều chỉnh ga cho xe từ từ lên dốc; đến gần đỉnh dốc phải đi chậm, đi sát về lái xe đi ngược chiều biết."
       ],
       "correctIndex": 1,
-      "explanation": "Ô tô lên dốc cao cần về số thắp từ chân dốc.",
+      "explanation": "Ô tô lên dốc cao cần về số thấp từ chân dốc.",
       "illustration": {
         "required": false,
         "path": null,
@@ -9313,14 +9280,14 @@
         "cropSha256": "0ba5fa4c53198ad84179c5f44386ac609ecb18769592c976420251ef86581b6c",
         "pdfPresent": false
       },
-      "question": "Khi điều khiển ð tô xuống dốc cao, người lái xe cẳn thực hiện các thao tác nào dưới đây để đâm bảo an toàn?",
+      "question": "Khi điều khiển ð tô xuống dốc cao, người lái xe cần thực hiện các thao tác nào dưới đây để đâm bảo an toàn?",
       "options": [
         "Tăng lên số cao, nhả bàn đạp ga ở mức độ phù hợp, kết hợp với phanh chân để khống chế tốc độ.",
-        "Về số thắp, nhả bản đạp ga ở mức độ phủ hợp, kết hợp với phanh chân để khống chế tốc độ.",
-        "Về số không (N), nhả bàn đạp ga ở mức độ phủ hợp, kết hợp với phanh chân để khống chế tốc độ."
+        "Về số thấp, nhả bàn đạp ga ở mức độ phù hợp, kết hợp với phanh chân để khống chế tốc độ.",
+        "Về số không (N), nhả bàn đạp ga ở mức độ phù hợp, kết hợp với phanh chân để khống chế tốc độ."
       ],
       "correctIndex": 1,
-      "explanation": "Ô tô xuống dốc cao cần về số thắp.",
+      "explanation": "Ô tô xuống dốc cao cần về số thấp.",
       "illustration": {
         "required": false,
         "path": null,
@@ -9353,10 +9320,10 @@
         "cropSha256": "fe2df9420d172ecab001726f89f88b160df52b03fbb84618e2facacd60dd18f7",
         "pdfPresent": false
       },
-      "question": "Khi xuống dốc, muốn dừng xe, người lái xe cẳn thực hiện các thao tác nào để đảm bảo an toàn?",
+      "question": "Khi xuống dốc, muốn dừng xe, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
       "options": [
-        "Có tín hiệu rẽ phải, điều khiển xe sát vào lễ đường bên phải: đạp phanh sớm và mạnh hơn lúc dừng xe",
-        "Có tín hiệu rẽ trái, điều khiển xe sát vào lễ đường bên phải; đạp phanh sớm và mạnh hơn lúc dừng xe"
+        "Có tín hiệu rẽ phải, điều khiển xe sát vào lễ đường bên phải: đạp phanh sớm và mạnh hơn lúc dừng xe trên đường bằng để xe đi với tốc độ chậm đền mức dễ dàng dừng lại được; về số 1, đạp nửa ly hợp (côn).",
+        "Có tín hiệu rẽ trái, điều khiển xe sát vào lễ đường bên phải; đạp phanh sớm và mạnh hơn lúc dừng xe trên đường bằng để xe đi với tốc độ chậm đền mức dễ dàng dừng lại được; về số 1, đạp nửa ly hợp (côn)."
       ],
       "correctIndex": 0,
       "explanation": "Khi xuống dốc muốn dùng xe thì có tín hiệu rẽ phải, điều khiển xe vào lề đường bên phải.",
@@ -9376,13 +9343,14 @@
         "verificationType": "source-marker-auto",
         "sourceEvidencePath": "assets/source-questions/q222.webp"
       },
-      "currentCropAnswerReview": {
-        "status": "MATCH",
-        "sourceCrop": "assets/source-questions/q222.webp",
-        "sourceCropSha256": "fe2df9420d172ecab001726f89f88b160df52b03fbb84618e2facacd60dd18f7",
-        "reviewedAt": "2026-10-14T13:09:31.665Z"
-      },
-      "issues": []
+      "currentCropAnswerReview": null,
+      "issues": [
+        {
+          "type": "EVIDENCE_CONFLICT",
+          "severity": "REVIEW",
+          "detail": "Prior OCR/reference audit flags not cleared by a hash-matched source-crop review: EXT_SAYS_1_DATA_SAYS_3"
+        }
+      ]
     },
     {
       "id": 223,
@@ -9399,8 +9367,8 @@
       },
       "question": "Khi điều khiển xe trên đường vòng người lái xe cần phải làm gì để đảm bảo an toàn?",
       "options": [
-        "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng cỏi, đèn; giảm tốc độ tới mức cần thiết, về số",
-        "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng còi, đèn; tăng tốc để nhanh chóng qua"
+        "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng cỏi, đèn; giảm tốc độ tới mức cần thiết, về số thấp và thực hiện quay vòng với tốc độ phù hợp với bán kính cong của đường vòng.",
+        "Quan sát cẩn thận các chướng ngại vật và báo hiệu bằng còi, đèn; tăng tốc để nhanh chóng qua đường vòng và giảm tốc đô sau khi qua đường vòng."
       ],
       "correctIndex": 0,
       "explanation": "Điều khiển xe trên đường vòng cần giảm tốc độ.",
@@ -9438,9 +9406,9 @@
       },
       "question": "Khi điều khiển xe ô tô rẽ phải ở chỗ đường giao nhau, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
       "options": [
-        "Có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe sang làn đường bên trái; giảm tốc độ và",
+        "Có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe sang làn đường bên trái; giảm tốc độ và quan sát an toàn phía bên phải để điều khiển xe qua chỗ đường giao nhau.",
         "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rẽ phải; quan sát an toàn phía sau; điều khiển xe bám.",
-        "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rễ phải; quan sát an toàn phía sau; điều khiển xe bám"
+        "Cách chỗ rẽ một khoảng cách an toàn có tín hiệu rễ phải; quan sát an toàn phía sau; điều khiển xe bám sát vào phía phải đường; giảm tốc độ và quan sát an toàn phía bên phải đề điều khiển xe qua chỗ đường."
       ],
       "correctIndex": 1,
       "explanation": "Điều khiển xe rẽ phải thì bám sát vào phía phải đường và giảm tốc độ.",
@@ -9478,7 +9446,7 @@
       },
       "question": "Khi điều khiên xe ô tô rẽ trái ở chỗ đường giao nhau, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
       "options": [
-        "Cách chỗ rẽ một khoảng cách an toàn giảm tốc độ, có tín hiệu rẽ trái xin đổi làn đường; quan sát an",
+        "Cách chỗ rẽ một khoảng cách an toàn giảm tốc độ, có tín hiệu rẽ trái xin đổi làn đường; quan sát an toàn xung quang đặc biệt là bên trái; đổi sang làn đường bên trái; cho xe chạy chậm tới phía trong của.",
         "Cách đỗ xe một khoảng cách an toàn có tín hiệu rẽ trái, tăng tốc độ để xe nhanh chóng qua chỗ đường"
       ],
       "correctIndex": 0,
@@ -9517,7 +9485,7 @@
       },
       "question": "Khi điều khiển xe sử dụng hộp số cơ khí vượt qua rãnh lớn cắt ngang mặt đường, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
       "options": [
-        "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi",
+        "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi rãnh, tăng số, tăng tốc độ để bánh xe sau vượt qua rãnh.",
         "Tăng ga, tăng số để hai bánh xe trước và bánh xe sau vượt qua khỏi rãnh và chạy bình thường.",
         "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh; tăng ga cho hai bánh xe trước vượt lên khỏi rãnh; tiếp tục để bánh xe sau từ từ xuống rãnh rồi tăng dần ga cho xe ô tô lên khỏi rãnh."
       ],
@@ -9530,11 +9498,8 @@
       },
       "explanationSource": null,
       "production": {
-        "matchesLocal": false,
-        "differingFields": [
-          "options",
-          "explanation"
-        ],
+        "matchesLocal": true,
+        "differingFields": [],
         "correctIndex": 2
       },
       "priorAnswerAudit": {
@@ -9543,13 +9508,7 @@
         "sourceEvidencePath": "assets/source-questions/q226.webp"
       },
       "currentCropAnswerReview": null,
-      "issues": [
-        {
-          "type": "PRODUCTION_DRIFT",
-          "severity": "REVIEW",
-          "detail": "Production differs in fields: options, explanation"
-        }
-      ]
+      "issues": []
     },
     {
       "id": 227,
@@ -9567,7 +9526,7 @@
       "question": "Khi điều khiển xe qua đường sắt, người lái xe cần phải thực hiện các thao tác nào dưới đây để đảm bảo an toàn?",
       "options": [
         "Khi có chuông báo hoặc thanh chắn đã hạ xuống, người lái xe phải dừng xe tạm thời đúng khoảng.",
-        "Khi không có chuông báo hoặc thanh chắn không hạ xuống, người lái xe phải quan sát nếu thầy đủ",
+        "Khi không có chuông báo hoặc thanh chắn không hạ xuống, người lái xe phải quan sát nếu thầy đủ điều kiện an toàn thì về số thấp, tăng ga nhẹ đề tránh động cơ chết máy cho xe vượt qua.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 2,
@@ -9612,9 +9571,9 @@
       },
       "question": "Khi điều khiển xe ô tô tự đổ, người lái xe cần chú ý những điểm gì để đàm bảo an toàn?",
       "options": [
-        "Khi chạy trên đường xấu, nhiều ổ gà nên chạy chậm để thùng xe không bị lắc mạnh, không gây hiện",
+        "Khi chạy trên đường xấu, nhiều ổ gà nên chạy chậm để thùng xe không bị lắc mạnh, không gây hiện tượng lệch “ben”; khi chạy vào đường vòng, cần giảm tốc độ, không lầy lái gắp và không phanh gấp.",
         "Khi chạy trên đường quốc lộ, đường bằng phẳng không cần hạ hết thùng xe xuống.",
-        "Khi đổ hàng phải chọn vị trí có nền đường cứng và phẳng, dừng hẳn xe, kéo chặt phanh tay; sau đó",
+        "Khi đổ hàng phải chọn vị trí có nền đường cứng và phẳng, dừng hẳn xe, kéo chặt phanh tay; sau đó mới điều khiển cơ cầu nâng “ben” để đồ hàng, đổ xong hàng mới hạ thùng xuống.",
         "Cả ý 1 và ý 3."
       ],
       "correctIndex": 3,
@@ -9653,8 +9612,8 @@
       },
       "question": "Khi điều khiển xe tăng số, người lái xe cần chú ý những điểm gì để đảm bảo an toàn?",
       "options": [
-        "Không được nhìn xuống buông lái, cần phải tăng thứ tự từ tháp đến cao, phối hợp các động tác phải",
-        "Nhìn xuống buồng lái để biết chính xác vị trí các tay số, cần phải tăng thứ tự từ thắp đến cao, phối hợp."
+        "Không được nhìn xuống buông lái, cần phải tăng thứ tự từ tháp đến cao, phối hợp các động tác phải nhịp nhàng, chính xác.",
+        "Nhìn xuống buồng lái để biết chính xác vị trí các tay số, cần phải tăng thứ tự từ thấp đến cao, phối hợp."
       ],
       "correctIndex": 0,
       "explanation": "Không được nhìn xuống buồng lái khi tăng số.",
@@ -9692,8 +9651,8 @@
       },
       "question": "Khi điều khiển xe giảm số, người lái xe cần chú ý những điểm gì để đảm bảo an toàn?",
       "options": [
-        "Nhìn xuống buồng lái đế biết chính xác vị trí các tay số, cần phải giảm thứ tự từ cao đến thắp, phối hợp",
-        "Không được nhìn xuống buồng lái, cằn phải giảm thứ tự từ cao đến thắp, phối hợp các động tác phải"
+        "Nhìn xuống buồng lái đế biết chính xác vị trí các tay số, cần phải giảm thứ tự từ cao đến thấp, phối hợp",
+        "Không được nhìn xuống buồng lái, cần phải giảm thứ tự từ cao đến thấp, phối hợp các động tác phải"
       ],
       "correctIndex": 1,
       "explanation": "Không được nhìn xuống buồng lái khi giảm só.",
@@ -9732,11 +9691,11 @@
       "question": "Để giảm tốc độ khi ô tô đi xuống đường dốc dài, người lái xe phải thực hiện các thao tác nào. đề đảm bảo an toàn?",
       "options": [
         "Nhả bàn đạp ga, đạp ly hợp (côn) hết hành trình, đạp mạnh phanh chân để giảm tốc độ.",
-        "Vả số thấp phủ hợp, nhả bàn đạp ga, đạp phanh chân với mức độ phù hợp để giảm tốc độ.",
-        "Nhả bàn đạp ga, tăng lên số cao, đạp phanh chân với mức độ phủ hợp để giảm tốc độ."
+        "Vả số thấp phù hợp, nhả bàn đạp ga, đạp phanh chân với mức độ phù hợp để giảm tốc độ.",
+        "Nhả bàn đạp ga, tăng lên số cao, đạp phanh chân với mức độ phù hợp để giảm tốc độ."
       ],
       "correctIndex": 1,
-      "explanation": "Để giảm tốc độ khi ô tô xuống dốc dài thì về số thắp phù hợp, nhả bàn đạp ga, đạp phanh chân phủ hợp.",
+      "explanation": "Để giảm tốc độ khi ô tô xuống dốc dài thì về số thấp phù hợp, nhả bàn đạp ga, đạp phanh chân phù hợp.",
       "illustration": {
         "required": false,
         "path": null,
@@ -9771,12 +9730,12 @@
       },
       "question": "Khi điều khiển ô tô qua đoạn đường ngập nước, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
       "options": [
-        "Tăng lên số cao, tăng ga và giảm ga liên tục để thay đổi tốc độ, giữ vững tay lái để ô tô vượt qua đoạn",
-        "Đạp ly hợp (côn) hết hành trình, tăng ga và giảm ga liên tục để thay đổi tốc độ, giữ vững tay lái để ô tô",
-        "Quan sát, ước lượng độ ngập nước mà xe ôtô có thể vượt qua an toàn, về số thắp, giữ đều ga và giữ"
+        "Tăng lên số cao, tăng ga và giảm ga liên tục để thay đổi tốc độ, giữ vững tay lái để ô tô vượt qua đoạn đường ngập nước.",
+        "Đạp ly hợp (côn) hết hành trình, tăng ga và giảm ga liên tục để thay đổi tốc độ, giữ vững tay lái để ô tô đường ngập nước.",
+        "Quan sát, ước lượng độ ngập nước mà xe ôtô có thể vượt qua an toàn, về số thấp, giữ đều ga và giữ vững tay lái đề ô tô vượt qua đoạn đưởng ngập nước."
       ],
       "correctIndex": 2,
-      "explanation": "Điều khiển ô tô qua đường ngập nước thì về số thắp, giữ đều ga.",
+      "explanation": "Điều khiển ô tô qua đường ngập nước thì về số thấp, giữ đều ga.",
       "illustration": {
         "required": false,
         "path": null,
@@ -9811,9 +9770,9 @@
       },
       "question": "Khi điều khiển ô tô tới gần xe chạy ngược chiều vào ban đêm, người lái xe cần thực hiện các thao tác nào để đảm bảo an toàn?",
       "options": [
-        "Chuyển từ đèn chiếu xa sang đèn chiếu gần; không nhìn thẳng vào đèn của xe chạy ngược chiều mà",
-        "Chuyển từ đèn chiếu gần sang đèn chiếu xa; không nhìn thẳng vào đèn của xe chạy ngược chiều mà",
-        "Chuyển từ đèn chiếu xa sang đèn chiếu gắn; nhìn thẳng vào đèn của xe chạy ngược chiều để tránh xe"
+        "Chuyển từ đèn chiếu xa sang đèn chiếu gần; không nhìn thẳng vào đèn của xe chạy ngược chiều mà nhìn chếch sang phía phải theo chiều chuyển động của xe mình.",
+        "Chuyển từ đèn chiếu gần sang đèn chiếu xa; không nhìn thẳng vào đèn của xe chạy ngược chiều mà nhìn chếch sang phía phải theo chiều chuyển động của xe mình.",
+        "Chuyển từ đèn chiếu xa sang đèn chiếu gắn; nhìn thẳng vào đèn của xe chạy ngược chiều để tránh xe đảm bảo an toàn."
       ],
       "correctIndex": 0,
       "explanation": "Điều khiển ô tô ban đêm tới gần xe ngược chiều thì chuyển đèn sang chiều gần, không nhìn vào đèn xe ngược chiều.",
@@ -9851,8 +9810,8 @@
       },
       "question": "Khi điều khiển xe ô tô trên đường trơn cần chú ý những điểm gì để đảm bảo an toàn?",
       "options": [
-        "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thắp đi chậm, giữ đều ga, đánh lái",
-        "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thắp đi chậm (sổ L hoặc 1, 2 đối với"
+        "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thấp đi chậm, giữ đều ga, đánh lái ngoặt và phanh gắp khi cần thiết.",
+        "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thấp đi chậm (sổ L hoặc 1, 2 đối với"
       ],
       "correctIndex": 1,
       "explanation": "Điều khiển ô tô qua đường trơn thì không đánh lái ngoặt và phanh gắp.",
@@ -9872,13 +9831,14 @@
         "verificationType": "source-marker-auto",
         "sourceEvidencePath": "assets/source-questions/q234.webp"
       },
-      "currentCropAnswerReview": {
-        "status": "MATCH",
-        "sourceCrop": "assets/source-questions/q234.webp",
-        "sourceCropSha256": "1439113ac6bab26e021908081c1abfab31cc02f7f96d11b341114c525a61ffe8",
-        "reviewedAt": "2026-10-14T13:09:31.665Z"
-      },
-      "issues": []
+      "currentCropAnswerReview": null,
+      "issues": [
+        {
+          "type": "EVIDENCE_CONFLICT",
+          "severity": "REVIEW",
+          "detail": "Prior OCR/reference audit flags not cleared by a hash-matched source-crop review: OCR_MARK_SAYS_2_DATA_SAYS_1; EXT_SAYS_2_DATA_SAYS_1"
+        }
+      ]
     },
     {
       "id": 235,
@@ -9934,7 +9894,7 @@
       },
       "question": "Khi động cơ ô tô đã khởi động, bảng đồng hồ xuất hiện ký hiệu như hình vẽ dưới đây, báo hiệu tình trạng như thế nào của xe ô tô?",
       "options": [
-        "Phanh tay đang hãm",
+        "Phanh tay đang hãm Thiều dầu phanh.",
         "Thiếu dầu phanh",
         "Nhiệt độ nước làm mát tăng quá mức cho phép.",
         "Dầu bôi trơn bị thiếu"
@@ -10028,9 +9988,9 @@
       },
       "question": "Khi động cơ ô tô đã khởi động, bảng đồng hò xuắt hiện ký hiệu như hình vẽ dưới đây, báo. hiệu tình trạng như thế nào của xe ô tô?",
       "options": [
-        "Thiếu dầu phanh, phanh tay đang hãm",
+        "Thiếu dầu phanh, phanh tay đang hãm Hệ thống túi khí an toàn gặp sự cố.",
         "Hệ thống túi khí an toàn gặp sự có.",
-        "Lái xe và người ngồi ghế",
+        "Lái xe và người ngồi ghế Cửa đóng chưa chặt, có cửa chưa đóng.",
         "Cửa đóng chưa chặt, có cửa chưa đóng."
       ],
       "correctIndex": 2,
@@ -10174,7 +10134,7 @@
       "question": "Các biện pháp tiết kiệm nhiên liệu khi chạy xe?",
       "options": [
         "Bảo dưỡng xe theo định kỳ và có kế hoạch lộ trình trước khi chạy xe.",
-        "Kiểm tra áp suất lốp theo quy định và chạy xe với tốc độ phủ hợp với tình trạng mặt đường và mật độ",
+        "Kiểm tra áp suất lốp theo quy định và chạy xe với tốc độ phù hợp với tình trạng mặt đường và mật độ giao thông trên đường.",
         "Cảý 1và2"
       ],
       "correctIndex": 2,
@@ -10254,7 +10214,7 @@
       "question": "Khi lái xe ô tô qua đường sắt không có rào chắn, không có người điều khiển giao thông, người lái xe phải xử lý như thế nào để đảm bảo an toàn?",
       "options": [
         "Tạm dừng xe tại vị trí cách đường sắt tối thiểu 5 mét, hạ kinh cửa, tắt các thiết bị âm thanh trên xe.",
-        "Tại vị trí cách đường sắt tối thiểu 5 mét quan sát phía trước, nếu tàu còn cách xa, tăng số cao, tăng ga"
+        "Tại vị trí cách đường sắt tối thiểu 5 mét quan sát phía trước, nếu tàu còn cách xa, tăng số cao, tăng ga để cho xe nhanh chóng vượt qua đường sắt."
       ],
       "correctIndex": 0,
       "explanation": "Lái xe ô tô qua đường sắt không rào chắn thì cách 5 mét hạ kính cửa, tắt âm thanh, quan sát.",
@@ -10290,7 +10250,7 @@
         "cropSha256": "34cf897553471979915080b141325623202d322373e5fa559c656fa6743d5ea8",
         "pdfPresent": false
       },
-      "question": "Khi lái xe ô tô qua đường sắt không có rào chắn, không có người điều khiển giao thông, người lái xe thực hiện thao tác: tạm dừng xe tại vị trí cách đường sắt tối thiểu 5 mét, hạ kính cửa, tắt các thiết bị âm thanh trên xe, quan sát và nếu không có tàu chạy qua thì về số thắp, tăng ga nhẹ đề tránh động cơ chết máy cho xe vượt qua để đảm bảo an toàn là đúng hay không?",
+      "question": "Khi lái xe ô tô qua đường sắt không có rào chắn, không có người điều khiển giao thông, người lái xe thực hiện thao tác: tạm dừng xe tại vị trí cách đường sắt tối thiểu 5 mét, hạ kính cửa, tắt các thiết bị âm thanh trên xe, quan sát và nếu không có tàu chạy qua thì về số thấp, tăng ga nhẹ đề tránh động cơ chết máy cho xe vượt qua để đảm bảo an toàn là đúng hay không?",
       "options": [
         "Không đúng.",
         "Đúng.",
@@ -10584,7 +10544,7 @@
       },
       "question": "Khi lái xe ô tô trên mặt đường có nhiều “ở gà”, người lái xe phải thực hiện thao tác như thế nào để đảm bảo an toàn?",
       "options": [
-        "Giảm tốc độ, về số thắp và giữ đều ga.",
+        "Giảm tốc độ, về số thấp và giữ đều ga.",
         "Tăng tốc độ cho xe lướt qua nhanh.",
         "Tăng tốc độ, đánh lái liên tục để tránh \"ổ gà”."
       ],
@@ -10624,7 +10584,7 @@
       },
       "question": "Khi điều khiển ô tô gặp mưa to hoặc sương mù, người lái xe phải làm gì để đảm bảo an toàn?",
       "options": [
-        "Bật đèn chiều gần và đèn vàng, điều khiển gạt nước điều khiển ô tô đi với tốc độ chậm để có thể quan",
+        "Bật đèn chiều gần và đèn vàng, điều khiển gạt nước điều khiển ô tô đi với tốc độ chậm để có thể quan sát được; tìm chỗ an toàn dừng xe, bật đèn dừng khẩn cắp báo hiệu cho các xe khác biết.",
         "Bật đèn chiếu xa và đèn vàng, điều khiển gạt nước, tăng tốc độ, điều khiển ô tô qua khỏi khu vực mưa.",
         "Tăng tốc độ, bật đèn pha vượt qua xe chạy phía trước."
       ],
@@ -10704,12 +10664,12 @@
       },
       "question": "Khi lùi xem người lái xe phải xử lý như thế nào để bảo đảm an toàn giao thông?",
       "options": [
-        "Quang sát bên trái, bên phải, phía sau xe, có tín hiệu cần thiết và lùi xe với tốc độ phủ hợp.",
+        "Quang sát bên trái, bên phải, phía sau xe, có tín hiệu cần thiết và lùi xe với tốc độ phù hợp.",
         "Quan sát phía trước xe và lùi xe với tốc độ nhanh.",
         "Quan sát bên trái và phía trước của xe và lùi với tốc độ nhanh."
       ],
       "correctIndex": 0,
-      "explanation": "Lùi xe thì cằn quan sát phía sau xe.",
+      "explanation": "Lùi xe thì cần quan sát phía sau xe.",
       "illustration": {
         "required": false,
         "path": null,
@@ -10744,7 +10704,7 @@
       },
       "question": "Điều khiển xe ô tô trong khu vực đông dân cư cần lưu ý điều gì dưới đây?",
       "options": [
-        "Giảm tốc độ đến mức an toàn, quan sát, nhường đường cho người đi bộ; giữ khoảng cách an toàn với",
+        "Giảm tốc độ đến mức an toàn, quan sát, nhường đường cho người đi bộ; giữ khoảng cách an toàn với các xe phía trước.",
         "Bi đúng làn đường quy định; chỉ được chuyển làn đường ở nơi cho phép, nhưng phải quan sát.",
         "Cả ý 1 và ý 2."
       ],
@@ -10786,7 +10746,7 @@
       "options": [
         "Quang sát, phát tín hiệu và lái xe nhập vào làn đường tăng tốc, nhường đường cho các xe đang chạy.",
         "Phát tín hiệu, quan sát các xe đang chạy phía trước, nêu đảm bảo các điều kiện an toàn thì tăng tốc độ",
-        "Phát tín hiệu và lái xe nhập vào làn đường tăng tốc, quan sát các xe phía sau đang chạy trên đường"
+        "Phát tín hiệu và lái xe nhập vào làn đường tăng tốc, quan sát các xe phía sau đang chạy trên đường cao tắc, khi đủ điều kiện an toàn thì giảm tốc độ, từ từ cho xe nhập vào làn đường cao tắc."
       ],
       "correctIndex": 0,
       "explanation": "Khi lái xe nhập vào làn đường cao tốc thì nhường đường cho xe đang trên đường cao tốc.",
@@ -10829,7 +10789,7 @@
       },
       "question": "Khi điều khiển xe ô tô ra khỏi đường cao tốc người lái xe cần thực hiện như thế nào để bảo đảm an toàn giao thông?",
       "options": [
-        "Quan sát phía trước để tìm biển báo chỉ dẫn \"Lối ra đường cao tốc”, kiểm tra tình trạng giao thông phía",
+        "Quan sát phía trước để tìm biển báo chỉ dẫn \"Lối ra đường cao tốc”, kiểm tra tình trạng giao thông phía sau và bên phải, nếu đảm bảo điều kiện an toàn thì phát tin hiệu và điều khiển xe chuyển dẫn sang làn.",
         "Quan sát về phía trước để tìm biển báo chỉ dẫn \"Lối ra đường cao tốc”, trường hợp vượt qua \"Lối ra"
       ],
       "correctIndex": 0,
@@ -10955,8 +10915,8 @@
       },
       "question": "Khi điều khiển ô tô xuống đường dốc dài, độ dốc cao, người lái xe số tự động cần thực hiện các thao tác nào dưới đây để đảm bảo an toàn?",
       "options": [
-        "Nhả bàn đạp ga, vẻ số thắp (sử dụng số L hoặc 1, 2), đạp phanh chân với mức độ phủ hợp để giảm tốc",
-        "Nhả bàn đạp ga, về số không (N) đạp phanh chân và kéo phanh tay để giảm tốc độ. thích đáp án: Điều khiển ô tô số tự động xuống dốc dài thì nhả bản đạp."
+        "Nhả bàn đạp ga, vẻ số thấp (sử dụng số L hoặc 1, 2), đạp phanh chân với mức độ phù hợp để giảm tốc",
+        "Nhả bàn đạp ga, về số không (N) đạp phanh chân và kéo phanh tay để giảm tốc độ. thích đáp án: Điều khiển ô tô số tự động xuống dốc dài thì nhả bàn đạp."
       ],
       "correctIndex": 0,
       "explanation": null,
@@ -11002,7 +10962,7 @@
       "options": [
         "Giảm tốc độ, nhường đường cho xe trên đường chính từ bắt kì hướng nào tới.",
         "Nháy đèn, bắm còi để xe đi trên đường chính biết và tăng tốc độ cho xe đi ra đường chính.",
-        "Quan sát xe đang đi trên đường chính, nếu là xe có kích thước lớn hơn thì nhường đường, xe có kích",
+        "Quan sát xe đang đi trên đường chính, nếu là xe có kích thước lớn hơn thì nhường đường, xe có kích thước nhỏ hơn thì tăng tốc độ cho xe đi ra đường chính.",
         "thước nhỏ hơn thì tăng tốc độ cho xe đi ra đường chính."
       ],
       "correctIndex": 0,
@@ -11039,13 +10999,13 @@
         "cropSha256": "7d8aec913757073c0a7e7c8bee64e96d77df16933a52b22187a372c08fdf5ca3",
         "pdfPresent": false
       },
-      "question": "Khi đang lái xe mô tô và ô tô, nều có nhu cầu sử dụng điện thoại để nhắn tin hoặc gọi điện, người lái xe phải thực hiện như thế nào trong các tình huống nêu dưới đây?",
+      "question": "Khi đang lái xe mô tô và ô tô, nếu có nhu cầu sử dụng điện thoại để nhắn tin hoặc gọi điện, người lái xe phải thực hiện như thế nào trong các tình huống nêu dưới đây?",
       "options": [
         "Giảm tốc độ để dừng xe ở nơi cho phép dừng xe sau đó sử dụng điện thoại để liên lạc.",
         "Tăng tốc độ để cách xa xe phía sau và sử dụng điện thoại để liên lạc."
       ],
       "correctIndex": 0,
-      "explanation": "Khi cằn nghe điện thoại thì giảm tốc độ và dừng xe ở nơi cho phép dừng xe.",
+      "explanation": "Khi cần nghe điện thoại thì giảm tốc độ và dừng xe ở nơi cho phép dừng xe.",
       "illustration": {
         "required": false,
         "path": null,
@@ -11118,10 +11078,10 @@
         "cropSha256": "ff1e380c7928c329b16594de2a3299daada69a925690f79afa95404b7cb86ce2",
         "pdfPresent": false
       },
-      "question": "Người ngồi trên ô tô cẳn thực hiện những thao tác mở cửa như thế nào dưới đây để xuống xe một cách an toàn?",
+      "question": "Người ngồi trên ô tô cần thực hiện những thao tác mở cửa như thế nào dưới đây để xuống xe một cách an toàn?",
       "options": [
         "Quan sát gương chiếu hậu hoặc xoay người quan sát phía trước và phía sau để phát hiện các phương.",
-        "Quan sát tình hình giao thông phía trước, không cần quan sát phía sau và bên mở cửa; mở cánh cửa"
+        "Quan sát tình hình giao thông phía trước, không cần quan sát phía sau và bên mở cửa; mở cánh cửa hết hành trình và nhanh chóng ra khỏi xe ô tô."
       ],
       "correctIndex": 0,
       "explanation": "Mở cửa xe thì quan sát rồi mới mở hé cánh cửa.",
@@ -11157,7 +11117,7 @@
         "cropSha256": "5129a579d60efe8be5e36205a81a4e78f9dde3c43cfeb7b32e584d5a3d7d6901",
         "pdfPresent": false
       },
-      "question": "Khi điều khiến xe mô tô quay đầu người lái xe cẳn thực hiện như thế nào đẻ đảm bảo an toàn?",
+      "question": "Khi điều khiến xe mô tô quay đầu người lái xe cần thực hiện như thế nào đẻ đảm bảo an toàn?",
       "options": [
         "Bật tín hiệu báo rẽ trước khi quay đầu, từ từ giảm tốc độ đến mức có thể dừng lại.",
         "Chỉ quay đầu xe tại những nơi được phép quay đầu.",
@@ -11434,7 +11394,7 @@
       "question": "Xe ð tô tham gia giao thông đường bộ phải bảo đảm các quy định về chất lượng, an toàn kỹ thuật và bảo vệ môi trường nào ghỉ dưới đây?",
       "options": [
         "Kính chắn gió, kính cửa phải là loại kính an toàn, bảo đảm tằm nhìn cho người điều khiển;",
-        "Có đủ đèn chiếu sáng gần và xa, đèn soi biển số, đền báo hãm, đèn tin hiệu; có đủ bộ phận giảm",
+        "Có đủ đèn chiếu sáng gần và xa, đèn soi biển số, đền báo hãm, đèn tin hiệu; có đủ bộ phận giảm thanh, giảm khói, các kết cầu phải đủ độ bền và bảo đảm tính năng vận hành ồn định.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 2,
@@ -11697,8 +11657,8 @@
       },
       "question": "Mục đích của bảo dưỡng thường xuyên đối với xe ô tô có tác dụng gì?",
       "options": [
-        "Bảo dưỡng ô tô thường xuyên làm cho ô tô luôn luôn có tính năng kỹ thuật tốt, giảm cường độ hao",
-        "Ngăn ngừa và phát hiện kịp thời các hư hỏng và sai lệch kỹ thuật để khắc phục, giữ gìn được hình",
+        "Bảo dưỡng ô tô thường xuyên làm cho ô tô luôn luôn có tính năng kỹ thuật tốt, giảm cường độ hao mòn của các chỉ tiết, kéo dài tuổi thọ của xe.",
+        "Ngăn ngừa và phát hiện kịp thời các hư hỏng và sai lệch kỹ thuật để khắc phục, giữ gìn được hình thức bên ngoài.",
         "thức bên ngoài.",
         "Cả ý 1 và ý 2."
       ],
@@ -11830,8 +11790,8 @@
       },
       "question": "Dây đai an toàn lắp trên ô tô phải đảm bảo yêu câu an toàn kỹ thuật nào dưới đây?",
       "options": [
-        "Đủ số lượng, lắp đật chắc chắn không bị rách, đứt, khóa cài đóng, mở nhẹ nhàng, không tự mở, không",
-        "Đủ số lượng, lắp đặt chắc chắn không bị rách, đứt, khóa cài đóng, mở nhẹ nhàng, không tự mở, không",
+        "Đủ số lượng, lắp đật chắc chắn không bị rách, đứt, khóa cài đóng, mở nhẹ nhàng, không tự mở, không bị kẹt; kéo ra thu vào dễ dàng, cơ cầu hãm giữ chặt dây khí giật dây đột ngột.",
+        "Đủ số lượng, lắp đặt chắc chắn không bị rách, đứt, khóa cài đóng, mở nhẹ nhàng, không tự mở, không bị kẹt; kéo ra thu vào dễ dàng, cơ cầu hãm giữ chặt dây khí giật dây đột ngột.",
         "Cả ý 1 và ý 2."
       ],
       "correctIndex": 0,
@@ -11870,7 +11830,7 @@
       },
       "question": "Thế nào là động cơ 4 kỳ?",
       "options": [
-        "Là loại động cơ; Để hoàn thành một chu trình công tác của động cơ, pít tông thức hiện 2 (hai) hành",
+        "Là loại động cơ; Để hoàn thành một chu trình công tác của động cơ, pít tông thức hiện 2 (hai) hành trình, trong đó có một lần sinh công.",
         "Là loại động cơ; Để hoàn thành một chu trình công tác của động cơ, pít tông thức hiện 4 (bốn) hành"
       ],
       "correctIndex": 1,
@@ -11914,7 +11874,7 @@
       },
       "question": "Công dụng của hệ thống bôi trơn đối với động cơ ô tô?",
       "options": [
-        "Cung cắp một lượng dầu bôi trơn đủ và sạch dưới áp suất nhất định đi bôi trơn cho các chỉ tiết của",
+        "Cung cắp một lượng dầu bôi trơn đủ và sạch dưới áp suất nhất định đi bôi trơn cho các chỉ tiết của động cơ đề giảm ma sát, giảm mài mòn, làm kín, làm sạch, làm mát và chồng gỉ.",
         "Cung cắp một lượng nhiên liệu đầy đủ và sạch để cho động cơ ô tô hoạt động.",
         "Cả ý 1 và ý 2."
       ],
@@ -11992,7 +11952,7 @@
         "cropSha256": "35f1e9e4d824dfa7eee76f7537f17386a911b007d13b90c5e5f058f9bde06cbe",
         "pdfPresent": false
       },
-      "question": "Niên hạn sử dụng của ô tô chở người trên 9 chỗ ngôi tính bắt đầu từ năm sản xuắt là bao nhiêu năm?",
+      "question": "Niên hạn sử dụng của ô tô chở người trên 9 chỗ ngồi tính bắt đầu từ năm sản xuắt là bao nhiêu năm?",
       "options": [
         "5năm.",
         "20 năm.",
@@ -12119,7 +12079,7 @@
       },
       "question": "Hãy nêu công dụng ly hợp (côn) của xe ô tô?",
       "options": [
-        "Dùng để truyền mô men xoắn giữa các trục không cùng nằm trên một đường thẳng và góc lệch trục",
+        "Dùng để truyền mô men xoắn giữa các trục không cùng nằm trên một đường thẳng và góc lệch trục luôn thay đổi trong quá trình xe ô tô chuyển động.",
         "Dùng để truyền hoặc ngắt truyền động từ động cơ đến hộp số của xe ô tô.",
         "Dùng để truyền truyền động từ hộp số đến bánh xe chủ động của ô tô"
       ],
@@ -12159,7 +12119,7 @@
       },
       "question": "Hãy nêu công dụng hộp số của ô tô?",
       "options": [
-        "Truyền và tăng mô men xoắn giữa các trục vuông góc nhau, đảm bảo cho các bánh xe chủ động quay",
+        "Truyền và tăng mô men xoắn giữa các trục vuông góc nhau, đảm bảo cho các bánh xe chủ động quay với tốc độ khác nhau khi sức cản chuyển động ở bánh xe hai bên không bằng nhau.",
         "Truyền và thay đổi mô men xoắn giữa các trục không cùng nằm trên một đường thẳng và góc lệch trục.",
         "Truyền và thay đổi mô men từ động cơ đến bánh xe chủ động, cắt truyền động từ động cơ đến bánh xe"
       ],
@@ -12279,7 +12239,7 @@
       },
       "question": "Đèn phanh trên xe mô tô có tác dụng gì?",
       "options": [
-        "Có tác dụng cảnh báo cho các xe phía sau biết xe đang giảm tốc để chủ động tránh hoặc giảm tốc để",
+        "Có tác dụng cảnh báo cho các xe phía sau biết xe đang giảm tốc để chủ động tránh hoặc giảm tốc để tránh va chạm.",
         "Có tác dụng định vị vào ban đêm với các xe từ phía sau tới để tránh va chạm",
         "Cả ý 1 và ý2"
       ],
@@ -12372,7 +12332,7 @@
       },
       "question": "Khi động cơ ô tô đã khởi động, bảng đồng hò xuất hiện ký hiệu như hình vẽ dưới đây, báo. hiệu tình trạng như thế nào của xe ô tô?",
       "options": [
-        "Báo hiệu hệ thống chống bó cứng khi phanh bị lỗi",
+        "Báo hiệu hệ thống chống bó cứng khi phanh bị lỗi Áp suất lắp không đủ.",
         "Áp suắt lốp không đủ.",
         "Đang hãm phanh tay.",
         "Cần kiểm tra động cơ"
@@ -12466,7 +12426,7 @@
       },
       "question": "Khi động cơ ô tô đã khởi động, bảng đồng hỗ xuất hiện ký hiệu như hình vẽ dưới đây, báo hiệu tình trạng như thế nào của xe ô tô?",
       "options": [
-        "Báo hiệu hệ thống chống bó cứng khi phanh bị lỗi",
+        "Báo hiệu hệ thống chống bó cứng khi phanh bị lỗi Áp suất lốp không đủ.",
         "Áp suất lốp không đủ.",
         "Hoidap.THUVIENPHAPLUAT.vn",
         "Sắp hết nhiên liệu."
@@ -12511,7 +12471,7 @@
         "cropSha256": "c90da7ba582bf05aa8b3cd680e64857298574cf99ccf26cfe753a4858a97de23",
         "pdfPresent": false
       },
-      "question": "Khi khởi động xe số tự động có trang bị chìa khóa thông minh có cẳn đạp hết hành trình bàn đạp chân phanh?",
+      "question": "Khi khởi động xe số tự động có trang bị chìa khóa thông minh có cần đạp hết hành trình bàn đạp chân phanh?",
       "options": [
         "Phải đạp hết hành trình bàn đạp chân phanh.",
         "Không cần đạp phanh.",
@@ -12553,7 +12513,7 @@
       },
       "question": "Ác quy được trang bị trên xe ô tô có tác dụng gì?",
       "options": [
-        "Giúp người lái xe kịp thời tạo xung lực tối đa lên hệ thống phanh trong khoảnh khắc đầu tiên của tình",
+        "Giúp người lái xe kịp thời tạo xung lực tối đa lên hệ thống phanh trong khoảnh khắc đầu tiên của tình huồng khẳn cấp.",
         "Ôn định chuyển động của xe ô tô khi đi vào đường vòng.",
         "Hỗ trợ người lái xe khởi hành ngang dốc.",
         "Đả tích trữ điện năng, cung cắp cho các phụ tải khi máy phát chưa làm việc."
@@ -16160,7 +16120,7 @@
       "question": "Hai biển này có ý nghĩa gì?",
       "options": [
         "Để chỉ nơi đường sắt giao vuông góc với đường bộ không có rào chắn.",
-        "Để bảo trước sắp đến vị trí giao cắt đường bộ với đường sắt cùng mức, không vuông góc và không có",
+        "Để bảo trước sắp đến vị trí giao cắt đường bộ với đường sắt cùng mức, không vuông góc và không có người gác, không có rào chắn.",
         "Nơi đường sắt giao nhau với đường bộ."
       ],
       "correctIndex": 0,
@@ -16241,7 +16201,7 @@
       "options": [
         "Nơi đường sắt giao nhau với đường bộ.",
         "Nơi đường sắt giao vuông góc với đường bộ.",
-        "Đả báo trước sắp đến vị trí đường sắt giao không vuông góc với đường bộ, không có người gác và"
+        "Đả báo trước sắp đến vị trí đường sắt giao không vuông góc với đường bộ, không có người gác và không có rào chắn."
       ],
       "correctIndex": 2,
       "explanation": "Ba biển này là 243a, ảb và 243c Nơi giao nhau không vuông góc với đường sắt, không có người gác và không có rào chắn với đường sắt.",
@@ -18045,9 +18005,9 @@
       },
       "question": "Biển báo này có ý nghĩa gì?",
       "options": [
-        "Để báo trước gắn tới đoạn đường có hiện tượng đắt đá từ trên ta luy dương sạt lở bắt ngờ gây nguy",
-        "Đổ bảo trước nơi có kết cầu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi băng",
-        "Để cảnh báo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ"
+        "Để báo trước gắn tới đoạn đường có hiện tượng đắt đá từ trên ta luy dương sạt lở bắt ngờ gây nguy hiểm cho xe cộ và người đi đường.",
+        "Đổ bảo trước nơi có kết cầu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi băng lên gây nguy hiểm và mắt an toàn cho người và phương tiện tham gia giao thông.",
+        "Để cảnh báo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ cao có thể gây nguy hiểm."
       ],
       "correctIndex": 2,
       "explanation": "Biển W.228d \"Nền đường yếu”",
@@ -18087,7 +18047,7 @@
       "options": [
         "Đả báo trước gần tới đoạn đường có hiện tượng đắt đá tử trên ta luy dương sạt lở bắt ngờ gây nguy.",
         "Đổ báo trước nơi có kết cầu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi văng.",
-        "Đổ cảnh báo những đoạn nên đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ"
+        "Đổ cảnh báo những đoạn nên đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ cao có thể gây nguy hiểm."
       ],
       "correctIndex": 0,
       "explanation": "Biển W.228 (a,b) \"Đá lở\"",
@@ -18126,8 +18086,8 @@
       "question": "Biển báo này có ý nghĩa gì?",
       "options": [
         "Để báo trước gần tới đoạn đường có hiện tượng đất đá từ trên ta luy dương sạt lở bắt ngờ gây nguy.",
-        "Để báo trước nơi có kết cấu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi băng",
-        "Đổ cảnh bảo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ"
+        "Để báo trước nơi có kết cấu mặt đường rời rạc, khi phương tiện đi qua, làm cho các viên đá, sỏi băng lên gây nguy hiểm và mắt an toàn cho người và phương tiện tham gia giao thông.",
+        "Đổ cảnh bảo những đoạn nền đường yếu, đoạn đường đang theo dõi lún mà việc vận hành xe ở tốc độ cao có thể gây nguy hiểm."
       ],
       "correctIndex": 1,
       "explanation": "Biển W.228c \"Sỏi đá bắn lên\"",
@@ -18471,7 +18431,7 @@
       "question": "Biển này có ý nghĩa gì?",
       "options": [
         "Chỉ hướng đi phải theo.",
-        "Biển báo hiệu cho người lái xe biết số lượng làn đường trên mật đường và hướng đi trên mỗi làn",
+        "Biển báo hiệu cho người lái xe biết số lượng làn đường trên mật đường và hướng đi trên mỗi làn đường phai theo.",
         "Chỉ hướng đường phải theo."
       ],
       "correctIndex": 1,
@@ -19768,9 +19728,9 @@
         "cropSha256": "cf38ec539b1bfa8fd520985e18e64613f85ecb319f523d1f18f46f33f4d296a8",
         "pdfPresent": false
       },
-      "question": "Tại đoạn đường có biển “Làn đường dành riêng cho từng loại xe”, các phương tiện có được phép chuyển sang làn khác để đi theo hành trình mong muốn khí đến gần nơi đường bộ giao nhau hay không?",
+      "question": "Tại đoạn đường có biển “Làn đường dành riêng cho từng loại xe”, các phương tiện có được phép chuyển sang làn khác để đi theo hành trình mong muốn khi đến gần nơi đường bộ giao nhau hay không?",
       "options": [
-        "Được phép chuyển sang làn khác",
+        "Được phép chuyển sang làn khác không?",
         "Không được phép chuyển sang làn khác, chỉ được đi trong làn quy định theo biến"
       ],
       "correctIndex": 0,
@@ -20724,7 +20684,7 @@
       "question": "Vạch dưới đây có ý nghĩa gì?",
       "options": [
         "Vị trí dừng xe của các phương tiện vận tải hành khách công công.",
-        "Báo cho người điều khiển được dừng phương tiện trong phạm vi phần mặt đường có bố trí vạch để",
+        "Báo cho người điều khiển được dừng phương tiện trong phạm vi phần mặt đường có bố trí vạch để tránh ùn tắc giao thông.",
         "Dùng để xác định vị trí giữa các phương tiện trên đường."
       ],
       "correctIndex": 0,
@@ -24503,7 +24463,7 @@
       "question": "Phía trước có một xe đang lùi vào nơi đỗ, xe con phía trước đang chuyển sang làn đường bên trái, bạn xử lý như thế nào trong trường hợp này?",
       "options": [
         "Nếu phía sau không có xe xin vượt, chuyển sang làn đường bên trái.",
-        "Nếu phía sau có xe xin vượt, thì giảm tốc độ, ở lại làn đường, dừng lại khi cẳn thiết.",
+        "Nếu phía sau có xe xin vượt, thì giảm tốc độ, ở lại làn đường, dừng lại khi cần thiết.",
         "Tăng tốc độ trên làn đường của mình và vượt xe con.",
         "Ýtvàý2"
       ],
@@ -25178,7 +25138,7 @@
         "cropSha256": "fbe9ecb549d3f0b4c0017d76c1f8a068934a0edcd1129fcb9a73e0871e8a4d54",
         "pdfPresent": false
       },
-      "question": "Khi gặp xe ngược chiều bật đèn pha trong tình huống dưới đây, bạn xử lý như thề nào?",
+      "question": "Khi gặp xe ngược chiều bật đèn pha trong tình huống dưới đây, bạn xử lý như thế nào?",
       "options": [
         "Bật đèn chiếu xa, tăng tốc độ vượt xe cùng chiều.",
         "Giữ nguyên đèn chiếu gần, giảm tốc độ, đi sau xe phía trước.",
@@ -25264,7 +25224,7 @@
         "Sai."
       ],
       "correctIndex": 1,
-      "explanation": "Khi nhập làn cao tốc phải chạy dọc theo làn tạm để đủ thời gian quan sát, khoảng cách an toản và đủ tốc độ trước khi di chuyển vào làn cao tốc nên trong tình huống này xe màu đỏ sai khi nhập làn cao tốc.",
+      "explanation": "Khi nhảập làn cao tốc phải chạy dọc theo làn tạm để đủ thời gian quan sát, khoảng cách an toản và đủ tốc độ trước khi di chuyển vào làn cao tốc nên trong tình huống này xe màu đỏ sai khi nhập làn cao tốc.",
       "illustration": {
         "required": true,
         "path": "assets/question-images/q597.webp",

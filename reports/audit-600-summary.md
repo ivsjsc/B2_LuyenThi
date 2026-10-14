@@ -5,10 +5,10 @@
 - **Đối chiếu đầy đủ với tài liệu nguồn:** 0
 - **Đạt có bằng chứng đầy đủ:** 0
 - **Có dấu hiệu lỗi câu chữ/phương án:** 0
-- **Mâu thuẫn đáp án còn lại:** 1
-- **Đáp án đã so với marker trên crop:** 50; bất thường đường dẫn 1; mapping còn chưa xác minh 1
+- **Mâu thuẫn đáp án còn lại:** 5
+- **Đáp án đã so với marker trên crop:** 46; bất thường đường dẫn 1; mapping còn chưa xác minh 1
 - **Lỗi đáp án đã xác minh trực tiếp trong lần audit này:** 0 (chưa đủ nguồn để xác nhận)
-- **Khác biệt dữ liệu production/local:** 5
+- **Khác biệt dữ liệu production/local:** 0
 - **Thiếu giải thích:** 164; 0 explanation dạng curated/template chưa được so với nguồn
 - **Vấn đề hình ảnh/tệp nguồn:** 1
 - **Cần rà soát thủ công hoặc có issue:** 600

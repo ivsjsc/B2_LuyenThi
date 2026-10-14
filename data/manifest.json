@@ -4,10 +4,16 @@
   "sourceVersion": "2023",
   "verifiedAt": "2026-09-17",
   "officialCurrentSetVerified": false,
+  "sourcePdfPresent": false,
   "questionCount": 600,
   "answerKeysResolved": 600,
   "answerKeysAutoFromSourceMarker": 594,
   "answerKeysManualSourceReview": 6,
+  "answerKeyVerificationStatus": "partial-source-crop-review",
+  "answerKeysVisuallyComparedThisRun": 50,
+  "answerKeysWithCropIdMappingIssue": 1,
+  "answerKeysStillUnverifiedThisRun": 550,
+  "sourceCropAnswerReviewReport": "reports/source-crop-answer-review-600.json",
   "questionsRequiringVisual": 321,
   "questionsWithVisuals": 321,
   "missingVisuals": 0,
@@ -15,5 +21,7 @@
   "textReviewFlags": 0,
   "textReviewQuestionIds": [],
   "validationStatus": "passed",
-  "note": "Question and option texts have been audited and verified 1:1 against the original PDF page-crops (assets/source-questions/q001.webp to q600.webp). All 321 visual questions (signs, road markings, situation scenarios, police signals, cargo icons, dashboard lights, tools) have dedicated clean illustrations in assets/question-images/ without answer-revealing marks."
+  "validationScope": "structure-assets-only; does-not-certify-question-or-answer-accuracy",
+  "contentAccuracyStatus": "not-100-percent-verified",
+  "note": "The source PDF is not present in this repository. Technical validation passes for structure and image assets, but this is not proof of 100% content or answer accuracy. In this run, 50 answer markers were visually compared against stored source crops; question 516 remains unverified because q516.webp contains the printed heading for question 515 and q515.webp is only 224 bytes. The other 550 answer keys have not been independently re-reviewed in this run."
 }

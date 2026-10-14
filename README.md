@@ -28,11 +28,11 @@ Dự án áp dụng mô hình **Single Source of Truth** nghiêm ngặt:
 ## 2. Nguồn Dữ Liệu & Data Provenance
 
 - **Tài liệu nguồn:** `On-thi-gplx-hang-b2-2023.pdf` (phiên bản tài liệu nguồn 2023).
-- **Trạng thái xác thực:** 600 / 600 câu hỏi đã được rà soát và đối chiếu 1:1 với ảnh cắt từ tài liệu gốc.
+- **Trạng thái xác thực:** bộ dữ liệu có 600 câu và 600 ảnh crop lưu trong repository, nhưng PDF nguồn không có trong checkout nên không thể xác nhận độc lập độ chính xác 100%. Trong lần rà soát gần nhất, 50 đáp án thuộc nhóm tranh chấp cũ đã được đối chiếu trực quan với dấu chọn trên crop; câu 516 vẫn chưa xác minh được do lệch ánh xạ crop. Xem `data/manifest.json` và `reports/source-crop-answer-review-600.json` để biết phạm vi và bằng chứng.
 - **Quy chuẩn hiển thị:**
   - Giao diện bài thi hiển thị: **Nội dung câu hỏi + Ảnh minh họa sạch (visual) + Các phương án lựa chọn**.
   - Không sử dụng ảnh chụp nguyên trang PDF (chứa sẵn đáp án đúng) làm hình ảnh câu hỏi trong lúc làm bài.
-  - Người dùng có thể nhấn *"Xem ảnh gốc từ tài liệu PDF (đối chiếu)"* để kiểm chứng tính xác thực của tài liệu nguồn khi cần.
+  - Người dùng có thể mở ảnh crop nguồn được lưu trong ứng dụng để tham khảo; crop không thay thế PDF gốc khi cần xác nhận provenance.
 - **Tuyên bố pháp lý & phạm vi:**
   - Ứng dụng dựa trên bộ câu hỏi nguồn năm 2023; không tự gắn nhãn "bộ đề thi chính thức hiện hành" khi chưa có văn bản chính thức của cơ quan quản lý.
   - Chế độ "Đề luyện 35 câu" là đề ngẫu nhiên phục vụ kiểm tra kiến thức tổng hợp.

@@ -4,11 +4,12 @@
 - **Số câu quét:** 600/600
 - **Đối chiếu đầy đủ với tài liệu nguồn:** 0
 - **Đạt có bằng chứng đầy đủ:** 0
-- **Có dấu hiệu lỗi câu chữ/phương án:** 3
-- **Mâu thuẫn/chưa thống nhất về đáp án trong bằng chứng cũ:** 51
+- **Có dấu hiệu lỗi câu chữ/phương án:** 0
+- **Mâu thuẫn đáp án còn lại:** 1
+- **Đáp án đã so với marker trên crop:** 50; bất thường đường dẫn 1; mapping còn chưa xác minh 1
 - **Lỗi đáp án đã xác minh trực tiếp trong lần audit này:** 0 (chưa đủ nguồn để xác nhận)
-- **Khác biệt dữ liệu production/local:** 102
-- **Thiếu giải thích:** 0; 156 explanation dạng curated/template chưa được so với nguồn
+- **Khác biệt dữ liệu production/local:** 5
+- **Thiếu giải thích:** 164; 0 explanation dạng curated/template chưa được so với nguồn
 - **Vấn đề hình ảnh/tệp nguồn:** 1
 - **Cần rà soát thủ công hoặc có issue:** 600
 - **Chưa đối chiếu được bộ đề chính thức hiện hành:** 600

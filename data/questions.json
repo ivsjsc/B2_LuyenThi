@@ -292,10 +292,10 @@
     "options": [
       "Người điều khiển xe cơ giới, người điều khiển xe thô sơ.",
       "Người điều khiển xe máy chuyên dùng tham gia giao thông đường bộ.",
-      "Cảý 1 vàý2"
+      "Cả ý 1 và ý 2."
     ],
     "correctIndex": 2,
-    "explanation": "Người điều khiển phương tiện gồm cả xe cơ giới và xe máy. chuyên dùng.",
+    "explanation": "Người điều khiển phương tiện tham gia giao thông đường bộ gồm người điều khiển xe cơ giới, xe thô sơ và xe máy chuyên dùng; vì vậy chọn cả ý 1 và ý 2.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -4534,7 +4534,7 @@
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
-    "explanation": "Cả ÿ 1 và ý 2 đều đúng. Bởi vì không thể tự do trả khách theo yêu cầu được.",
+    "explanation": "Cả ý 1 và ý 2 đều đúng. Người lái xe kinh doanh vận tải khách phải kiểm tra điều kiện an toàn của xe, hàng hóa trước khi khởi hành và đóng cửa lên xuống trước, trong khi xe chạy.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -5692,11 +5692,11 @@
     "number": 218,
     "question": "Khi quay đầu xe, người lái xe cần phải quan sát và thực hiện các thao tác nào để đảm bảo an toàn giao thông?",
     "options": [
-      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu;",
-      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu;"
+      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu; lựa chọn quỹ đạo quay đầu xe cho thích hợp; quay đầu xe với tốc độ thấp; thường xuyên báo tín hiệu để người và các phương tiện xung quanh biết; nếu quay đầu xe ở nơi nguy hiểm thì đưa đầu xe về phía nguy hiểm, đuôi xe về phía an toàn.",
+      "Quan sát biển báo hiệu để biết nơi được phép quay đầu; quan sát kỹ địa hình nơi chọn để quay đầu; lựa chọn quỹ đạo quay đầu xe; quay đầu xe với tốc độ tối đa; thường xuyên báo tín hiệu để người và các phương tiện xung quanh biết; nếu quay đầu xe ở nơi nguy hiểm thì đưa đuôi xe về phía nguy hiểm và đầu xe về phía an toàn."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Khi quay đầu ở nơi nguy hiểm, đưa đầu xe về phía nguy hiểm và đuôi xe về phía an toàn.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -5717,13 +5717,13 @@
     "number": 219,
     "question": "Khi tránh nhau trên đường hẹp, người lái xe cần phải chú ý những điểm nào để đảm bảo an toàn giao thông?",
     "options": [
-      "Không nên đi cố vào đường hẹp; xe đi ở phía sườn núi nên dừng lại trước để nhường đường; khi dừng",
+      "Không nên đi cố vào đường hẹp; xe đi ở phía sườn núi nên dừng lại trước để nhường đường; khi dừng xe nhường đường phải đỗ ngay ngắn.",
       "Trong khi tránh nhau không nên đổi số; khi tránh nhau ban đêm, phải tắt đèn pha bật đèn cốt.",
       "Khi tránh nhau ban đêm, phải thường xuyên bật đèn pha tắt đèn cốt.",
       "Cả ý 1 và ý 2."
     ],
     "correctIndex": 3,
-    "explanation": "Cả ÿ 1 và ý 2 đều đúng. Ý 3 tránh nhau ban đêm bật đèn pha là sai",
+    "explanation": "Cả ý 1 và ý 2 đều đúng. Khi tránh nhau ban đêm phải tắt đèn pha, bật đèn cốt; không bật đèn pha liên tục.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
@@ -5898,10 +5898,10 @@
     "options": [
       "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi",
       "Tăng ga, tăng số để hai bánh xe trước và bánh xe sau vượt qua khỏi rãnh và chạy bình thường.",
-      "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh, tăng ga cho hai bánh xe trước vượt lên khỏi"
+      "Gài số một (1) và từ từ cho hai bánh xe trước xuống rãnh; tăng ga cho hai bánh xe trước vượt lên khỏi rãnh; tiếp tục để bánh xe sau từ từ xuống rãnh rồi tăng dần ga cho xe ô tô lên khỏi rãnh."
     ],
     "correctIndex": 2,
-    "explanation": "Điều khiển xe số tay qua rãnh lớn thì gài số một (1), và không tâng số cho đến khi qua khỏi rãnh.",
+    "explanation": "Điều khiển xe số tay qua rãnh lớn thì gài số một (1), và không tăng số cho đến khi qua khỏi rãnh.",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",

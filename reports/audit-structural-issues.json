@@ -1,20 +1,145 @@
 [
   {
-    "id": 27,
-    "question": "Khi lái xe trên đường, người lái xe cẳn quan sát và bảo đảm ",
+    "id": 2,
+    "question": "“Làn đường” là gì?",
     "optionCount": 3,
-    "correctIndex": 2,
+    "correctIndex": 1,
     "issues": [
-      "Opt 2 leaked from explanation: \"Không vượt quả tốc đô cho phép....\""
+      "Opt 1 truncated (ends with \" đủ cho xe chạy\")"
     ]
   },
   {
-    "id": 35,
-    "question": "Việc sản xuất, mua bán, sử dụng biển số xe cơ giới, xe máy c",
+    "id": 3,
+    "question": "Khái niệm “Khổ giới hạn đường bộ” được hiểu như thế nào là đ",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" phả, hằm đường\")",
+      "Opt 2 truncated (ends with \"ng bộ để các xe\")"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Trong các khái niệm dưới đây, “dải phân cách” được hiểu như ",
     "optionCount": 3,
     "correctIndex": 2,
     "issues": [
-      "Opt 2 leaked from explanation: \"Nghiêm cấm sản xuất, mua bản, sử dụng tr...\""
+      "Opt 2 truncated (ends with \"ặc để phân chia\")"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Người lái xe được hiểu như thế nào trong các khái niệm dưới ",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"hiển xe cơ giới\")"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Khái niệm “phương tiện giao thông cơ giới đường bộ” được hiể",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \" dùng cho người\")",
+      "Opt 1 truncated (ends with \"mô tô hai bánh;\")"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Khái niệm “phương tiện giao thông thô sơ đường bộ” được hiểu",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \"huyết tật và xe\")"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Khái niệm “người điều khiển giao thông” được hiểu như thế nà",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 truncated (ends with \"ông, nơi ùn tắc\")",
+      "Opt 3 truncated (ends with \"cầu đường bộ đi\")",
+      "Opt 1 starts with lowercase: \"tại cầu đường bộ đi chung với ...\""
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Trong các khái niệm dưới đây khái niệm “dừng xe” được hiểu n",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"gười lên, xuống\")",
+      "Opt 1 truncated (ends with \"cản thiết đủ để\")",
+      "Opt 2 truncated (ends with \" lần vận chuyển\")"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Khái niệm “đỗ xe” được hiểu như thế nào là đúng quy tắc giao",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"an cản thiết đủ\")"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Khái niệm “đường cao tốc” được hiểu như thế nào là đúng?",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"y định của Luật\")",
+      "Opt 1 truncated (ends with \"này xe không đi\")",
+      "Opt 2 truncated (ends with \" thời gian hành\")"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Hành vi nào dưới đây bị nghiêm cấm?",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \" trên đường phố\")"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Người điều khiển xe ô tô, mô tô, máy kéo trên đường mà trong",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 2 truncated (ends with \"g tiện tham gia\")"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Phương tiện giao thông đường bộ di chuyển với tốc độ thắp hơ",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 starts with lowercase: \"bi về phía bên trái....\""
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Người lái xe không được quay đầu xe trong các trường hợp nào",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \"ng quốc lộ, tại\")"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Bạn đang lái xe trong khu dân cư, có đông xe qua lại, néu mu",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 starts with lowercase: \"bi tiếp đến điểm giao cắt gần ...\""
     ]
   },
   {
@@ -23,16 +148,103 @@
     "optionCount": 4,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Buông cả hai tay; sử dụng xe để kéo, đẩy...\""
+      "Opt 0 truncated (ends with \"a xe quệt xuống\")"
     ]
   },
   {
-    "id": 79,
-    "question": "Việc sát hạch cắp giấy phép lái xe ô tô phải thực hiện ở đâu",
+    "id": 62,
+    "question": "Người có giấy phép lái xe mô tô hạng A2 được phép điều khiển",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 truncated (ends with \"iấy phép lái xe\")"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Người có giấy phép lái xe hạng D được điều khiển loại xe nào",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"éo có trọng tải\")",
+      "Opt 2 truncated (ends with \"y định cho giấy\")"
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Người có giấy phép lái xe hạng E được điều khiển loại xe nào",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"y định cho giấy\")",
+      "Opt 2 truncated (ends with \"y định cho giấy\")"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Người có giấy phép lái xe hạng FE được điều khiển loại xe nà",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" các loại xe: ô\")",
+      "Opt 1 truncated (ends with \"o sơ mi rơ moóc\")"
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Khi tập lái xe ô tô, người tập lái xe phải thực hiện các điề",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 2 truncated (ends with \" hiệu lực, giấy\")"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Khi dạy thực hành lái xe, giáo viên phải mang theo các loại ",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"thuật và bảo vệ\")"
+    ]
+  },
+  {
+    "id": 78,
+    "question": "Xe ô tô tập lái phải đảm bảo các điều kiện gì dưới đây?",
     "optionCount": 3,
     "correctIndex": 2,
     "issues": [
-      "Opt 2 leaked from explanation: \"Tại các trung tâm sát hạch lái xe có đủ ...\""
+      "Opt 1 truncated (ends with \"chứng nhận kiểm\")"
+    ]
+  },
+  {
+    "id": 80,
+    "question": "Khi điều khiển xe chạy trên đường, người lái xe phải mang th",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \", giấy phép lưu\")",
+      "Opt 1 truncated (ends with \"n kiểm tra chất\")",
+      "Opt 2 truncated (ends with \"t và bảo vệ môi\")"
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Khi gặp hiệu lệnh như dưới đây của cảnh sát giao thông thì n",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 2 truncated (ends with \"các hướng; giao\")",
+      "Opt 3 truncated (ends with \"ao thông ở phía\")"
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Khi gặp hiệu lệnh như dưới đây của cảnh sát giao thông thì n",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"g khác cẳn phải\")"
     ]
   },
   {
@@ -41,9 +253,20 @@
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 0 leaked from explanation: \"Phải cho xe đi trong một làn đường, chỉ ...\"",
-      "Opt 1 leaked from explanation: \"Phải cho xe đi trong một làn đường và ch...\"",
-      "Opt 2 leaked from explanation: \"Phải cho xe đi trong một làn đường, khi ...\""
+      "Opt 0 truncated (ends with \"; khi cằn thiết\")",
+      "Opt 1 truncated (ends with \"hép; khi chuyển\")",
+      "Opt 2 truncated (ends with \"hải quan sát xe\")"
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Trên đường một chiều có vạch kẻ phân làn đường, xe thô sơ và",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \" trên làn đường\")",
+      "Opt 1 truncated (ends with \"ùng đi trên làn\")",
+      "Opt 2 truncated (ends with \" chuyên dùng đi\")"
     ]
   },
   {
@@ -52,7 +275,20 @@
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Người điều khiển phương tiện phía trước ...\""
+      "Opt 1 truncated (ends with \"n đường xe chạy\")",
+      "Opt 2 truncated (ends with \"phía trước hoặc\")"
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Khi tránh xe đi ngược chiều, các xe phải nhường đường như th",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"hơn phải vào vị\")",
+      "Opt 1 truncated (ends with \"phía trước phải\")",
+      "Opt 2 truncated (ends with \"phía trước phải\")",
+      "Opt 3 truncated (ends with \"ua đường hẹp và\")"
     ]
   },
   {
@@ -65,30 +301,100 @@
     ]
   },
   {
-    "id": 99,
-    "question": "Trên đoạn đường bộ giao nhau cùng mức với đường sắt, cầu đườ",
-    "optionCount": 3,
-    "correctIndex": 2,
-    "issues": [
-      "Opt 2 leaked from explanation: \"Phương tiện giao thông đường sắt....\""
-    ]
-  },
-  {
-    "id": 109,
-    "question": "Người ngồi trên xe mô tô 2 bánh, xe gắn máy phải đội mũ bảo ",
-    "optionCount": 3,
+    "id": 101,
+    "question": "Người lái xe phải làm gì khi điều khiển xe vào đường cao tốc",
+    "optionCount": 2,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Khi tham gia giao thông đường bộ....\""
+      "Opt 1 truncated (ends with \"o dòng xe ở làn\")"
     ]
   },
   {
-    "id": 114,
-    "question": "Khi gặp một đoàn xe, một đoàn xe tang hay gặp một đoàn người",
+    "id": 102,
+    "question": "Trên đường cao tốc, người lái xe phải dừng xe, đỗ xe như thế",
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Không được cắt ngang qua đoàn người, đoà...\""
+      "Opt 0 truncated (ends with \"ng, đỗ xe ở nơi\")"
+    ]
+  },
+  {
+    "id": 104,
+    "question": "Người điều khiên phương tiện tham gia giao thông trong hẳm đ",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" sáng báo hiệu;\")",
+      "Opt 1 truncated (ends with \"àn đường và chỉ\")"
+    ]
+  },
+  {
+    "id": 105,
+    "question": "Xe quá tải trọng, quá khổ giới hạn tham gia giao thông cản t",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"c biện pháp bắt\")"
+    ]
+  },
+  {
+    "id": 107,
+    "question": "Xe kéo rơ moóc khi tham gia giao thông phải tuân thủ điều ki",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"hãm có hiệu lực\")",
+      "Opt 1 truncated (ends with \"hệ thống hãm có\")"
+    ]
+  },
+  {
+    "id": 108,
+    "question": "Xe ô tô kéo xe khác thế nào là đúng quy tắc giao thông?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ạy được và phải\")",
+      "Opt 1 truncated (ends with \"ược và phải đảm\")",
+      "Opt 2 truncated (ends with \"ược và hệ thống\")"
+    ]
+  },
+  {
+    "id": 110,
+    "question": "Người điều khiển xe mô tô hai bánh, xe gắn máy được phép chờ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 truncated (ends with \"Cả ở 1 và ứ 2\")"
+    ]
+  },
+  {
+    "id": 111,
+    "question": "Người điều khiển xe mô tô hai bánh, xe gắn máy không được th",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" động, thiết bị\")",
+      "Opt 1 truncated (ends with \"p giải người có\")"
+    ]
+  },
+  {
+    "id": 113,
+    "question": "Người lái xe phải giảm tốc độ thắp hơn tốc độ tối đa cho phé",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"n hướng xe chạy\")",
+      "Opt 1 truncated (ends with \"ông dân cư, khu\")"
+    ]
+  },
+  {
+    "id": 115,
+    "question": "Tại ngã ba hoặc ngã tư không có đảo an toàn, người lái xe ph",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"g đường; nhường\")",
+      "Opt 1 truncated (ends with \" bộ sang đường;\")"
     ]
   },
   {
@@ -97,52 +403,328 @@
     "optionCount": 4,
     "correctIndex": 3,
     "issues": [
-      "Opt 3 leaked from explanation: \"Cả ý 1 và ý 3. thích đáp án: Không được ...\""
+      "Opt 3 truncated (ends with \"g tốc hoặc phát\")"
     ]
   },
   {
-    "id": 118,
-    "question": "Khi lái xe trên đường vắng mà cảm thấy buôn ngủ, người lái x",
+    "id": 120,
+    "question": "Người lái xe mô tô xử lý như thế nào khi cho xe mô tô phía s",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"n đường xe chạy\")",
+      "Opt 1 truncated (ends with \"rở ngại đối với\")",
+      "Opt 2 truncated (ends with \"n đường xe chạy\")"
+    ]
+  },
+  {
+    "id": 121,
+    "question": "Khi xe ô tô bị hỏng tại vị trí giao nhau giữa đường bộ và đư",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" cho người điều\")"
+    ]
+  },
+  {
+    "id": 122,
+    "question": "Trong các trường hợp dưới đây, để đảm bảo an toàn khi tham g",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \" động, thiết bị\")"
+    ]
+  },
+  {
+    "id": 123,
+    "question": "Đường bộ trong khu vực đông dân cư gồm những đoạn đường nào ",
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Quan sát và dừng xe tại nơi quy định; ng...\""
+      "Opt 0 truncated (ends with \"a giao thông và\")",
+      "Opt 2 truncated (ends with \"g tiện tham gia\")"
     ]
   },
   {
-    "id": 147,
-    "question": "Khi điều khiển phương tiện tham gia giao thông, những hành v",
+    "id": 131,
+    "question": "Trên đường bộ ngoài khu vực đông dân cư, đường đôi có dải ph",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" trộn bê tông);\")"
+    ]
+  },
+  {
+    "id": 143,
+    "question": "Tại các điểm giao cắt giữa đường bộ và đường sắt, quyền ưu t",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 3 starts with lowercase: \"tô, mô tô và xe máy chuyên dùn...\""
+    ]
+  },
+  {
+    "id": 148,
+    "question": "Người lái xe phải nhanh chóng giảm tốc độ, tránh hoặc dừng l",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 truncated (ends with \"cấp có tín hiệu\")"
+    ]
+  },
+  {
+    "id": 154,
+    "question": "Người điều khiển phương tiện tham gia giao thông đường bộ ph",
     "optionCount": 3,
     "correctIndex": 2,
     "issues": [
-      "Opt 2 leaked from explanation: \"Lạng lách, đánh võng trên đường bộ....\""
+      "Opt 0 truncated (ends with \"m dừng đỗ xe có\")",
+      "Opt 1 truncated (ends with \"iao thông, trạm\")",
+      "Opt 2 truncated (ends with \"Cả ý 1 và ý2\")"
     ]
   },
   {
-    "id": 198,
-    "question": "Trên làn đường dành cho ô tô có vũng nước lớn, có nhiều ngườ",
+    "id": 156,
+    "question": "Khi tham gia giao thông trên đường cao tốc, người lái xe, ng",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ng trên các làn\")",
+      "Opt 1 truncated (ends with \"ng trên các làn\")",
+      "Opt 2 truncated (ends with \"ng trên các làn\")"
+    ]
+  },
+  {
+    "id": 157,
+    "question": "Theo Luật Giao thông đường bộ, tín hiệu đèn giao thông gồm 3",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ỏ - Vàng - Xanh\")"
+    ]
+  },
+  {
+    "id": 158,
+    "question": "Tại nơi đường giao nhau, khi đèn điều khiển giao thông có tí",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"á gắn vạch dừng\")"
+    ]
+  },
+  {
+    "id": 160,
+    "question": "Khi tham gia giao thông trên đường cao tốc, người điều khiển",
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Giảm tốc độ cho xe chạy chậm qua vũng nư...\""
+      "Opt 2 truncated (ends with \"đảm bảo an toàn\")"
     ]
   },
   {
-    "id": 199,
-    "question": "Người lái xe cố tình không phân biệt làn đường, vạch phân là",
+    "id": 164,
+    "question": "Trên đường bộ, người lái xe ô tô có được phép dừng xe, đỗ xe",
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Là thiếu văn hóa giao thông....\""
+      "Opt 0 truncated (ends with \"Được phép\")",
+      "Opt 1 truncated (ends with \"Không được phép\")",
+      "Opt 2 truncated (ends with \" khi đường vắng\")"
     ]
   },
   {
-    "id": 200,
-    "question": "Khi sơ cứu người bị tai nạn giao thông đường bộ, có vết thươ",
+    "id": 165,
+    "question": "Người điều khiển xe mô tô phải giảm tốc độ và hết sức thận t",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 2 truncated (ends with \", vòng liên tục\")"
+    ]
+  },
+  {
+    "id": 167,
+    "question": "Người lái xe khách, xe buýt cẳn thực hiện những nhiệm vụ gì ",
     "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"công; thực hiện\")",
+      "Opt 1 truncated (ends with \"ân công để tiết\")"
+    ]
+  },
+  {
+    "id": 169,
+    "question": "Trong hoạt động vận tài khách, những hành vi nào dưới đây bị",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 truncated (ends with \"ụ ngoài ý muốn;\")"
+    ]
+  },
+  {
+    "id": 172,
+    "question": "Người lái xe khách phải chấp hành những quy định nào dưới đâ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"lý hoặc để hành\")",
+      "Opt 1 truncated (ends with \"h hưởng đến sức\")"
+    ]
+  },
+  {
+    "id": 175,
+    "question": "Hành khách có các quyền gì khi đi trên xe ô tô vận tải khách",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" lượng vận tải;\")"
+    ]
+  },
+  {
+    "id": 176,
+    "question": "Hành khách có các nghĩa vụ gì khi đi trên xe ô tô vận tải hà",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" xuất phát đúng\")"
+    ]
+  },
+  {
+    "id": 178,
+    "question": "Người kinh doanh vận tải hàng hóa có các nghĩa vụ gì dưới đâ",
+    "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Thực hiện cằm máu không trực tiếp (chặn ...\""
+      "Opt 0 truncated (ends with \" hàng theo điều\")",
+      "Opt 1 truncated (ends with \"g quá trình vận\")"
+    ]
+  },
+  {
+    "id": 179,
+    "question": "Người thuê vận tải hàng hóa có các quyền hạn gì dưới đây?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"p đồng; yêu cầu\")",
+      "Opt 1 truncated (ends with \"êu cầu; yêu cầu\")"
+    ]
+  },
+  {
+    "id": 180,
+    "question": "Người thuê vận tải hàng hóa có các nghĩa vụ gì dưới đây?",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" kinh doanh vận\")",
+      "Opt 2 truncated (ends with \"o người lái xe;\")",
+      "Opt 3 truncated (ends with \"VIENPHAPLUAT.vn\")",
+      "Opt 1 starts with lowercase: \"tải; đóng gói hàng hóa đúng qu...\""
+    ]
+  },
+  {
+    "id": 181,
+    "question": "Người nhận hàng có các quyền gì dưới đây?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"đương khác; yêu\")",
+      "Opt 1 truncated (ends with \"hiệt hại do mắt\")"
+    ]
+  },
+  {
+    "id": 182,
+    "question": "Người nhận hàng có các nghĩa vụ gì dưới đây?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 1 truncated (ends with \" nhận hàng hóa;\")"
+    ]
+  },
+  {
+    "id": 184,
+    "question": "Việc vận chuyển động vật sống phải tuân theo những quy định ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"tải để chăm sóc\")",
+      "Opt 1 truncated (ends with \" của người kinh\")"
+    ]
+  },
+  {
+    "id": 186,
+    "question": "Trong đô thị, người lái xe buýt, xe chở hàng phải thực hiện ",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"gười lái xe chở\")",
+      "Opt 1 truncated (ends with \"khách, chủ hàng\")"
+    ]
+  },
+  {
+    "id": 190,
+    "question": "Hình nào dưới đây biểu hiện hàng chuyên chở dễ vỡ phải cắn t",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"Hình 1\")",
+      "Opt 1 truncated (ends with \"Hình 2\")"
+    ]
+  },
+  {
+    "id": 193,
+    "question": "Người hành nghề lái xe khi thực hiện tốt việc rèn luyện, nân",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 1 truncated (ends with \"VIENPHAPLUAT.vn\")",
+      "Opt 2 truncated (ends with \"Cả ý 1 và ý 2\")"
+    ]
+  },
+  {
+    "id": 194,
+    "question": "Người lái xe vận tải hàng hóa cản thực hiện những nhiệm vụ g",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" trong việc vận\")",
+      "Opt 1 truncated (ends with \" trong việc vận\")"
+    ]
+  },
+  {
+    "id": 195,
+    "question": "Người lái xe kinh doanh vận tải cần thực hiện những công việ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 1 truncated (ends with \"hành khách như:\")"
+    ]
+  },
+  {
+    "id": 196,
+    "question": "Người lái xe và nhân viên phục vụ trên xe ô tô vận tải hành ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \" thật nhanh khi\")",
+      "Opt 2 truncated (ends with \", vệ sinh trong\")"
+    ]
+  },
+  {
+    "id": 197,
+    "question": "Khái niệm về văn hóa giao thông được hiểu như thế nào là đún",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \" nhiệm với cộng\")",
+      "Opt 1 truncated (ends with \"xảy ra khi tham\")"
+    ]
+  },
+  {
+    "id": 201,
+    "question": "Người lái xe có văn hóa khi tham gia giao thông phải đáp ứng",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 1 truncated (ends with \"trẻ em và người\")"
     ]
   },
   {
@@ -151,7 +733,9 @@
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Chắp hành quy định về tốc độ, đèn tín hi...\""
+      "Opt 0 truncated (ends with \" chỉ đội mũ bảo\")",
+      "Opt 1 truncated (ends with \" chấp hành hiệu\")",
+      "Opt 2 truncated (ends with \"Cảý 1 và ý2\")"
     ]
   },
   {
@@ -160,7 +744,9 @@
     "optionCount": 3,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Điều khiển xe đi bên phải theo chiều đi ...\""
+      "Opt 0 truncated (ends with \"ịnh; đội mũ bảo\")",
+      "Opt 1 truncated (ends with \" gia giao thông\")",
+      "Opt 2 truncated (ends with \"đội mũ bảo hiểm\")"
     ]
   },
   {
@@ -169,7 +755,19 @@
     "optionCount": 3,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Điều khiển xe đi bên phải theo chiều đi ...\""
+      "Opt 0 truncated (ends with \" định; dừng, đỗ\")",
+      "Opt 1 truncated (ends with \" xe ở nơi thuận\")",
+      "Opt 2 truncated (ends with \"ượu, bia thì có\")"
+    ]
+  },
+  {
+    "id": 205,
+    "question": "Người có văn hóa giao thông khi điều khiển xe cơ giới tham g",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"uy định về chất\")",
+      "Opt 1 truncated (ends with \"nộp phí sử dụng\")"
     ]
   },
   {
@@ -178,36 +776,143 @@
     "optionCount": 3,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Đặt các biển cảnh báo hoặc vật báo hiệu ...\"",
-      "Opt 1 leaked from explanation: \"Đặt các biển cảnh báo hoặc vật báo hiệu ...\""
+      "Opt 0 truncated (ends with \"tai nạn để cảnh\")",
+      "Opt 1 truncated (ends with \"o; kiểm tra khả\")"
     ]
   },
   {
-    "id": 212,
-    "question": "Trong đoạn đường hai chiều tại khu đông dân cư đang ùn tắc, ",
+    "id": 207,
+    "question": "Khi xảy ra tai nạn giao thông, có người bị thương nghiêm trọ",
     "optionCount": 3,
-    "correctIndex": 2,
+    "correctIndex": 0,
     "issues": [
-      "Opt 2 leaked from explanation: \"Kiên nhẫn tuân thủ hướng dẫn của người đ...\""
+      "Opt 0 truncated (ends with \"n thi hành pháp\")"
     ]
   },
   {
-    "id": 213,
-    "question": "Trên đường đang xây ra ùn tắc những hành vi nào sau đây là t",
-    "optionCount": 4,
-    "correctIndex": 3,
+    "id": 211,
+    "question": "Khi xảy ra tai nạn giao thông, những hành vi nào dưới đây bị",
+    "optionCount": 3,
+    "correctIndex": 0,
     "issues": [
-      "Opt 3 leaked from explanation: \"Tắt cả các ÿ nêu trên....\""
+      "Opt 1 truncated (ends with \"VIENPHAPLUAT.vn\")"
     ]
   },
   {
-    "id": 218,
-    "question": "Khi quay đầu xe, người lái xe cần phải quan sát và thực hiện",
+    "id": 215,
+    "question": "Khi vào số để khởi hành xe ô tô có số tự động, người lái xe ",
     "optionCount": 2,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Quan sát biển báo hiệu để biết nơi được ...\"",
-      "Opt 1 leaked from explanation: \"Quan sát biển báo hiệu để biết nơi được ...\""
+      "Opt 1 truncated (ends with \"ố không rồi mới\")"
+    ]
+  },
+  {
+    "id": 216,
+    "question": "Khi nh hệ thống phanh dừng cơ khí điều khiển bằng tay (phanh",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"t cứng phải đây\")",
+      "Opt 1 truncated (ends with \"khóa hãm bị kẹt\")",
+      "Opt 2 truncated (ends with \"t cứng phải đẩy\")"
+    ]
+  },
+  {
+    "id": 217,
+    "question": "Khi khởi hành ô tô sử dụng hộp số cơ khí trên đường bằng, ng",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"n) và giữ trong\")",
+      "Opt 1 truncated (ends with \" phanh tay, báo\")"
+    ]
+  },
+  {
+    "id": 220,
+    "question": "Khi điều khiển ô tô lên dốc cao, người lái xe cần thực hiện ",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"i tăng ga để xe\")",
+      "Opt 1 truncated (ends with \"chậm, đi sát về\")"
+    ]
+  },
+  {
+    "id": 222,
+    "question": "Khi xuống dốc, muốn dừng xe, người lái xe cẳn thực hiện các ",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"hơn lúc dừng xe\")",
+      "Opt 1 truncated (ends with \"hơn lúc dừng xe\")"
+    ]
+  },
+  {
+    "id": 223,
+    "question": "Khi điều khiển xe trên đường vòng người lái xe cần phải làm ",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ần thiết, về số\")",
+      "Opt 1 truncated (ends with \"nhanh chóng qua\")"
+    ]
+  },
+  {
+    "id": 224,
+    "question": "Khi điều khiển xe ô tô rẽ phải ở chỗ đường giao nhau, người ",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \" giảm tốc độ và\")",
+      "Opt 2 truncated (ends with \"ều khiển xe bám\")"
+    ]
+  },
+  {
+    "id": 225,
+    "question": "Khi điều khiên xe ô tô rẽ trái ở chỗ đường giao nhau, người ",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ng; quan sát an\")",
+      "Opt 1 truncated (ends with \"g qua chỗ đường\")"
+    ]
+  },
+  {
+    "id": 226,
+    "question": "Khi điều khiển xe sử dụng hộp số cơ khí vượt qua rãnh lớn cắ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"c vượt lên khỏi\")"
+    ]
+  },
+  {
+    "id": 227,
+    "question": "Khi điều khiển xe qua đường sắt, người lái xe cần phải thực ",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 1 truncated (ends with \"sát nếu thầy đủ\")"
+    ]
+  },
+  {
+    "id": 228,
+    "question": "Khi điều khiển xe ô tô tự đổ, người lái xe cần chú ý những đ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \" không gây hiện\")",
+      "Opt 2 truncated (ends with \"anh tay; sau đó\")"
+    ]
+  },
+  {
+    "id": 229,
+    "question": "Khi điều khiển xe tăng số, người lái xe cần chú ý những điểm",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"c động tác phải\")"
     ]
   },
   {
@@ -216,7 +921,52 @@
     "optionCount": 2,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Không được nhìn xuống buồng lái, cằn phả...\""
+      "Opt 1 leaked from explanation: \"Không được nhìn xuống buồng lái, cằn phả...\"",
+      "Opt 0 truncated (ends with \" thắp, phối hợp\")",
+      "Opt 1 truncated (ends with \"c động tác phải\")"
+    ]
+  },
+  {
+    "id": 232,
+    "question": "Khi điều khiển ô tô qua đoạn đường ngập nước, người lái xe c",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"ô vượt qua đoạn\")",
+      "Opt 1 truncated (ends with \"tay lái để ô tô\")",
+      "Opt 2 truncated (ends with \"ữ đều ga và giữ\")"
+    ]
+  },
+  {
+    "id": 233,
+    "question": "Khi điều khiển ô tô tới gần xe chạy ngược chiều vào ban đêm,",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" ngược chiều mà\")",
+      "Opt 1 truncated (ends with \" ngược chiều mà\")",
+      "Opt 2 truncated (ends with \"iều để tránh xe\")"
+    ]
+  },
+  {
+    "id": 234,
+    "question": "Khi điều khiển xe ô tô trên đường trơn cần chú ý những điểm ",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"ều ga, đánh lái\")",
+      "Opt 1 truncated (ends with \"ặc 1, 2 đối với\")"
+    ]
+  },
+  {
+    "id": 236,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hồ xuất hiện ký hiệ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"nh tay đang hãm\")",
+      "Opt 1 truncated (ends with \"Thiếu dầu phanh\")",
+      "Opt 3 truncated (ends with \"i trơn bị thiếu\")"
     ]
   },
   {
@@ -225,16 +975,46 @@
     "optionCount": 4,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Cửa xe đóng chưa chặt; hoặc có cửa xe ch...\""
+      "Opt 2 truncated (ends with \"i trơn bị thiếu\")",
+      "Opt 3 truncated (ends with \"Cả ý 2 và 3\")"
     ]
   },
   {
-    "id": 240,
-    "question": "Trong các loại nhiên liệu dưới đây, loại nhiên liệu nào giảm",
+    "id": 238,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hò xuắt hiện ký hiệ",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"nh tay đang hãm\")",
+      "Opt 2 truncated (ends with \" người ngồi ghế\")"
+    ]
+  },
+  {
+    "id": 241,
+    "question": "Các biện pháp tiết kiệm nhiên liệu khi chạy xe?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 1 truncated (ends with \"đường và mật độ\")",
+      "Opt 2 truncated (ends with \"Cảý 1và2\")"
+    ]
+  },
+  {
+    "id": 243,
+    "question": "Khi lái xe ô tô qua đường sắt không có rào chắn, không có ng",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \"số cao, tăng ga\")"
+    ]
+  },
+  {
+    "id": 244,
+    "question": "Khi lái xe ô tô qua đường sắt không có rào chắn, không có ng",
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Xăng sinh học và khí sinh học....\""
+      "Opt 2 truncated (ends with \"ng ga để cho xe\")"
     ]
   },
   {
@@ -243,16 +1023,54 @@
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Giảm tốc độ, chạy cách xa xe trước với k...\""
+      "Opt 2 truncated (ends with \" giảm tốc độ. _\")"
     ]
   },
   {
-    "id": 250,
-    "question": "Để đạt được hiệu quả phanh cao nhất, người lái xe mô tô phải",
+    "id": 252,
+    "question": "Khi điều khiển ô tô gặp mưa to hoặc sương mù, người lái xe p",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \" để có thể quan\")"
+    ]
+  },
+  {
+    "id": 253,
+    "question": "Điều khiển xe ô tô trong trời mưa, người lái xe phải xử lý n",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ánh vô lãng đột\")"
+    ]
+  },
+  {
+    "id": 255,
+    "question": "Điều khiển xe ô tô trong khu vực đông dân cư cần lưu ý điều ",
     "optionCount": 3,
     "correctIndex": 2,
     "issues": [
-      "Opt 2 leaked from explanation: \"Giảm hết ga; sử dụng đồng thời cả phanh ...\""
+      "Opt 0 truncated (ends with \"ách an toàn với\")"
+    ]
+  },
+  {
+    "id": 256,
+    "question": "Khi điều khiển xe ô tô nhập vào đường cao tốc người lái xe c",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \"thì tăng tốc độ\")",
+      "Opt 2 truncated (ends with \"chạy trên đường\")"
+    ]
+  },
+  {
+    "id": 257,
+    "question": "Khi điều khiển xe ô tô ra khỏi đường cao tốc người lái xe cầ",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"giao thông phía\")",
+      "Opt 1 truncated (ends with \"ượt qua \"Lối ra\")"
     ]
   },
   {
@@ -261,52 +1079,125 @@
     "optionCount": 2,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Nhả bàn đạp ga, vẻ số thắp (sử dụng số L...\""
+      "Opt 0 truncated (ends with \"hợp để giảm tốc\")"
     ]
   },
   {
-    "id": 265,
-    "question": "Khi điều khiến xe mô tô quay đầu người lái xe cẳn thực hiện ",
+    "id": 261,
+    "question": "Khi đi từ đường nhánh ra đường chính, người lái xe phải xử l",
     "optionCount": 4,
-    "correctIndex": 3,
-    "issues": [
-      "Opt 3 leaked from explanation: \"Tất cả các ý nêu trên....\""
-    ]
-  },
-  {
-    "id": 267,
-    "question": "Gương chiếu hậu của xe mô tô hai bánh, có tác dụng gì trong ",
-    "optionCount": 4,
-    "correctIndex": 2,
-    "issues": [
-      "Opt 2 leaked from explanation: \"Để quan sát an toàn phía sau cả bên trái...\""
-    ]
-  },
-  {
-    "id": 268,
-    "question": "Để đảm bảo an toàn khi tham gia giao thông, người ¡ xe lái x",
-    "optionCount": 4,
-    "correctIndex": 2,
-    "issues": [
-      "Opt 2 leaked from explanation: \"Tăng ga từ từ, giảm ga thật nhanh....\""
-    ]
-  },
-  {
-    "id": 269,
-    "question": "Kỹ thuật cơ bản để giữ thăng bằng khi điều khiến xe mô tô đi",
-    "optionCount": 3,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Đứng thẳng trên giá gác chân lái sau đó ...\""
+      "Opt 2 truncated (ends with \"ờng, xe có kích\")",
+      "Opt 3 starts with lowercase: \"thước nhỏ hơn thì tăng tốc độ ...\""
+    ]
+  },
+  {
+    "id": 264,
+    "question": "Người ngồi trên ô tô cẳn thực hiện những thao tác mở cửa như",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \"ửa; mở cánh cửa\")"
+    ]
+  },
+  {
+    "id": 271,
+    "question": "Xe ð tô tham gia giao thông đường bộ phải bảo đảm các quy đị",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"ười điều khiển;\")",
+      "Opt 1 truncated (ends with \"đủ bộ phận giảm\")"
     ]
   },
   {
     "id": 277,
     "question": "Mục đích của bảo dưỡng thường xuyên đối với xe ô tô có tác d",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"ảm cường độ hao\")",
+      "Opt 1 truncated (ends with \"ữ gìn được hình\")",
+      "Opt 2 starts with lowercase: \"thức bên ngoài....\""
+    ]
+  },
+  {
+    "id": 278,
+    "question": "Trong các nguyên nhân nêu dưới đây, nguyên nhân nào làm động",
     "optionCount": 3,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Kiểm tra tình trạng kỹ thuật của xe....\""
+      "Opt 2 truncated (ends with \"hông có tia lửa\")"
+    ]
+  },
+  {
+    "id": 280,
+    "question": "Dây đai an toàn lắp trên ô tô phải đảm bảo yêu câu an toàn k",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ng tự mở, không\")",
+      "Opt 1 truncated (ends with \"ng tự mở, không\")"
+    ]
+  },
+  {
+    "id": 281,
+    "question": "Thế nào là động cơ 4 kỳ?",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"ện 2 (hai) hành\")",
+      "Opt 1 truncated (ends with \"ện 4 (bốn) hành\")"
+    ]
+  },
+  {
+    "id": 282,
+    "question": "Công dụng của hệ thống bôi trơn đối với động cơ ô tô?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"ác chỉ tiết của\")"
+    ]
+  },
+  {
+    "id": 285,
+    "question": "Hãy nêu công dụng của động cơ ô tô?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \"chủ động tạo ra\")"
+    ]
+  },
+  {
+    "id": 287,
+    "question": "Hãy nêu công dụng ly hợp (côn) của xe ô tô?",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"à góc lệch trục\")",
+      "Opt 2 truncated (ends with \"ủ động của ô tô\")"
+    ]
+  },
+  {
+    "id": 288,
+    "question": "Hãy nêu công dụng hộp số của ô tô?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"e chủ động quay\")",
+      "Opt 2 truncated (ends with \" cơ đến bánh xe\")"
+    ]
+  },
+  {
+    "id": 291,
+    "question": "Đèn phanh trên xe mô tô có tác dụng gì?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"oặc giảm tốc để\")",
+      "Opt 1 truncated (ends with \"ể tránh va chạm\")",
+      "Opt 2 truncated (ends with \"Cả ý 1 và ý2\")"
     ]
   },
   {
@@ -315,25 +1206,54 @@
     "optionCount": 4,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Nhiệt độ nước làm mát động cơ quá ngưỡng...\""
+      "Opt 3 truncated (ends with \"iểm tra động cơ\")"
     ]
   },
   {
-    "id": 294,
-    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hè xuắt hiện ký hiệ",
-    "optionCount": 4,
-    "correctIndex": 1,
-    "issues": [
-      "Opt 1 leaked from explanation: \"Áp suất lốp không đủ....\""
-    ]
-  },
-  {
-    "id": 301,
-    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hồ xuất hiện ký hiệ",
+    "id": 293,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hò xuất hiện ký hiệ",
     "optionCount": 4,
     "correctIndex": 3,
     "issues": [
-      "Opt 3 leaked from explanation: \"Hệ thống lái gặp trục trặc....\""
+      "Opt 0 truncated (ends with \"hi phanh bị lỗi\")",
+      "Opt 3 truncated (ends with \"iểm tra động cơ\")"
+    ]
+  },
+  {
+    "id": 295,
+    "question": "Khi động cơ ô tô đã khởi động, bảng đồng hỗ xuất hiện ký hiệ",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"hi phanh bị lỗi\")",
+      "Opt 2 truncated (ends with \"VIENPHAPLUAT.vn\")"
+    ]
+  },
+  {
+    "id": 297,
+    "question": "Ác quy được trang bị trên xe ô tô có tác dụng gì?",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"u tiên của tình\")"
+    ]
+  },
+  {
+    "id": 299,
+    "question": "Dây đai an toàn được trang bị trên xe ô tô có tác dụng gì dư",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"t ngột dừng lại\")"
+    ]
+  },
+  {
+    "id": 300,
+    "question": "Túi khí được trang bị trên xe ô tô có tác dụng gì dưới đây?",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 0 truncated (ends with \"t ngột dừng lại\")"
     ]
   },
   {
@@ -342,25 +1262,36 @@
     "optionCount": 4,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Dùng để kích (hay nâng) xe ô tô....\""
+      "Opt 0 truncated (ends with \"y nâng) xe ô tô\")",
+      "Opt 3 truncated (ends with \"t ngột dừng lại\")"
     ]
   },
   {
-    "id": 303,
-    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ, dùng để làm g",
+    "id": 322,
+    "question": "Biển nào cấm các phương tiện giao thông đường bộ rẽ trái?",
     "optionCount": 4,
-    "correctIndex": 2,
+    "correctIndex": 0,
     "issues": [
-      "Opt 2 leaked from explanation: \"Phá cửa kính xe ô tô trong các trường hợ...\""
+      "Opt 1 truncated (ends with \"Biển 1 và 3\")",
+      "Opt 2 truncated (ends with \"Biển 2 và 3\")"
     ]
   },
   {
-    "id": 304,
-    "question": "Trên xe ô tô có trang bị thiết bị như hình vẽ, dùng để làm g",
-    "optionCount": 4,
+    "id": 325,
+    "question": "Biển nào cấm xe taxi mà không cấm các phương tiện khác?",
+    "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Chữa cháy trong các trường hợp hỏa hoạn....\""
+      "Opt 2 truncated (ends with \"Không biển nào\")"
+    ]
+  },
+  {
+    "id": 327,
+    "question": "Biển nào xe quay đầu không bị cấm?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 truncated (ends with \"Cả 2 biển\")"
     ]
   },
   {
@@ -369,26 +1300,7 @@
     "optionCount": 3,
     "correctIndex": 2,
     "issues": [
-      "Opt 0 leaked from explanation: \"Đường cấm súc vật vận tải hàng hóa....\"",
-      "Opt 2 leaked from explanation: \"Đường cấm súc vật vận tải hàng hóa hoặc ...\""
-    ]
-  },
-  {
-    "id": 339,
-    "question": "Biển báo này có ý nghĩa như thế nào?",
-    "optionCount": 2,
-    "correctIndex": 0,
-    "issues": [
-      "Opt 0 leaked from explanation: \"Tốc độ tối đa cho phép về ban đêm cho cá...\""
-    ]
-  },
-  {
-    "id": 342,
-    "question": "Biển số 2 có ý nghĩa như thế nào?",
-    "optionCount": 2,
-    "correctIndex": 1,
-    "issues": [
-      "Opt 1 leaked from explanation: \"Cho phép ô tô có tải trọng trên trục xe ...\""
+      "Opt 0 truncated (ends with \"ận tải hàng hóa\")"
     ]
   },
   {
@@ -397,8 +1309,18 @@
     "optionCount": 3,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Cấm các loại xe có tải trọng toàn bộ trê...\"",
-      "Opt 1 leaked from explanation: \"Cấm các loại xe có tải trọng trục trên 1...\""
+      "Opt 0 starts with lowercase: \"cấm các loại xe có tải trọng t...\""
+    ]
+  },
+  {
+    "id": 349,
+    "question": "Biển này có hiệu lực đối với xe mô tô hai, ba bánh không?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"có\")",
+      "Opt 1 truncated (ends with \"Không\")",
+      "Opt 0 starts with lowercase: \"có...\""
     ]
   },
   {
@@ -407,7 +1329,19 @@
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Cấm xe ô tô và mô tô (trừ xe ưu tiên the...\""
+      "Opt 0 truncated (ends with \" định) đi thẳng\")",
+      "Opt 1 truncated (ends with \"rái và bên phải\")",
+      "Opt 1 starts with lowercase: \"cấm xe ô tô và mô tô (trừ xe ư...\""
+    ]
+  },
+  {
+    "id": 355,
+    "question": "Ba biển này có hiệu lực như thế nào?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 starts with lowercase: \"cấm các loại xe ở biển phụ đi ...\"",
+      "Opt 1 starts with lowercase: \"cấm các loại xe cơ giới đi vào...\""
     ]
   },
   {
@@ -416,16 +1350,54 @@
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Cấm đỗ xe và cấm dừng xe theo hướng bên ...\""
+      "Opt 0 starts with lowercase: \"cấm dừng xe về hướng bên trái....\"",
+      "Opt 1 starts with lowercase: \"cấm đỗ xe và cấm dừng xe theo ...\""
     ]
   },
   {
-    "id": 363,
+    "id": 362,
     "question": "Biển này có ý nghĩa gì?",
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Hạn chế chiều ngang của xe và hàng....\""
+      "Opt 0 starts with lowercase: \"cấm ô tô buýt....\"",
+      "Opt 1 starts with lowercase: \"cấm ô tô chở khách....\""
+    ]
+  },
+  {
+    "id": 372,
+    "question": "Biển nào chỉ đường dành cho người đi bộ, các loại xe không đ",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 1 truncated (ends with \"Biển 1 và 3\")"
+    ]
+  },
+  {
+    "id": 381,
+    "question": "Hai biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \"góc và không có\")"
+    ]
+  },
+  {
+    "id": 383,
+    "question": "Các biển này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 truncated (ends with \"có người gác và\")"
+    ]
+  },
+  {
+    "id": 403,
+    "question": "Biển nào chỉ dẫn cho người tham gia giao thông biết vị trí v",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 2 truncated (ends with \"Cả hai biển\")"
     ]
   },
   {
@@ -435,25 +1407,38 @@
     "correctIndex": 0,
     "issues": [
       "Opt 0 leaked from explanation: \"Chỗ ngoặt nguy hiểm có nguy cơ lật xe bê...\"",
-      "Opt 1 leaked from explanation: \"Chỗ ngoặt nguy hiểm có nguy cơ lật xe bê...\""
+      "Opt 1 leaked from explanation: \"Chỗ ngoặt nguy hiểm có nguy cơ lật xe bê...\"",
+      "Opt 0 truncated (ends with \" vòng sang trái\")"
     ]
   },
   {
-    "id": 428,
-    "question": "Gặp biển báo này người lái xe phải xử lý thế nào?",
-    "optionCount": 2,
+    "id": 425,
+    "question": "Biển báo này có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"ắt ngờ gây nguy\")",
+      "Opt 1 truncated (ends with \"ên đá, sỏi băng\")",
+      "Opt 2 truncated (ends with \"ành xe ở tốc độ\")"
+    ]
+  },
+  {
+    "id": 426,
+    "question": "Các biển báo này có ý nghĩa gì?",
+    "optionCount": 3,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Đi chậm, quan sát và dừng lại nếu gặp gi...\""
+      "Opt 2 truncated (ends with \"ành xe ở tốc độ\")"
     ]
   },
   {
-    "id": 429,
+    "id": 427,
     "question": "Biển báo này có ý nghĩa gì?",
-    "optionCount": 2,
+    "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Báo hiệu khu vực có đường dây điện cắt n...\""
+      "Opt 1 truncated (ends with \"ên đá, sỏi băng\")",
+      "Opt 2 truncated (ends with \"ành xe ở tốc độ\")"
     ]
   },
   {
@@ -462,25 +1447,43 @@
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Biển báo hiệu cho người lái xe biết số l...\""
+      "Opt 1 truncated (ends with \"đi trên mỗi làn\")"
     ]
   },
   {
-    "id": 457,
-    "question": "Gặp biển báo này, người lái xe phải đỗ xe như thế nào?",
-    "optionCount": 3,
-    "correctIndex": 2,
+    "id": 443,
+    "question": "Trong các biển dưới đây biển nào là biển “Hết mọi lệnh cấm”?",
+    "optionCount": 4,
+    "correctIndex": 1,
     "issues": [
-      "Opt 2 leaked from explanation: \"Đỗ 1⁄ thân xe trở lên trên hè phổ....\""
+      "Opt 3 truncated (ends with \"Cả ba biển\")"
     ]
   },
   {
-    "id": 462,
-    "question": "Biển số 1 có ý nghĩa gì?",
+    "id": 447,
+    "question": "Biển nào cho phép quay đầu xe?",
     "optionCount": 3,
     "correctIndex": 2,
     "issues": [
-      "Opt 2 leaked from explanation: \"Báo hiệu cầu vượt liên thông....\""
+      "Opt 2 truncated (ends with \"Cả 2 biển\")"
+    ]
+  },
+  {
+    "id": 450,
+    "question": "Biển 3 có ý nghĩa gì?",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 0 truncated (ends with \"đường đối ngoại\")"
+    ]
+  },
+  {
+    "id": 460,
+    "question": "Biển nào chỉ dẫn địa giới hành chính giữa các thành phó, tỉn",
+    "optionCount": 3,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 0 truncated (ends with \"VIENPHAPLUAT.vn\")"
     ]
   },
   {
@@ -489,7 +1492,7 @@
     "optionCount": 4,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Chỉ dẫn khoảng cách đến làn đường cứu nạ...\""
+      "Opt 2 truncated (ends with \"nhất phía trước\")"
     ]
   },
   {
@@ -498,25 +1501,17 @@
     "optionCount": 2,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Được phép chuyển sang làn khác không?...\""
+      "Opt 0 truncated (ends with \"n sang làn khác\")",
+      "Opt 1 truncated (ends with \" định theo biến\")"
     ]
   },
   {
-    "id": 469,
-    "question": "Biển này có ý nghĩa gì?",
-    "optionCount": 3,
-    "correctIndex": 1,
-    "issues": [
-      "Opt 1 leaked from explanation: \"Chỉ dẫn vị trí nhập làn xe cách 250 m....\""
-    ]
-  },
-  {
-    "id": 471,
-    "question": "Ý nghĩa các biểu tượng ghi trên bi lẫn là gì?",
-    "optionCount": 3,
+    "id": 466,
+    "question": "Tại đoạn đường có cấm biển dưới đây, xe tải và xe khách có đ",
+    "optionCount": 2,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Xăng dâu, ăn uống, thông tin, sửa chữa x...\""
+      "Opt 0 starts with lowercase: \"có....\""
     ]
   },
   {
@@ -525,7 +1520,7 @@
     "optionCount": 3,
     "correctIndex": 2,
     "issues": [
-      "Opt 2 leaked from explanation: \"Chỉ dẫn khoảng cách đến trạm kiểm tra tả...\""
+      "Opt 2 truncated (ends with \"g xe cách 750 m\")"
     ]
   },
   {
@@ -534,16 +1529,25 @@
     "optionCount": 2,
     "correctIndex": 0,
     "issues": [
-      "Opt 0 leaked from explanation: \"Phân chia hai chiều xe chạy ngược chiều ...\""
+      "Opt 0 truncated (ends with \"gược chiều nhau\")"
     ]
   },
   {
-    "id": 482,
-    "question": "Các vạch dưới đây có tác dụng gì?",
-    "optionCount": 2,
+    "id": 485,
+    "question": "Vạch dưới đây có ý nghĩa gì?",
+    "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Phân chia các làn xe chạy cùng chiều nha...\""
+      "Opt 0 truncated (ends with \" có bố trí vạch\")"
+    ]
+  },
+  {
+    "id": 486,
+    "question": "Vạch dưới đây có ý nghĩa gì?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 truncated (ends with \" bố trí vạch để\")"
     ]
   },
   {
@@ -556,21 +1560,120 @@
     ]
   },
   {
-    "id": 552,
-    "question": "Khi muốn vượt xe tài, người lái xe phải làm gì là đúng quy t",
-    "optionCount": 3,
-    "correctIndex": 1,
+    "id": 509,
+    "question": "Xe nào đỗ vi phạm quy tắc giao thông?",
+    "optionCount": 4,
+    "correctIndex": 2,
     "issues": [
-      "Opt 1 leaked from explanation: \"Bật tín hiệu báo hiệu bằng đèn hoặc còi,...\""
+      "Opt 3 truncated (ends with \"mô tô và xe tải\")"
     ]
   },
   {
-    "id": 600,
-    "question": "Trong tình huống dưới đây, xe đầu kéo kéo rơ moóc (xe contai",
+    "id": 521,
+    "question": "Theo hướng mũi tên, những hướng nào xe tải được phép đi?",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 2 truncated (ends with \"Hướng 1, 2 và 3\")"
+    ]
+  },
+  {
+    "id": 539,
+    "question": "Theo hướng mũi tên, những hướng nào xe mô tô được phép đi?",
+    "optionCount": 4,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 truncated (ends with \"Hướng 1 và 3\")"
+    ]
+  },
+  {
+    "id": 541,
+    "question": "Xe nào phải nhường đường là đúng quy tắc giao thông?",
+    "optionCount": 2,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 1 starts with lowercase: \"xeB....\""
+    ]
+  },
+  {
+    "id": 547,
+    "question": "Người lái xe điều khiễn xe rẽ trái như thế nào là đúng quy t",
+    "optionCount": 3,
+    "correctIndex": 2,
+    "issues": [
+      "Opt 2 truncated (ends with \" buýt và xe tải\")"
+    ]
+  },
+  {
+    "id": 549,
+    "question": "Xe nào đi trước là đúng quy tắc giao thông?",
+    "optionCount": 2,
+    "correctIndex": 1,
+    "issues": [
+      "Opt 1 truncated (ends with \"Xe tải\")"
+    ]
+  },
+  {
+    "id": 550,
+    "question": "Người lái xe có thể quay đầu xe như thế nào là đúng quy tắc ",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 2 starts with lowercase: \"cấm quay đầu....\""
+    ]
+  },
+  {
+    "id": 559,
+    "question": "Theo tín hiệu đèn của xe cơ giới, xe nào vi phạm quy tắc gia",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 1 truncated (ends with \"Xe ô tô con\")"
+    ]
+  },
+  {
+    "id": 563,
+    "question": "Các xe đi theo hướng mũi tên, xe nào vi phạm quy tắc giao th",
+    "optionCount": 4,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 2 truncated (ends with \"Xe con, xe tải\")"
+    ]
+  },
+  {
+    "id": 569,
+    "question": "Xe nào phải dừng lại trong trường hợp này?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"Xe con\")"
+    ]
+  },
+  {
+    "id": 575,
+    "question": "Xe nào phải nhường đường trong trường hợp này?",
     "optionCount": 3,
     "correctIndex": 1,
     "issues": [
-      "Opt 1 leaked from explanation: \"Giảm tốc độ chờ xe đầu kéo rẽ phải, rồi ...\""
+      "Opt 1 truncated (ends with \"Xe tải\")"
+    ]
+  },
+  {
+    "id": 578,
+    "question": "Phía trước có một xe đang lùi vào nơi đỗ, xe con phía trước ",
+    "optionCount": 4,
+    "correctIndex": 3,
+    "issues": [
+      "Opt 3 truncated (ends with \"Ýtvàý2\")"
+    ]
+  },
+  {
+    "id": 594,
+    "question": "Đề điều khiễn xe rẽ trái, bạn chọn hướng đi nào dưới đây?",
+    "optionCount": 3,
+    "correctIndex": 0,
+    "issues": [
+      "Opt 0 truncated (ends with \"Hướng 1\")"
     ]
   }
 ]

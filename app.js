@@ -906,37 +906,31 @@ function renderExamView() {
   }
 
   return `
-    <div class="exam-subhead flex items-center justify-between gap-3 p-3 bg-white border border-slate-200/80 rounded-2xl mb-4">
-      <div class="flex items-center gap-1.5 flex-shrink-0">
-        <button class="w-9 h-9 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-colors disabled:opacity-35" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">
-          ←
+    <div class="exam-subhead">
+      <div class="subhead-nav">
+        <button class="nav-arrow" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">←</button>
+        <button class="subhead-jump" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách câu hỏi" aria-label="Mở danh sách câu hỏi trong đề">
+          <span class="qpos">Câu ${S.examIdx + 1}/${totalExamCount}</span>
+          <span class="qnum">#${q.number}</span>
+          ${q.isCritical === true ? '<span class="mini-crit" title="Câu điểm liệt">Liệt</span>' : ''}
+          <span class="caret">▾</span>
         </button>
-        <button class="flex items-center gap-1.5 px-3 py-1.5 bg-slate-100 hover:bg-slate-200/80 rounded-full text-xs font-bold text-slate-800 transition-colors" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách câu hỏi" aria-label="Mở danh sách câu hỏi trong đề">
-          <span class="text-emerald-700 nowrap">Câu ${S.examIdx + 1}/${totalExamCount}</span>
-          <span class="text-slate-400 font-normal text-[11px] nowrap">(#${q.number})</span>
-          ${q.isCritical === true ? '<span class="mini-crit nowrap" title="Câu điểm liệt">Liệt</span>' : ''}
-          <span class="text-slate-500 text-[10px]">▾</span>
-        </button>
-        <button class="w-9 h-9 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-colors disabled:opacity-35" onclick="nextExamQuestion(1)" ${S.examIdx === totalExamCount - 1 ? 'disabled' : ''} aria-label="Câu tiếp" title="Câu tiếp">
-          →
-        </button>
+        <button class="nav-arrow" onclick="nextExamQuestion(1)" ${S.examIdx === totalExamCount - 1 ? 'disabled' : ''} aria-label="Câu tiếp" title="Câu tiếp">→</button>
       </div>
 
-      <div class="hidden sm:flex flex-col items-center gap-1 flex-shrink-0">
-        <span class="text-[11px] font-semibold text-slate-500 nowrap">Đã làm ${answeredCount}/${totalExamCount} câu</span>
-        <div class="w-28 h-1.5 bg-slate-100 rounded-full overflow-hidden">
-          <div class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: ${(answeredCount/totalExamCount)*100}%"></div>
-        </div>
+      <div class="subhead-progress">
+        <span class="ptext">Đã làm ${answeredCount}/${totalExamCount}</span>
+        <div class="pbar"><div class="pfill" style="width: ${(answeredCount/totalExamCount)*100}%"></div></div>
       </div>
 
-      <div class="flex items-center gap-2 flex-shrink-0">
+      <div class="subhead-actions">
         ${P.exam.submitted ? `
-          <button class="px-3.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors nowrap" onclick="toggleExamReview(false)">← Điểm số</button>
+          <button class="btn-score" onclick="toggleExamReview(false)">← Điểm số</button>
         ` : `
-          <span class="progress-badge nowrap" title="Số câu đã trả lời">${answeredCount}/${totalExamCount}</span>
-          <button class="submit-btn nowrap" onclick="submitExam()" aria-label="Nộp bài thi">
+          <span class="progress-badge" title="Số câu đã trả lời">${answeredCount}/${totalExamCount}</span>
+          <button class="submit-btn" onclick="submitExam()" aria-label="Nộp bài thi">
             ${ICONS.check}
-            <span>Nộp bài</span>
+            <span class="submit-label">Nộp bài</span>
           </button>
         `}
       </div>

@@ -1464,10 +1464,200 @@ input:focus-visible,
   flex-shrink: 0;
 }
 
-/* Sub-header đề thi: một hàng ngang, không bao giờ rớt chữ */
+/* Sub-header đề thi: MỘT hàng ngang, co giãn an toàn, tuyệt đối không rớt dòng
+   và không gây scroll ngang (nhóm trái co lại được, toàn bộ overflow:hidden). */
 .exam-subhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   flex-wrap: nowrap;
+  width: 100%;
+  max-width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
   box-shadow: var(--shadow-xs);
+  overflow: hidden; /* lưới an toàn: không bao giờ tràn ra gây scroll ngang */
+}
+
+.subhead-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;      /* cho phép co lại khi chật */
+  flex: 1 1 auto;
+}
+
+.nav-arrow {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--line);
+  background: #ffffff;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1;
+  transition: background-color 0.15s ease;
+}
+
+.nav-arrow:hover {
+  background: var(--bg-subtle);
+}
+
+.nav-arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.subhead-jump {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex: 0 1 auto;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: var(--radius-full);
+  background: var(--bg-subtle);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 0.15s ease;
+}
+
+.subhead-jump:hover {
+  background: var(--line);
+}
+
+.subhead-jump .qpos {
+  white-space: nowrap;
+  color: var(--brand-hover);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.subhead-jump .qnum {
+  white-space: nowrap;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 11px;
+}
+
+.subhead-jump .caret {
+  color: var(--text-muted);
+  font-size: 10px;
+  flex-shrink: 0;
+}
+
+.subhead-progress {
+  display: none; /* ẩn trên mobile, hiện từ >=640px */
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.subhead-progress .ptext {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.subhead-progress .pbar {
+  width: 112px;
+  height: 6px;
+  background: var(--bg-subtle);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.subhead-progress .pfill {
+  height: 100%;
+  background: var(--brand);
+  border-radius: inherit;
+  transition: width 0.3s ease;
+}
+
+.subhead-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-score {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: #ffffff;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.btn-score:hover {
+  background: var(--bg-subtle);
+}
+
+@media (min-width: 640px) {
+  .subhead-progress {
+    display: flex;
+  }
+}
+
+/* Màn <=430px (bao gồm 414): bỏ số câu nguồn (#n) vì đã có trong dropdown */
+@media (max-width: 430px) {
+  .subhead-jump .qnum {
+    display: none;
+  }
+}
+
+/* Màn <=380px: thu gọn đồng đều để 'Câu x/y', badge và 'Nộp bài' cùng nằm 1 hàng */
+@media (max-width: 380px) {
+  .exam-subhead {
+    gap: 6px;
+    padding: 8px 10px;
+  }
+  .nav-arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+  }
+  .subhead-jump {
+    height: 30px;
+    padding: 0 7px;
+    gap: 5px;
+  }
+  .subhead-actions {
+    gap: 6px;
+  }
+  .progress-badge {
+    min-width: 0;
+    height: 26px;
+    padding: 0 7px;
+    font-size: 11.5px;
+  }
+  .submit-btn {
+    height: 32px;
+    padding: 0 10px;
+    font-size: 12.5px;
+    gap: 5px;
+  }
+  .submit-btn svg {
+    width: 14px;
+    height: 14px;
+  }
 }
 
 .progress-badge {

@@ -1544,6 +1544,10 @@ input:focus-visible,
   text-overflow: ellipsis;
 }
 
+.subhead-jump .qword {
+  white-space: nowrap;
+}
+
 .subhead-jump .qnum {
   white-space: nowrap;
   color: var(--text-muted);
@@ -1616,15 +1620,19 @@ input:focus-visible,
   }
 }
 
-/* Màn <=430px (bao gồm 414): bỏ số câu nguồn (#n) vì đã có trong dropdown */
+/* Màn <=430px (bao gồm 414): bỏ số câu nguồn (#n); và khi có chip "Liệt"
+   thì bỏ luôn chữ "Câu" để "x/35" khong bi cat bot */
 @media (max-width: 430px) {
   .subhead-jump .qnum {
     display: none;
   }
+  .subhead-jump.has-crit .qword {
+    display: none;
+  }
 }
 
-/* Màn <=380px: thu gọn đồng đều để 'Câu x/y', badge và 'Nộp bài' cùng nằm 1 hàng */
-@media (max-width: 380px) {
+/* Màn <=390px: thu gon dong deu de badge va 'Nộp bài' cùng năm 1 hàng */
+@media (max-width: 390px) {
   .exam-subhead {
     gap: 6px;
     padding: 8px 10px;
@@ -1816,13 +1824,13 @@ input:focus-visible,
 .mini-crit {
   display: inline-flex;
   align-items: center;
-  height: 18px;
-  padding: 0 6px;
+  height: 16px;
+  padding: 0 5px;
   border-radius: var(--radius-full);
   background: var(--accent-light);
   border: 1px solid var(--accent-border);
   color: var(--accent-text);
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 800;
   line-height: 1;
   flex-shrink: 0;

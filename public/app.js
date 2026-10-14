@@ -909,8 +909,8 @@ function renderExamView() {
     <div class="exam-subhead">
       <div class="subhead-nav">
         <button class="nav-arrow" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">←</button>
-        <button class="subhead-jump" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách câu hỏi" aria-label="Mở danh sách câu hỏi trong đề">
-          <span class="qpos">Câu ${S.examIdx + 1}/${totalExamCount}</span>
+        <button class="subhead-jump${q.isCritical === true ? ' has-crit' : ''}" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách câu hỏi" aria-label="Mở danh sách câu hỏi trong đề">
+          <span class="qpos"><span class="qword">Câu </span>${S.examIdx + 1}/${totalExamCount}</span>
           <span class="qnum">#${q.number}</span>
           ${q.isCritical === true ? '<span class="mini-crit" title="Câu điểm liệt">Liệt</span>' : ''}
           <span class="caret">▾</span>

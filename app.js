@@ -718,24 +718,26 @@ function renderExamView() {
     `;
   }).join('');
 
-  // Compact Horizontal Scrollable Pills (1-row auto-scrollable)
-  const pillTrackHtml = P.exam.questions.map((id, i) => {
-    const isChosen = (P.exam.answers[id] !== undefined);
-    const isCurr = (i === S.examIdx);
-    let cls = 'exam-pill';
-    if (isChosen) cls += ' answered';
-    if (isCurr) cls += ' current';
-    if (P.exam.submitted) {
-      const questionItem = getQuestionById(id);
-      const isCorrect = (P.exam.answers[id] === questionItem.correctIndex);
-      cls += isCorrect ? ' done' : ' bad';
-    }
-    return `
-      <button class="${cls}" id="exam-pill-${i}" onclick="selectExamQuestion(${i})" aria-label="Câu ${i + 1}">
-        ${i + 1}
-      </button>
-    `;
-  }).join('');
+  // Drawer modal / popup for full 1-35 grid
+  const drawerModalHtml = S.showExamGridDrawer ? `
+    <div class="modal-overlay" onclick="toggleExamGridDrawer(false)">
+      <div class="modal-content exam-popup-modal" onclick="event.stopPropagation()">
+        <div class="exam-popup-header">
+          <div>
+            <h3 style="margin:0; font-size:16px; font-weight:700;">Danh sách 35 câu hỏi</h3>
+            <span style="font-size:12px; color:var(--text-muted);">Chạm vào số câu để chuyển ngay</span>
+          </div>
+          <button class="btn btn-ghost btn-sm" onclick="toggleExamGridDrawer(false)" aria-label="Đóng" style="font-size:16px; padding:4px 10px;">✕</button>
+        </div>
+        <div class="exam-palette-grid">
+          ${paletteChipsHtml}
+        </div>
+        <div style="margin-top:14px; text-align:right;">
+          <button class="btn btn-secondary btn-sm" onclick="toggleExamGridDrawer(false)">Đóng lại</button>
+        </div>
+      </div>
+    </div>
+  ` : '';
 
   // Option buttons
   const optionButtonsHtml = options.map((opt, i) => {
@@ -785,56 +787,39 @@ function renderExamView() {
     `;
   }
 
-  // Drawer modal for full 1-35 grid
-  const drawerModalHtml = S.showExamGridDrawer ? `
-    <div class="modal-overlay" onclick="toggleExamGridDrawer(false)">
-      <div class="modal-content" onclick="event.stopPropagation()">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
-          <h3 style="margin:0; font-size:17px;">Bảng câu hỏi đề thi (1 - 35)</h3>
-          <button class="btn btn-ghost btn-sm" onclick="toggleExamGridDrawer(false)" aria-label="Đóng">✕</button>
-        </div>
-        <div class="exam-palette-grid">
-          ${paletteChipsHtml}
-        </div>
-        <div style="margin-top:16px; text-align:right;">
-          <button class="btn btn-secondary btn-sm" onclick="toggleExamGridDrawer(false)">Đóng</button>
-        </div>
-      </div>
-    </div>
-  ` : '';
-
   return `
     <div class="exam-banner-compact">
-      <span class="exam-banner-text">⚠️ Đề 35 câu tạo ngẫu nhiên từ bộ 600 câu chuẩn GPLX B2</span>
-      <button class="btn btn-ghost btn-sm" style="padding:2px 8px; font-size:12px; min-height:28px;" onclick="showExamWarningPopover()" title="Xem chi tiết lưu ý">
+      <span class="exam-banner-text">⚠️ Đề 35 câu ngẫu nhiên từ bộ 600 câu chuẩn GPLX B2</span>
+      <button class="btn btn-ghost btn-sm exam-banner-btn" onclick="showExamWarningPopover()" title="Xem chi tiết lưu ý">
         ℹ️ Chi tiết
       </button>
     </div>
 
-    <div class="exam-status-bar">
-      <button class="exam-status-trigger" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở danh sách 35 câu">
-        <span>Câu ${S.examIdx + 1} / ${P.exam.questions.length}</span>
-        <span style="font-size:11px; color:var(--text-muted); font-weight:normal;">(Mã: #${q.number})</span>
-        <span style="font-size:12px;">▼</span>
-      </button>
+    <!-- Compact Navigation Header (Height ~48px-56px) -->
+    <div class="exam-header-bar">
+      <!-- Cụm trái: [ ← ] + [ Câu 1/35 (#374) ▾ ] + [ → ] -->
+      <div class="exam-header-nav">
+        <button class="btn btn-nav-icon" onclick="nextExamQuestion(-1)" ${S.examIdx === 0 ? 'disabled' : ''} aria-label="Câu trước" title="Câu trước">
+          ←
+        </button>
+        <button class="exam-jump-trigger" onclick="toggleExamGridDrawer(true)" title="Nhấn để mở bảng chọn 35 câu hỏi" aria-label="Chọn câu hỏi trong đề">
+          <span class="exam-jump-label">Câu ${S.examIdx + 1}/${P.exam.questions.length}</span>
+          <span class="exam-jump-sub">(#${q.number})</span>
+          <span class="exam-jump-arrow">▾</span>
+        </button>
+        <button class="btn btn-nav-icon" onclick="nextExamQuestion(1)" ${S.examIdx === P.exam.questions.length - 1 ? 'disabled' : ''} aria-label="Câu tiếp" title="Câu tiếp">
+          →
+        </button>
+      </div>
 
-      <div>
+      <!-- Cụm phải: Nút [ Nộp bài ] nhỏ gọn -->
+      <div class="exam-header-actions">
         ${P.exam.submitted ? `
-          <button class="btn btn-ghost btn-sm" onclick="toggleExamReview(false)">← Điểm</button>
+          <button class="btn btn-ghost btn-sm exam-submit-btn" onclick="toggleExamReview(false)">← Điểm số</button>
         ` : `
-          <button class="btn btn-danger btn-sm" onclick="submitExam()">Nộp bài</button>
+          <button class="btn btn-danger btn-sm exam-submit-btn" onclick="submitExam()">Nộp bài</button>
         `}
       </div>
-    </div>
-
-    <!-- Compact Question Navigator: Single-row horizontal scrollable pill bar -->
-    <div class="exam-palette-scroll-wrap">
-      <div class="exam-pill-track" id="exam-pill-track">
-        ${pillTrackHtml}
-      </div>
-      <button class="exam-palette-grid-btn" onclick="toggleExamGridDrawer(true)" title="Xem dạng lưới">
-        <span>☷ Lưới</span>
-      </button>
     </div>
 
     <div class="q-card">

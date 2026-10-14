@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-10-14T13:01:28.119Z",
+  "provenance": {
+    "currentDatasetSha256": "b574af3f11712dec68f8b5fc740beae789b7942edd4ca0584effefd7d73f756c",
+    "detailReportGeneratedAt": "2026-10-14T12:54:16.393Z",
+    "detailReportAgeHoursAtGeneration": 0.1,
+    "reportVersionLinkage": "No dataset hash/build identifier in prior audit JSON; equality to current dataset cannot be proven from reports alone.",
+    "productionEndpoint": "https://b2driver.ivstech.store/data/questions.json",
+    "productionSnapshotSha256CanonicalJson": "063c5ac84efa71effb4801ccaf7fc5263ad0a6c4b546f1e07a680aceaab2d196",
+    "externalSnapshot": "reports/external-minhmvp-600.json",
+    "externalSnapshotCount": 599,
+    "externalUniqueIds": 599,
+    "externalExactQuestionTextMatches": 178,
+    "externalSourceDeclaredByFetcher": "https://raw.githubusercontent.com/MinhMVP/GPLX-600/main/GPLX600/script.js",
+    "externalFetchTimestamp": "not recorded",
+    "externalCommitOrRelease": "not recorded",
+    "externalSchemaVersion": "not recorded",
+    "externalDatasetMapping": "599 of 600 IDs from 1..600 are present; exact ID mapping is not established. Legacy external crosswalks demonstrably map different question text (local ID 38 candidate 98 is a different question); reference answers are populated only on normalized exact question-text match.",
+    "externalAnswerConvention": "ans values are 1-based option numbers in the extracted schema; normalized comparison requires subtracting one; inspect options by text as well.",
+    "externalAuthoritative": false,
+    "sourcePdf": "On-thi-gplx-hang-b2-2023.pdf",
+    "sourcePdfPresent": false,
+    "sourceCropsPresent": true
+  },
+  "endpoint": {
+    "localCount": 600,
+    "localIdsUnique": 600,
+    "localIdsValid": true,
+    "localDuplicateIds": [],
+    "productionCount": 600,
+    "productionIdsUnique": 600,
+    "productionIdsValid": true,
+    "productionDuplicateIds": [],
+    "productionMissingLocalIds": [],
+    "localMissingProductionIds": [],
+    "productionCacheControl": "max-age=3600",
+    "productionAge": null,
+    "productionEtag": "\"87fb37c00c5d5282ebc5cef44266c6a20f3efed4e33618279b32491440a3bd0f-br\"",
+    "productionLastModified": "Wed, 14 Oct 2026 12:20:08 GMT",
+    "productionFetchedAt": "2026-10-14T13:01:28.119Z",
+    "productionSha256CanonicalJson": "063c5ac84efa71effb4801ccaf7fc5263ad0a6c4b546f1e07a680aceaab2d196"
+  },
+  "counts": {
+    "reportedIssueIdsUnique": {
+      "PRODUCTION_DRIFT": 102,
+      "CONTENT": 3,
+      "EVIDENCE_CONFLICT": 45,
+      "ANSWER": 6,
+      "IMAGE": 1
+    },
+    "reportedSeverityIdsUnique": {
+      "PRODUCTION_DRIFT:REVIEW": 102,
+      "CONTENT:MAJOR": 3,
+      "EVIDENCE_CONFLICT:REVIEW": 45,
+      "ANSWER:REVIEW": 6,
+      "IMAGE:REVIEW": 1
+    },
+    "reportedStatuses": {
+      "NEEDS_MANUAL_REVIEW": 597,
+      "FAIL": 3
+    },
+    "reportedProductionDriftQuestionIds": 600,
+    "allDriftRows": 3555,
+    "learningImpactDriftQuestionIds": 405,
+    "visualLearningDriftQuestionIds": 0,
+    "metadataOnlyDriftQuestionIds": 195,
+    "answerDisputeIds": 51,
+    "contentFlagIds": [
+      12,
+      61,
+      64
+    ],
+    "imageFlagIds": [
+      515
+    ],
+    "explanationSourceVerifiedCurated": 0,
+    "explanationSourceDocument": 0,
+    "notVerifiedByThisAudit": 600,
+    "fullyComparedByThisAudit": 0
+  },
+  "olderReports": {
+    "fullAudit": {
+      "present": true,
+      "timestamp": null,
+      "versionLinkage": "No current dataset digest/version recorded; report is unverified against current dataset."
+    },
+    "postFixAudit": {
+      "present": true,
+      "timestamp": "2026-10-14T08:19:50.879Z",
+      "versionLinkage": "Timestamp exists but no current dataset digest/version recorded; report is unverified against current dataset."
+    },
+    "auditDetails": {
+      "present": true,
+      "generatedAt": "2026-10-14T12:54:16.393Z",
+      "currentDatasetDigestRecorded": false,
+      "datasetVersionStatus": "STALE_OR_UNVERIFIED"
+    },
+    "sourceAnswerAudit": {
+      "present": true,
+      "recordCount": 600,
+      "currentDatasetDigestRecorded": false,
+      "datasetVersionStatus": "STALE_OR_UNVERIFIED"
+    }
+  },
+  "issueInterpretation": {
+    "contentFlags": "3 unique IDs (12, 61, 64) are detected by current heuristic checks; this is a flagged issue set, not human-confirmed source error set.",
+    "unresolvedAnswerConflict": "The old report marks 51 IDs due prior OCR/reference evidence; no official adjudication is available. External-source signals are investigative only, and legacy external-ID crosswalks can point to different question text.",
+    "productionDrift": "The old audit summary reported 102 IDs from an unfingerprinted comparison. This handoff directly compares the current dataset bytes and live endpoint snapshot; see the accompanying drift counts and CSV.",
+    "unverified": "All 600 lack independent source adjudication in this audit; crops exist but current run does not visually compare them. 0/600 fully compared.",
+    "answerErrorCountZero": "answerErrorQuestions=0 counts only ANSWER issues whose severity is not REVIEW. It means no direct answer error was established by that rule; it does not mean 600 answers are confirmed correct."
+  }
+}

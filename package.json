@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate-data.mjs",
+    "audit:600": "node scripts/audit-600.mjs",
     "test": "node --test tests/logic.test.mjs",
     "build": "node scripts/build.mjs",
     "sync": "node scripts/build.mjs",

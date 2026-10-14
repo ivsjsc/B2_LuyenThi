@@ -91,7 +91,7 @@ function runValidation() {
       if (/Â®|[©®\uFFFD]/.test(q.question)) {
         errors.push(`${qLabel}: Contains suspicious OCR symbol in question text`);
       }
-      if (/^\s*Ô\s+(?!tô\b)/i.test(q.question)) {
+      if (/^\s*Ô\s+(?!tô(?:\s|$))/iu.test(q.question)) {
         errors.push(`${qLabel}: Contains radio-button artifact "Ô " at start of question text`);
       }
     }
@@ -109,7 +109,7 @@ function runValidation() {
           if (/^Phương án \d+$/i.test(opt.trim())) {
             errors.push(`${qLabel} [Option ${optIdx}]: Placeholder option detected ("${opt.trim()}")`);
           }
-          if (/^\s*Ô\s+(?!tô\b)/i.test(opt)) {
+          if (/^\s*Ô\s+(?!tô(?:\s|$))/iu.test(opt)) {
             errors.push(`${qLabel} [Option ${optIdx}]: Leading OCR radio-button artifact "Ô "`);
           }
           if (/^\s*Ð\s+/.test(opt) || /^\s*Đ\s+(?=Biển|Được|Không|Vạch)/.test(opt)) {

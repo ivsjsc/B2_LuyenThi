@@ -39,7 +39,8 @@ function analyse(n) {
     if (hgt < 7 || hgt > 18) return false;
     const mid = Math.round((b.start + b.end) / 2);
     // isolation: left of radio must be white (radios have whitespace on the left)
-    for (let x = Math.max(0, cx - 16); x <= cx - 10; x++) if (isInk(px(x, mid))) return false;
+    for (let y = b.start; y <= b.end; y++)
+      for (let x = Math.max(0, cx - 18); x <= cx - 9; x++) if (isInk(px(x, y))) return false;
     // gap between radio and option text
     for (let x = cx + 9; x <= cx + 10; x++) if (isInk(px(x, mid))) return false;
     return true;

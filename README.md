@@ -129,3 +129,12 @@ Khi có bộ câu hỏi mới từ cơ quan chức năng:
 4. Chạy `npm test` để xác nhận logic không bị ảnh hưởng.
 5. Chạy `npm run build` để đồng bộ ra `public/`.
 6. Deploy lên Firebase Hosting với `firebase deploy --only hosting`.
+
+## 8. Kiểm định có thể chạy lại (Audit 600)
+
+```bash
+npm run audit:600
+npm run audit:600 -- --question=515
+```
+
+Lệnh sinh `reports/audit-600-summary.md`, `audit-600-details.json`, `audit-600-failures.csv` và `audit-600-evidence.md`. Exit code khác 0 báo lỗi cấu trúc/nội dung nghiêm trọng; các câu chưa có bằng chứng nguồn độc lập vẫn được gắn `NEEDS_MANUAL_REVIEW`, không tính là PASS. Script không sửa dataset. PDF nguồn cần được cung cấp trong repo để thực hiện đối chiếu ảnh/PDF độc lập; ảnh crop và kết quả OCR cũ chỉ là tham chiếu, không được coi là xác nhận của người kiểm định.

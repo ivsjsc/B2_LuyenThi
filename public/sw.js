@@ -1,4 +1,4 @@
-const CACHE_NAME = 'b2-v100';
+const CACHE_NAME = 'b2-v101';
 const STATIC_SHELL = [
   './',
   'index.html',

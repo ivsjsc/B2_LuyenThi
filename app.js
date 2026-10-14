@@ -355,7 +355,7 @@ function renderTopBar() {
     <header class="topbar">
       <div class="topinner">
         <div class="brand" onclick="setView('home')" role="button" tabindex="0" aria-label="Về trang chủ">
-          <div class="brand-icon">B2</div>
+          <img class="brand-icon brand-logo" src="assets/icons/app-icon-192.png" alt="Logo B2 Luyện Thi">
           <span>B2 Luyện Thi</span>
         </div>
         <div class="top-actions">
@@ -1100,7 +1100,7 @@ function render() {
   if (S.loading) {
     app.innerHTML = `
       <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 80vh; text-align: center; padding: 20px;">
-        <div class="brand-icon" style="width: 56px; height: 56px; font-size: 24px; margin-bottom: 16px; animation: pulse 1.5s infinite;">B2</div>
+        <div class="brand-icon" style="width: 56px; height: 56px; font-size: 24px; margin-bottom: 16px; animation: pulse 1.5s infinite;"><img class="brand-logo" src="assets/icons/app-icon-192.png" alt="" style="width:100%;height:100%"></div>
         <h3 style="margin: 0 0 8px;">Đang tải bộ dữ liệu 600 câu hỏi...</h3>
         <p style="color: var(--text-muted); font-size: 14px;">Hệ thống đang chuẩn bị câu hỏi và hình ảnh.</p>
       </div>

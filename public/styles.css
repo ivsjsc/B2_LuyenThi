@@ -96,6 +96,12 @@ button, input, select {
   color: white;
   font-size: 14px;
   font-weight: 900;
+  overflow: hidden;
+}
+
+.brand-logo {
+  object-fit: cover;
+  background: transparent;
 }
 
 .top-actions {

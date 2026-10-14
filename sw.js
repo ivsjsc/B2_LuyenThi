@@ -1,4 +1,4 @@
-const CACHE_NAME = 'b2-v99';
+const CACHE_NAME = 'b2-v100';
 const STATIC_SHELL = [
   './',
   'index.html',
@@ -9,9 +9,9 @@ const STATIC_SHELL = [
   'manifest.webmanifest',
   'data/questions.json',
   'data/manifest.json',
-  'assets/icons/icon.svg',
-  'assets/icons/icon-192.png',
-  'assets/icons/icon-512.png'
+  'assets/icons/app-icon.svg',
+  'assets/icons/app-icon-192.png',
+  'assets/icons/app-icon-512.png'
 ];
 
 // Install: Cache critical app shell and activate immediately

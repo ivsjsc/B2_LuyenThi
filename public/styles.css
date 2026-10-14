@@ -743,43 +743,6 @@ input:focus-visible,
   margin-top: 6px;
 }
 
-/* Source Question Toggle */
-.source-toggle-wrap {
-  margin-top: 14px;
-}
-
-.source-toggle-btn {
-  background: none;
-  border: none;
-  color: var(--brand-hover);
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 0;
-}
-
-.source-toggle-btn:hover {
-  text-decoration: underline;
-}
-
-.source-drawer {
-  margin-top: 10px;
-  padding: 12px;
-  background: var(--bg-subtle);
-  border: 1px dashed var(--line-strong);
-  border-radius: var(--radius-sm);
-  text-align: center;
-}
-
-.source-drawer img {
-  max-width: 100%;
-  border-radius: var(--radius-xs);
-  border: 1px solid var(--line);
-}
-
 /* Buttons System */
 .btn {
   display: inline-flex;

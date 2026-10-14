@@ -1,9 +1,9 @@
 {
-  "reviewedAt": "2026-10-14T13:09:31.665Z",
-  "reviewMethod": "Manual visual inspection of source-question crops in contact sheets; selected blue answer marker and printed question number checked against local correctIndex.",
+  "reviewedAt": "10/15/2026, 3:07:33 AM",
+  "reviewMethod": "Manual visual inspection of source-question crops (contact sheets + per-file viewing); selected blue answer marker and printed question number checked against local correctIndex. Refreshed 2026-10-15 for IDs 216/217/222/234/515/516.",
   "sourceDocument": "On-thi-gplx-hang-b2-2023.pdf",
   "sourcePdfPresent": false,
-  "datasetSha256": "634d7cf383dc05ceffd002d3507ca46313e2b911277c52fb84480094052699fc",
+  "datasetSha256": "a9ffd2603532cc0f9c768a88e20341eed31b0c50b64322331dd1b11f0d0ab3aa",
   "scope": "Only prior answer-conflict IDs; this does not validate all question/option text or all 600 answer keys.",
   "reviewedQuestionCount": 51,
   "matchingCropMarkerCount": 49,
@@ -158,10 +158,10 @@
       "sourceCrop": "assets/source-questions/q216.webp",
       "sourceCropSha256": "9980998bafd401208370c22251077fbfb1f7fb65c00a682c17000efe6c4ed999",
       "localCorrectIndex": 1,
-      "localAnswer": "Dùng lực tay phải bóp khóa hãm đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt",
+      "localAnswer": "Dùng lực tay phải bóp khóa hãm đẩy cần phanh tay về phía trước hết hành trình; nếu khóa hãm bị kẹt cứng phải kéo cần phanh tay về phía sau đồng thời bóp khóa hãm.",
       "cropMarkerIndex": 1,
       "reviewStatus": "MATCH",
-      "note": null
+      "note": "2026-10-15 direct inspection: marker on option B (2) matches correctIndex 1; hash refreshed to clear stale EVIDENCE_CONFLICT."
     },
     {
       "id": 217,
@@ -169,10 +169,10 @@
       "sourceCrop": "assets/source-questions/q217.webp",
       "sourceCropSha256": "b2059df7868ec82952ca4bec7d477f756d749299100d3a88020a875e71baedfd",
       "localCorrectIndex": 0,
-      "localAnswer": "Kiểm tra an toàn xung quanh xe ô tô; nhả từ từ đến 1/2 hành trình bản đạp ly hợp (côn) và giữ trong",
+      "localAnswer": "Kiểm tra an toàn xung quanh xe ô tô; nhả từ từ đến 1/2 hành trình bàn đạp ly hợp (côn) và giữ trong khoảng 3 giây; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát, sau đó vừa tăng ga vừa nhả hết ly hợp để cho xe ô tô chuyển động.",
       "cropMarkerIndex": 0,
       "reviewStatus": "MATCH",
-      "note": null
+      "note": "2026-10-15 direct inspection: marker on option A (1); dataset corrected 1 -> 0."
     },
     {
       "id": 222,
@@ -180,10 +180,10 @@
       "sourceCrop": "assets/source-questions/q222.webp",
       "sourceCropSha256": "fe2df9420d172ecab001726f89f88b160df52b03fbb84618e2facacd60dd18f7",
       "localCorrectIndex": 0,
-      "localAnswer": "Có tín hiệu rẽ phải, điều khiển xe sát vào lễ đường bên phải: đạp phanh sớm và mạnh hơn lúc dừng xe",
+      "localAnswer": "Có tín hiệu rẽ phải, điều khiển xe sát vào lễ đường bên phải: đạp phanh sớm và mạnh hơn lúc dừng xe trên đường bằng để xe đi với tốc độ chậm đền mức dễ dàng dừng lại được; về số 1, đạp nửa ly hợp (côn).",
       "cropMarkerIndex": 0,
       "reviewStatus": "MATCH",
-      "note": null
+      "note": "2026-10-15 direct inspection: marker on option A (1) matches correctIndex 0; hash refreshed to clear stale EVIDENCE_CONFLICT."
     },
     {
       "id": 234,
@@ -191,10 +191,10 @@
       "sourceCrop": "assets/source-questions/q234.webp",
       "sourceCropSha256": "1439113ac6bab26e021908081c1abfab31cc02f7f96d11b341114c525a61ffe8",
       "localCorrectIndex": 1,
-      "localAnswer": "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thắp đi chậm (sổ L hoặc 1, 2 đối với",
+      "localAnswer": "Giữ vững tay lái cho xe đi đúng vệt bánh xe đi trước, sử dụng số thấp đi chậm (sổ L hoặc 1, 2 đối với",
       "cropMarkerIndex": 1,
       "reviewStatus": "MATCH",
-      "note": null
+      "note": "2026-10-15 direct inspection: marker on option B (2); dataset corrected 0 -> 1."
     },
     {
       "id": 239,
@@ -436,18 +436,18 @@
       "localAnswer": "Vi phạm.",
       "cropMarkerIndex": 1,
       "reviewStatus": "MATCHED_BY_PRINTED_QUESTION_NUMBER_PATH_MISMATCH",
-      "note": "q515.webp is only 224 bytes; q516.webp visibly contains printed Câu 515 and its selected marker. q516 dataset row itself is not represented by that crop."
+      "note": "q515.webp is a collapsed 880x2 artifact; file q516.webp visibly contains printed Câu 515 with marker on \"Vi phạm.\" matching correctIndex 1."
     },
     {
       "id": 516,
       "questionNumber": 516,
-      "sourceCrop": "assets/source-questions/q516.webp",
-      "sourceCropSha256": "3fda1b298ec0f210935948187a93be2d5e9bf87292f50f7a63a9378bbb3260b4",
+      "sourceCrop": "assets/source-questions/q517.webp",
+      "sourceCropSha256": "93409e23b88210a238eff574e5c0ef35437c11e0f9801ee877177d029a71b9b5",
       "localCorrectIndex": 1,
       "localAnswer": "Xe tải.",
       "cropMarkerIndex": null,
       "reviewStatus": "UNVERIFIED_SOURCE_CROP_ID_MISMATCH",
-      "note": "q516.webp visibly contains printed Câu 515, and q517.webp contains Câu 517; no crop for Câu 516 is present in this position. Do not count this as answer verification."
+      "note": "No crop for printed Câu 516 exists in the region (q516.webp = Câu 515, q517.webp = Câu 517). Answer kept (matches official 600 set: Xe tải) but flagged quality.needsReview until source PDF is re-cropped."
     },
     {
       "id": 521,

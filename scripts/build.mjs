@@ -32,12 +32,13 @@ function copyFileIfChanged(src, dest) {
   return true;
 }
 
-function syncDirectory(srcDir, destDir) {
+function syncDirectory(srcDir, destDir, excludeNames = new Set()) {
   let copied = 0;
   if (!fs.existsSync(srcDir)) return copied;
   if (!fs.existsSync(destDir)) fs.mkdirSync(destDir, { recursive: true });
 
-  const srcEntries = fs.readdirSync(srcDir, { withFileTypes: true });
+  const srcEntries = fs.readdirSync(srcDir, { withFileTypes: true })
+    .filter(e => !excludeNames.has(e.name));
   const srcNames = new Set(srcEntries.map(e => e.name));
 
   // Remove obsolete/stale files in destDir
@@ -114,9 +115,11 @@ function runBuild() {
   const dataCopied = syncDirectory(path.join(rootDir, 'data'), path.join(publicDir, 'data'));
   console.log(`  -> Data directory synced: ${dataCopied} file(s) updated.`);
 
-  // Sync assets directory
-  const assetsCopied = syncDirectory(path.join(rootDir, 'assets'), path.join(publicDir, 'assets'));
-  console.log(`  -> Assets directory synced: ${assetsCopied} file(s) updated.`);
+  // Sync assets directory, excluding answer-key evidence crops (kept in repo only,
+  // never shipped to production - Wave 1 T1.2). Stale copies in public/ are pruned
+  // automatically because excluded names are absent from the source entry list.
+  const assetsCopied = syncDirectory(path.join(rootDir, 'assets'), path.join(publicDir, 'assets'), new Set(['source-questions']));
+  console.log(`  -> Assets directory synced: ${assetsCopied} file(s) updated (source-questions/ excluded).`);
 
   // 3. Verification of Checksum Byte-Equivalence
   console.log('\n[3/3] Verifying Single Source of Truth Invariants...');

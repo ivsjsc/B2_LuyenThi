@@ -249,4 +249,10 @@ test('Public Build: Production files exist and dataset is strictly byte-equivale
   const srcHash = crypto.createHash('sha256').update(fs.readFileSync(DATA_FILE)).digest('hex');
   const pubHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(publicDir, 'data', 'questions.json'))).digest('hex');
   assert.equal(srcHash, pubHash, 'Source data/questions.json and public/data/questions.json must be byte-equivalent');
+
+  // Wave 1 (T1.2) invariant: answer-key evidence crops must never be shipped to production
+  assert.ok(
+    !fs.existsSync(path.join(publicDir, 'assets', 'source-questions')),
+    'public/assets/source-questions must NOT exist in the production tree (contains answer-key markers)'
+  );
 });

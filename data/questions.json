@@ -5651,7 +5651,7 @@
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
       "page": 29,
-      "answerVerification": "source-marker-auto"
+      "answerVerification": "manual-source-verified"
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
@@ -5670,13 +5670,13 @@
       "Kiểm tra an toàn xung quanh xe ô tô; nhả từ từ đến 1/2 hành trình bàn đạp ly hợp (côn) và giữ trong khoảng 3 giây; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát, sau đó vừa tăng ga vừa nhả hết ly hợp để cho xe ô tô chuyển động.",
       "Kiểm tra an toàn xung quanh xe ô tô; đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay, báo hiệu bằng còi, đèn trước khi xuất phát; tăng ga đủ để xuất phát; nhả từ từ đến 1/2 hành trình bàn đạp ly hợp và giữ trong khoảng 3 giây, sau đó vừa tăng ga vừa nhả hết ly hợp (côn) để cho xe ô tô chuyển động."
     ],
-    "correctIndex": 1,
-    "explanation": "Khởi hành ô tô sử dụng hộp số cơ khí: Đạp ly hợp (côn) hết hành trình; vào số 1; nhả hết phanh tay... (Ý 2).",
+    "correctIndex": 0,
+    "explanation": "Khởi hành ô tô sử dụng hộp số cơ khí trên đường bằng: kiểm tra an toàn, nhả từ từ đến 1/2 hành trình bàn đạp ly hợp (côn) và giữ khoảng 3 giây; vào số 1; nhả hết phanh tay; báo hiệu; tăng ga đủ để xuất phát, sau đó vừa tăng ga vừa nhả hết ly hợp (Ý 1).",
     "visual": null,
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
       "page": 29,
-      "answerVerification": "source-marker-auto"
+      "answerVerification": "manual-source-verified"
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
@@ -5804,7 +5804,7 @@
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
       "page": 29,
-      "answerVerification": "source-marker-auto"
+      "answerVerification": "manual-source-verified"
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
@@ -6112,7 +6112,7 @@
     "source": {
       "document": "On-thi-gplx-hang-b2-2023.pdf",
       "page": 31,
-      "answerVerification": "source-marker-auto"
+      "answerVerification": "manual-source-verified"
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
@@ -13480,7 +13480,7 @@
     },
     "quality": {
       "textExtraction": "ocr-source-derived",
-      "needsReview": false
+      "needsReview": true
     },
     "sourceQuestionImage": "assets/source-questions/q516.webp",
     "group": "Sa hình & tình huống",

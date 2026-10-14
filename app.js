@@ -67,7 +67,6 @@ const S = {
   idx: 0,
   selected: null,
   answered: false,
-  showSourceImage: false,
   examIdx: 0,
   examReviewMode: false,
   showExamGridDrawer: false,
@@ -116,7 +115,6 @@ function getStats() {
 // Navigation & Routing
 function setView(v) {
   S.view = v;
-  S.showSourceImage = false;
   S.modal = null;
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
@@ -128,7 +126,6 @@ function startPractice(mode = 'all', specificQuestionId = null) {
   S.filterTab = 'all';
   S.searchTerm = '';
   S.view = 'practice';
-  S.showSourceImage = false;
 
   let list = [];
   if (mode === 'all') {
@@ -191,7 +188,6 @@ function nextQuestion(delta = 1) {
   const newIdx = S.idx + delta;
   if (newIdx >= 0 && newIdx < S.order.length) {
     S.idx = newIdx;
-    S.showSourceImage = false;
     syncCurrentAnswerState();
     render();
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -211,7 +207,6 @@ function jumpToQuestion(num) {
     S.order = S.questions.map(q => q.id);
   }
   S.idx = S.order.indexOf(id);
-  S.showSourceImage = false;
   syncCurrentAnswerState();
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
@@ -607,7 +602,7 @@ function renderPracticeView() {
              src="${q.visual}" 
              alt="Hình minh họa câu ${q.number}" 
              loading="eager"
-             onerror="if(!this.dataset.triedFallback){ this.dataset.triedFallback='1'; this.src='${q.sourceQuestionImage || ''}'; } else { this.parentElement.style.display='none'; }" 
+             onerror="if(!this.dataset.triedFallback){ this.dataset.triedFallback='1'; this.src='assets/icons/app-icon-192.png'; } else { this.parentElement.style.display='none'; }" 
              onclick="openLightbox('${q.visual}')">
         <div class="mt-2 text-xs font-medium text-slate-500 flex items-center justify-center gap-1.5">
           <span>🔍 Nhấn vào ảnh để phóng to toàn màn hình</span>
@@ -641,18 +636,6 @@ function renderPracticeView() {
 
       ${feedbackHtml}
 
-      <div class="source-toggle-wrap">
-        <button class="source-toggle-btn" onclick="toggleSourceImage()">
-          ${S.showSourceImage ? '▲ Thu gọn ảnh đối chiếu từ PDF gốc' : '▼ Xem ảnh đối chiếu từ tài liệu gốc'}
-        </button>
-        ${S.showSourceImage ? `
-          <div class="source-drawer">
-            <img src="${q.sourceQuestionImage}" alt="Ảnh gốc câu ${q.number} từ tài liệu" onclick="openLightbox('${q.sourceQuestionImage}')">
-            <div class="visual-hint" style="margin-top:6px;">Trích xuất nguyên bản từ tài liệu PDF để đối soát.</div>
-          </div>
-        ` : ''}
-      </div>
-
       <div class="flex items-center justify-between gap-4 mt-6 pt-4 border-t border-slate-100">
         <button class="flex items-center gap-1.5 px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-medium hover:bg-slate-50 transition-colors disabled:opacity-40" onclick="nextQuestion(-1)" ${S.idx === 0 ? 'disabled' : ''} aria-label="Câu trước">
           ← Trước
@@ -670,11 +653,6 @@ function renderPracticeView() {
       </div>
     </div>
   `;
-}
-
-function toggleSourceImage() {
-  S.showSourceImage = !S.showSourceImage;
-  render();
 }
 
 // 3. EXAM VIEW (35 Questions)
@@ -835,7 +813,7 @@ function renderExamView() {
              src="${q.visual}" 
              alt="Hình minh họa câu ${q.number}" 
              loading="eager"
-             onerror="if(!this.dataset.triedFallback){ this.dataset.triedFallback='1'; this.src='${q.sourceQuestionImage || ''}'; } else { this.parentElement.style.display='none'; }" 
+             onerror="if(!this.dataset.triedFallback){ this.dataset.triedFallback='1'; this.src='assets/icons/app-icon-192.png'; } else { this.parentElement.style.display='none'; }" 
              onclick="openLightbox('${q.visual}')">
         <div class="mt-2 text-xs font-medium text-slate-500 flex items-center justify-center gap-1.5">
           <span>🔍 Nhấn vào ảnh để phóng to toàn màn hình</span>
@@ -1472,7 +1450,6 @@ window.answerQuestion = answerQuestion;
 window.nextQuestion = nextQuestion;
 window.jumpToQuestion = jumpToQuestion;
 window.toggleBookmark = toggleBookmark;
-window.toggleSourceImage = toggleSourceImage;
 window.answerExamQuestion = answerExamQuestion;
 window.nextExamQuestion = nextExamQuestion;
 window.submitExam = submitExam;

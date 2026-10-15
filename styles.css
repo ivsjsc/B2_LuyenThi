@@ -1762,6 +1762,66 @@ input:focus-visible,
   flex-shrink: 0;
 }
 
+/* Exam class chip + countdown timer */
+.exam-class-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--radius-full);
+  background: var(--brand-light);
+  border: 1px solid var(--brand-border);
+  color: var(--brand-active);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.exam-timer-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--radius-full);
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.exam-timer-ic {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.exam-timer {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.exam-timer-wrap.danger,
+.exam-timer.danger {
+  color: var(--bad);
+}
+
+.exam-timer-wrap:has(.exam-timer.danger) {
+  background: #fef2f2;
+  border-color: #fecaca;
+  animation: exam-timer-pulse 1s ease-in-out infinite;
+}
+
+@keyframes exam-timer-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.65; }
+}
+
 .submit-btn {
   display: inline-flex;
   align-items: center;

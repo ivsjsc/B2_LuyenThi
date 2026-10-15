@@ -256,13 +256,15 @@ function startNewExam(classKey) {
   }
   const examIds = shuffled.slice(0, cfg.total);
 
+  const startedAt = Date.now();
   P.exam = {
     classKey: cfg.key,
     questions: examIds,
     answers: {},
     submitted: false,
     score: null,
-    startedAt: Date.now()
+    startedAt,
+    deadlineAt: startedAt + cfg.minutes * 60000
   };
   saveState();
 
@@ -278,12 +280,74 @@ function startNewExam(classKey) {
 function openExamPicker() {
   P.exam = null;
   saveState();
+  stopExamTimer();
   S.view = 'exam';
   S.examIdx = 0;
   S.examReviewMode = false;
   S.showExamGridDrawer = false;
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+// ----------------------------------------------------
+// EXAM COUNTDOWN: đếm ngược "Thời gian làm bài" theo hạng,
+// tự động nộp bài khi hết giờ. Mốc nộp (deadlineAt) được lưu
+// để tải lại trang vẫn tính đúng thời gian còn lại.
+// ----------------------------------------------------
+let _examTimerInterval = null;
+
+function ensureExamDeadline() {
+  if (P.exam && !P.exam.submitted && !P.exam.deadlineAt && P.exam.startedAt) {
+    const cfg = getExamClassConfig(P.exam.classKey);
+    P.exam.deadlineAt = P.exam.startedAt + cfg.minutes * 60000;
+    saveState();
+  }
+}
+
+function examRemainingMs() {
+  if (!P.exam || P.exam.submitted || !P.exam.deadlineAt) return null;
+  return Math.max(0, P.exam.deadlineAt - Date.now());
+}
+
+function formatCountdown(ms) {
+  const totalSec = Math.ceil(ms / 1000);
+  const m = Math.floor(totalSec / 60);
+  const s = totalSec % 60;
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+function startExamTimer() {
+  stopExamTimer();
+  _examTimerInterval = setInterval(tickExamTimer, 1000);
+}
+
+function stopExamTimer() {
+  if (_examTimerInterval) {
+    clearInterval(_examTimerInterval);
+    _examTimerInterval = null;
+  }
+}
+
+function tickExamTimer() {
+  if (S.view !== 'exam' || !P.exam || P.exam.submitted) {
+    stopExamTimer();
+    return;
+  }
+  const rem = examRemainingMs();
+  if (rem === null) {
+    stopExamTimer();
+    return;
+  }
+  const el = document.getElementById('exam-timer');
+  if (el) {
+    el.textContent = formatCountdown(rem);
+    if (rem <= 60000) el.classList.add('danger');
+    else el.classList.remove('danger');
+  }
+  if (rem <= 0) {
+    stopExamTimer();
+    submitExam(true);
+  }
 }
 
 function answerExamQuestion(optIndex) {
@@ -376,13 +440,14 @@ function evaluateExamResult(exam, getQ) {
   };
 }
 
-function submitExam() {
-  if (!P.exam) return;
+function submitExam(auto = false) {
+  if (!P.exam || P.exam.submitted) return;
   const total = P.exam.questions.length;
   const answeredCount = Object.keys(P.exam.answers).length;
   const unansweredCount = total - answeredCount;
 
   const doSubmit = () => {
+    stopExamTimer();
     let correctCount = 0;
     P.exam.questions.forEach(id => {
       const q = getQuestionById(id);
@@ -402,7 +467,7 @@ function submitExam() {
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
-  if (unansweredCount > 0) {
+  if (!auto && unansweredCount > 0) {
     openConfirmModal({
       title: 'Xác nhận nộp bài thi',
       message: `Bạn còn ${unansweredCount} câu chưa trả lời. Bạn có chắc chắn muốn nộp bài thi ngay bây giờ không?`,
@@ -845,6 +910,16 @@ function renderExamView() {
   const totalExamCount = P.exam.questions.length;
   const options = q.options || [];
 
+  // Đồng hồ đếm ngược theo hạng (chỉ khi đang làm, chưa nộp)
+  ensureExamDeadline();
+  const examCfg = getExamClassConfig(P.exam.classKey);
+  const remMs = examRemainingMs();
+  const timerHtml = (!P.exam.submitted && remMs !== null) ? `
+    <span class="exam-timer-wrap" title="Thời gian làm bài còn lại (${examCfg.minutes} phút)">
+      <span class="exam-timer-ic" aria-hidden="true">⏱</span>
+      <span class="exam-timer${remMs <= 60000 ? ' danger' : ''}" id="exam-timer">${formatCountdown(remMs)}</span>
+    </span>` : '';
+
   // Palette Grid 1..35 (Chips inside Drawer Modal)
   const paletteChipsHtml = P.exam.questions.map((id, i) => {
     const isChosen = (P.exam.answers[id] !== undefined);
@@ -978,7 +1053,8 @@ function renderExamView() {
         ${P.exam.submitted ? `
           <button class="btn-score" onclick="toggleExamReview(false)">← Điểm số</button>
         ` : `
-          <span class="progress-badge" title="Số câu đã trả lời">${answeredCount}/${totalExamCount}</span>
+          <span class="exam-class-chip" title="Hạng đang thi">${escapeHtml(examCfg.label)}</span>
+          ${timerHtml}
           <button class="submit-btn" onclick="submitExam()" aria-label="Nộp bài thi">
             ${ICONS.check}
             <span class="submit-label">Nộp bài</span>
@@ -1469,6 +1545,13 @@ function render() {
       ${renderNavBar()}
     </div>
   `;
+
+  // Quản lý vòng đời đồng hồ đếm ngược theo chế độ hiển thị
+  if (S.view === 'exam' && P.exam && !P.exam.submitted && examRemainingMs() !== null) {
+    startExamTimer();
+  } else {
+    stopExamTimer();
+  }
 
   // Auto-scroll horizontal pill track to current question in exam mode
   if (S.view === 'exam' && P.exam) {

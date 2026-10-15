@@ -224,12 +224,29 @@ function toggleBookmark(id) {
 }
 
 // ----------------------------------------------------
-// EXAM MODE: 35 questions random with persistent snapshot
+// EXAM MODE: cấu trúc đề thi theo từng hạng GPLX
+// (Bảng "Cấu trúc đề thi và điều kiện đạt lý thuyết")
+// Mỗi hạng quy định: tổng số câu, số câu đúng để ĐẠT và thời gian làm bài.
 // ----------------------------------------------------
-const EXAM_TOTAL = 35;
-const EXAM_PASS_SCORE = 32; // Chuẩn sát hạch lý thuyết B2: đạt từ 32/35 câu
+const EXAM_CLASSES = [
+  { key: 'A1', label: 'Hạng A1', desc: 'Xe máy dưới 125cm³', total: 25, pass: 21, minutes: 19 },
+  { key: 'A', label: 'Hạng A', desc: 'Xe máy trên 125cm³', total: 25, pass: 23, minutes: 19 },
+  { key: 'B1', label: 'Hạng B1', desc: 'Xe mô tô 3 bánh, xe hạng A1', total: 25, pass: 23, minutes: 19 },
+  { key: 'B', label: 'Hạng B', desc: 'Ô tô số sàn & số tự động', total: 30, pass: 27, minutes: 20 },
+  { key: 'C1', label: 'Hạng C1', desc: 'Ô tô tải dưới 7,5 tấn', total: 35, pass: 32, minutes: 22 },
+  { key: 'C', label: 'Hạng C', desc: 'Ô tô tải trên 7,5 tấn', total: 40, pass: 36, minutes: 24 },
+  { key: 'D', label: 'Hạng D, E, CE…', desc: 'Các hạng nâng cao', total: 45, pass: 41, minutes: 26 }
+];
+// Hạng mặc định khi mở bộ chọn (trùng cấu hình cũ 35/32 để không gây bất ngờ).
+const DEFAULT_EXAM_CLASS = 'C1';
+const EXAM_CLASS_MAP = EXAM_CLASSES.reduce((m, c) => (m[c.key] = c, m), {});
 
-function startNewExam() {
+function getExamClassConfig(key) {
+  return EXAM_CLASS_MAP[key] || EXAM_CLASS_MAP[DEFAULT_EXAM_CLASS];
+}
+
+function startNewExam(classKey) {
+  const cfg = getExamClassConfig(classKey);
   // Fisher-Yates shuffle
   const allIds = S.questions.map(q => q.id);
   const shuffled = [...allIds];
@@ -237,9 +254,10 @@ function startNewExam() {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-  const examIds = shuffled.slice(0, EXAM_TOTAL);
+  const examIds = shuffled.slice(0, cfg.total);
 
   P.exam = {
+    classKey: cfg.key,
     questions: examIds,
     answers: {},
     submitted: false,
@@ -251,6 +269,19 @@ function startNewExam() {
   S.view = 'exam';
   S.examIdx = 0;
   S.examReviewMode = false;
+  S.showExamGridDrawer = false;
+  render();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+// Quay lại màn hình chọn hạng thi (kết thúc/xem lại đề hiện tại).
+function openExamPicker() {
+  P.exam = null;
+  saveState();
+  S.view = 'exam';
+  S.examIdx = 0;
+  S.examReviewMode = false;
+  S.showExamGridDrawer = false;
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
@@ -331,10 +362,14 @@ function evaluateExamResult(exam, getQ) {
     }
   }
 
-  const meetsScore = score >= EXAM_PASS_SCORE;
+  const cfg = getExamClassConfig(exam && exam.classKey);
+  const meetsScore = score >= cfg.pass;
   return {
     score,
     total: ids.length,
+    pass: cfg.pass,
+    classKey: cfg.key,
+    classLabel: cfg.label,
     criticalWrong,
     hasCriticalWrong: criticalWrong.length > 0,
     isPass: meetsScore && criticalWrong.length === 0
@@ -426,7 +461,7 @@ function renderNavBar() {
   const items = [
     { key: 'home', label: 'Tổng quan', icon: ICONS.home, active: S.view === 'home', action: "setView('home')", aria: 'Tổng quan' },
     { key: 'practice', label: 'Luyện tập', icon: ICONS.book, active: S.view === 'practice' && S.mode === 'all', action: "startPractice('all')", aria: 'Luyện tập 600 câu' },
-    { key: 'exam', label: 'Đề thi', icon: ICONS.clock, active: S.view === 'exam', action: 'openExamTab()', aria: 'Đề thi thử 35 câu' },
+    { key: 'exam', label: 'Đề thi', icon: ICONS.clock, active: S.view === 'exam', action: 'openExamTab()', aria: 'Đề thi thử theo hạng GPLX' },
     { key: 'review', label: '600 câu', icon: ICONS.list, active: S.view === 'review', action: "setView('review')", aria: 'Danh mục 600 câu' }
   ];
 
@@ -515,13 +550,13 @@ function renderHomeView() {
         </div>
       </div>
 
-      <div class="card action-card" onclick="startNewExam()" role="button" tabindex="0">
+      <div class="card action-card" onclick="openExamTab()" role="button" tabindex="0">
         <div>
           <div class="action-card-header">
-            <h3>⏱️ Đề thi thử 35 câu</h3>
+            <h3>⏱️ Đề thi thử theo hạng GPLX</h3>
             <span class="card-tag accent">Sát hạch</span>
           </div>
-          <p>Làm đề ngẫu nhiên 35 câu không trùng lặp, tính điểm đạt/không đạt và xem lại bài thi.</p>
+          <p>Chọn hạng A1 → D/E, hệ thống sinh đề ngẫu nhiên đúng số câu, đúng ngưỡng điểm đạt và thời gian làm bài theo quy định.</p>
         </div>
       </div>
 
@@ -705,22 +740,36 @@ function renderPracticeView() {
   `;
 }
 
-// 3. EXAM VIEW (35 Questions)
+// 3. EXAM VIEW (cấu trúc theo hạng GPLX)
 function renderExamView() {
   if (!P.exam) {
+    const classCards = EXAM_CLASSES.map(c => `
+      <button class="class-pick-card" onclick="startNewExam('${c.key}')" aria-label="Làm đề thi thử ${escapeHtml(c.label)}">
+        <div class="class-pick-head">
+          <span class="class-pick-label">${escapeHtml(c.label)}</span>
+          <span class="class-pick-total">${c.total} câu</span>
+        </div>
+        <div class="class-pick-desc">${escapeHtml(c.desc)}</div>
+        <div class="class-pick-meta">
+          <span>🎯 Đạt: ${c.pass}/${c.total}</span>
+          <span>⏱️ ${c.minutes} phút</span>
+        </div>
+      </button>
+    `).join('');
+
     return `
       <div class="card result-card">
         <div class="result-badge">⏱️</div>
-        <h2>Đề Thi Thử Lý Thuyết B2</h2>
-        <p style="color: var(--text-muted); max-width: 520px; margin: 0 auto 20px; font-size: 14px; line-height: 1.5;">
-          Tạo ngẫu nhiên một đề gồm 35 câu hỏi từ bộ dữ liệu 600 câu. Dữ liệu đề thi và câu trả lời được lưu an toàn trên máy, không bị mất khi tải lại trang.
+        <h2>Đề Thi Thử Lý Thuyết Sát Hạch</h2>
+        <p style="color: var(--text-muted); max-width: 560px; margin: 0 auto 20px; font-size: 14px; line-height: 1.5;">
+          Chọn hạng giấy phép bạn đang ôn để tạo đề ngẫu nhiên đúng cấu trúc quy định (số câu, thời gian và ngưỡng đạt). Đề và câu trả lời được lưu an toàn trên máy.
         </p>
-        <div class="exam-banner" style="text-align: left; margin: 0 auto 24px; max-width: 520px;">
-          ℹ️ <strong>Cấu trúc đề luyện:</strong> 35 câu ngẫu nhiên không trùng lặp. Tiêu chuẩn tham khảo đạt: từ ${EXAM_PASS_SCORE}/${EXAM_TOTAL} câu trở lên <strong>và không sai câu điểm liệt nào</strong>.
+        <div class="class-pick-grid">
+          ${classCards}
         </div>
-        <button class="btn btn-primary" onclick="startNewExam()" style="padding: 12px 24px; font-size: 15px;">
-          Bắt đầu làm đề 35 câu
-        </button>
+        <div class="exam-banner" style="text-align: left; margin: 20px auto 0; max-width: 560px;">
+          ℹ️ <strong>Lưu ý:</strong> Mỗi đề gồm các câu ngẫu nhiên không trùng lặp lấy từ bộ 600 câu. Ngoài ngưỡng điểm đạt, vẫn áp dụng quy tắc <strong>điểm liệt</strong>: sai bất kỳ câu điểm liệt nào sẽ kết luận KHÔNG ĐẠT.
+        </div>
       </div>
     `;
   }
@@ -733,7 +782,9 @@ function renderExamView() {
     const result = evaluateExamResult(P.exam, getQuestionById);
     const criticalWrong = result.criticalWrong;
     const hasCriticalWrong = result.hasCriticalWrong;
-    const meetsScore = score >= EXAM_PASS_SCORE;
+    const passScore = result.pass;
+    const classLabel = result.classLabel;
+    const meetsScore = score >= passScore;
     const isPass = result.isPass;
 
     if (!S.examReviewMode) {
@@ -743,10 +794,10 @@ function renderExamView() {
           <div class="result-score">${score} / ${total}</div>
           <div class="result-verdict ${isPass ? 'pass' : 'fail'}">
             ${isPass
-              ? `ĐẠT KẾT QUẢ THAM KHẢO (≥ ${EXAM_PASS_SCORE}/${EXAM_TOTAL})`
+              ? `ĐẠT KẾT QUẢ THAM KHẢO (≥ ${passScore}/${total})`
               : (meetsScore && hasCriticalWrong)
                 ? `KHÔNG ĐẠT (Sai câu điểm liệt)`
-                : `CHƯA ĐẠT KẾT QUẢ THAM KHẢO (< ${EXAM_PASS_SCORE}/${EXAM_TOTAL})`}
+                : `CHƯA ĐẠT KẾT QUẢ THAM KHẢO (< ${passScore}/${total})`}
           </div>
 
           ${(meetsScore && hasCriticalWrong) ? `
@@ -772,12 +823,12 @@ function renderExamView() {
           </div>
 
           <div class="exam-banner" style="text-align: left; margin: 20px auto; max-width: 500px;">
-            ℹ️ Kết quả đánh giá theo tiêu chuẩn sát hạch lái xe B2: đạt từ ${EXAM_PASS_SCORE}/${EXAM_TOTAL} câu và không sai câu điểm liệt nào. Hãy xem lại chi tiết bài làm để củng cố các câu chưa chính xác.
+            ℹ️ Đánh giá theo cấu trúc ${escapeHtml(classLabel)}: đạt từ ${passScore}/${total} câu và không sai câu điểm liệt nào. Hãy xem lại chi tiết bài làm để củng cố các câu chưa chính xác.
           </div>
 
           <div style="display: flex; justify-content: center; gap: 12px; margin-top: 24px; flex-wrap: wrap;">
             <button class="btn btn-secondary" onclick="toggleExamReview(true)">Xem lại bài làm</button>
-            <button class="btn btn-primary" onclick="startNewExam()">Làm đề mới khác</button>
+            <button class="btn btn-primary" onclick="openExamPicker()">Chọn hạng &amp; làm đề mới</button>
           </div>
         </div>
       `;
@@ -822,7 +873,7 @@ function renderExamView() {
       <div class="modal-content exam-popup-modal" onclick="event.stopPropagation()">
         <div class="exam-popup-header">
           <div>
-            <h3 style="margin:0; font-size:16px; font-weight:800;">Danh sách 35 câu hỏi</h3>
+            <h3 style="margin:0; font-size:16px; font-weight:800;">Danh sách ${totalExamCount} câu hỏi</h3>
             <span style="font-size:12px; color:var(--text-muted);">Đã trả lời: ${answeredCount} / ${totalExamCount} câu</span>
           </div>
           <button class="btn btn-ghost btn-sm" onclick="toggleExamGridDrawer(false)" aria-label="Đóng">✕</button>
@@ -969,8 +1020,8 @@ function toggleExamGridDrawer(show) {
 
 function showExamWarningPopover() {
   openConfirmModal({
-    title: 'Thông tin chế độ đề luyện 35 câu',
-    message: 'Đề luyện 35 câu được tạo ngẫu nhiên từ toàn bộ bộ dữ liệu 600 câu hỏi chuẩn sát hạch GPLX B2. Toàn bộ câu hỏi, lựa chọn và kết quả được lưu tự động trên thiết bị của bạn.',
+    title: 'Thông tin chế độ đề thi thử theo hạng',
+    message: 'Đề thi thử được tạo ngẫu nhiên từ toàn bộ bộ dữ liệu 600 câu hỏi chuẩn sát hạch, với số câu và ngưỡng điểm đạt theo đúng hạng giấy phép bạn chọn. Toàn bộ câu hỏi, lựa chọn và kết quả được lưu tự động trên thiết bị của bạn.',
     confirmText: 'Đã hiểu',
     confirmClass: 'btn-primary',
     onConfirm: () => {}
@@ -1520,6 +1571,7 @@ if ('serviceWorker' in navigator) {
 window.setView = setView;
 window.startPractice = startPractice;
 window.startNewExam = startNewExam;
+window.openExamPicker = openExamPicker;
 window.openExamTab = openExamTab;
 window.answerQuestion = answerQuestion;
 window.nextQuestion = nextQuestion;

@@ -159,6 +159,68 @@ test('Mock Test Generator: Generates exactly 35 distinct questions without dupli
   }
 });
 
+// 4a. EXAM CLASS STRUCTURE (Bảng cấu trúc đề thi & điều kiện đạt theo hạng GPLX)
+// Bảng đối chiếu phản chiếu EXAM_CLASSES trong app.js (nguồn: ảnh "Bảng cấu trúc
+// đề thi và điều kiện đạt lý thuyết").
+const EXAM_CLASSES = [
+  { key: 'A1', total: 25, pass: 21, minutes: 19 },
+  { key: 'A', total: 25, pass: 23, minutes: 19 },
+  { key: 'B1', total: 25, pass: 23, minutes: 19 },
+  { key: 'B', total: 30, pass: 27, minutes: 20 },
+  { key: 'C1', total: 35, pass: 32, minutes: 22 },
+  { key: 'C', total: 40, pass: 36, minutes: 24 },
+  { key: 'D', total: 45, pass: 41, minutes: 26 }
+];
+
+test('Exam Classes: per-class total, pass threshold and time match the official table', () => {
+  assert.equal(EXAM_CLASSES.length, 7, 'Must define 7 license classes');
+  EXAM_CLASSES.forEach(c => {
+    assert.ok(c.total <= 600, `Class ${c.key} total (${c.total}) must be drawable from the 600-question bank`);
+    assert.ok(c.pass > 0 && c.pass <= c.total, `Class ${c.key} pass (${c.pass}) must be within 1..${c.total}`);
+    assert.ok(c.minutes > 0, `Class ${c.key} must define a positive time limit`);
+  });
+
+  // Khoá chặt các cặp giá trị quan trọng theo ảnh.
+  const byKey = Object.fromEntries(EXAM_CLASSES.map(c => [c.key, c]));
+  assert.deepEqual([byKey.A1.total, byKey.A1.pass], [25, 21]);
+  assert.deepEqual([byKey.B.total, byKey.B.pass], [30, 27]);
+  assert.deepEqual([byKey.C1.total, byKey.C1.pass], [35, 32]);
+  assert.deepEqual([byKey.C.total, byKey.C.pass], [40, 36]);
+  assert.deepEqual([byKey.D.total, byKey.D.pass], [45, 41]);
+});
+
+test('Exam Classes: pass/fail boundary is evaluated per selected class', () => {
+  // Harness phản chiếu evaluateExamResult() dùng ngưỡng pass theo hạng.
+  const evaluate = (exam, cfg, getQ) => {
+    let score = 0;
+    const criticalWrong = [];
+    for (const id of exam.questions) {
+      const q = getQ(id);
+      const chosen = exam.answers[id];
+      if (chosen !== undefined && chosen === q.correctIndex) score++;
+      else if (q.isCritical === true) criticalWrong.push(q.number || id);
+    }
+    return { score, isPass: score >= cfg.pass && criticalWrong.length === 0 };
+  };
+
+  const classB = EXAM_CLASSES.find(c => c.key === 'B'); // 30 câu, đạt 27
+  const examIds = questions.slice(0, classB.total).map(q => q.id);
+  const answers = {};
+  examIds.forEach(id => { answers[id] = qMap.get(id).correctIndex; });
+
+  // Đúng 27/30, không sai câu điểm liệt => ĐẠT
+  const passRes = evaluate({ questions: examIds, answers }, classB, id => qMap.get(id));
+  assert.equal(passRes.score, 30);
+  assert.equal(passRes.isPass, true);
+
+  // Hạ xuống 26/30 (dưới ngưỡng 27) => KHÔNG ĐẠT
+  examIds.forEach(id => { answers[id] = undefined; });
+  for (let i = 0; i < 26; i++) answers[examIds[i]] = qMap.get(examIds[i]).correctIndex;
+  const failRes = evaluate({ questions: examIds, answers }, classB, id => qMap.get(id));
+  assert.equal(failRes.score, 26);
+  assert.equal(failRes.isPass, false, '26/30 must fail class B (needs 27)');
+});
+
 test('Scoring Engine: Accurately evaluates exam responses and pass/fail thresholds', () => {
   const sampleExam = [1, 2, 3, 4, 5];
   const answers = {
